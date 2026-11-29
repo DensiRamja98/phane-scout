@@ -1,399 +1,127 @@
 {
-  "generated_at": "2026-11-28T14:03:20.316925+00:00",
+  "generated_at": "2026-11-29T14:05:25.663771+00:00",
   "lookback_hours": 30,
   "feed_failures": [],
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "adds-anything-bound-cannon-cherry-confirms",
-      "score": 55.4,
+      "story_id": "auto-because-becomes-design-different-fidelity",
+      "score": 36.9,
       "already_proposed": false,
-      "headline": "Hollow Knight: Silksong DLC Sea Of Sorrow Releases Free For All Players And Adds Fishing",
+      "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
       "topics": [
-        "xbox"
+        "aaa"
       ],
-      "age_hours": 22.6,
+      "age_hours": 3.3,
       "signals": {
-        "coverage": 1.0,
-        "velocity": 0.0,
-        "it_gap": 0.67,
-        "yt_demand": 1.0,
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
         "yt_room": 0.0,
         "topic": 0.33,
-        "freshness": 0.41,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Kotaku",
-        "Pure Xbox",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
-      ],
-      "coverage_it": [
-        "Gamesurf"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 183739,
-        "top_views": 2142524,
-        "top_title": "Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer"
-      },
-      "youtube_query": "sorrow sea silksong knight hollow",
-      "related": [
-        {
-          "headline": "19 Of This Year's Best Xbox Games Now Have Free Trials For All Players",
-          "shared_terms": [
-            "players"
-          ]
-        },
-        {
-          "headline": "Team Cherry Uses The Pull Of Silksong To Highlight A Trio Of Wonderful-Looking Indies",
-          "shared_terms": [
-            "team"
-          ]
-        },
-        {
-          "headline": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
-          "shared_terms": [
-            "officially"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Hollow Knight: Silksong DLC Sea Of Sorrow Releases Free For All Players And Adds Fishing",
-          "url": "https://kotaku.com/hollow-knight-silksong-dlc-sea-of-sorrow-releases-free-for-all-players-and-adds-fishing-2001001319",
-          "published": "2026-11-27T15:25:27+00:00"
-        },
-        {
-          "source": "Gamesurf",
-          "title": "Hollow Knight: Silksong - Sea of Sorrow - il trailer e la data",
-          "url": "https://www.gamesurf.it/news/hollow-knight-silksong-sea-of-sorrow-data-uscita-espansione-dlc-gratis-trailer-metroidvania",
-          "published": "2026-11-27T15:36:29+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Hollow Knight: Silksong - Sea of Sorrow Launch Trailer Finally Confirms Release Date, Teases Fishing",
-          "url": "https://www.ign.com/articles/hollow-knight-silksong-dlc-sea-of-sorrow-release-date",
-          "published": "2026-11-27T15:36:31+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\"",
-          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
-          "published": "2026-11-27T15:58:10+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Hollow Knight: Silksong’s first expansion, Sea of Sorrow, is officially out next month",
-          "url": "https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/",
-          "published": "2026-11-27T16:07:26+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
-          "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
-          "published": "2026-11-27T16:30:00+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Hollow Knight: Silksong's Sea of Sorrow DLC Is Coming To Xbox Next Month, And It's Free",
-          "url": "https://www.purexbox.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-is-coming-to-xbox-next-month-and-its-free",
-          "published": "2026-11-27T19:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "amid-awesome-blowingly-cancelation-cancellations-cancelled",
-      "score": 46.8,
-      "already_proposed": false,
-      "headline": "The Simpsons Hit & Run remake may have been cancelled as developer seemingly hints they were working on it",
-      "topics": [
-        "aaa",
-        "feel_good",
-        "storie",
-        "industria"
-      ],
-      "age_hours": 25.2,
-      "signals": {
-        "coverage": 1.0,
-        "velocity": 0.29,
-        "it_gap": 1.0,
-        "yt_demand": 0.08,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.27,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "IGN",
-        "Kotaku",
-        "PC Gamer",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 645,
-        "top_views": 2908,
-        "top_title": "I Have Some Bad News About The Rumored Simpsons Hit & Run Remake"
-      },
-      "youtube_query": "simpsons hit run remake cancelled",
-      "related": [
-        {
-          "headline": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-          "shared_terms": [
-            "layoffs"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "The Simpsons Hit & Run remake may have been cancelled as developer seemingly hints they were working on it",
-          "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
-          "published": "2026-11-27T12:53:49+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Fans Worry The Simpsons: Hit & Run Remake May Have Been Killed Amid Studio Layoffs",
-          "url": "https://kotaku.com/fans-worry-the-simpsons-hit-run-remake-may-have-been-killed-amid-studio-layoffs-2001001317",
-          "published": "2026-11-27T14:58:50+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled",
-          "url": "https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled",
-          "published": "2026-11-27T17:00:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "The Much-Rumoured Simpsons Hit & Run Remake May Have Been Cancelled",
-          "url": "https://www.pushsquare.com/news/2026/11/the-much-rumoured-simpsons-hit-and-run-remake-may-have-been-cancelled",
-          "published": "2026-11-27T17:30:00+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Rumoured The Simpsons: Hit & Run remake may be in trouble after one developer says their \"mind-blowingly awesome\" project is cancelled",
-          "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-rumored-cancelled",
-          "published": "2026-11-27T18:08:20+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-          "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
-          "published": "2026-11-28T11:57:16+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
-          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-          "published": "2026-11-28T12:24:39+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "185-black-celebrating-completely-consoles-controllers",
-      "score": 45.2,
-      "already_proposed": false,
-      "headline": "Here's A Handful Of The Spiciest Black Friday Switch 2 Deals",
-      "topics": [
-        "nintendo",
-        "playstation",
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 27.8,
-      "signals": {
-        "coverage": 0.83,
-        "velocity": 0.17,
-        "it_gap": 0.83,
-        "yt_demand": 0.34,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.12,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Nintendo Life",
-        "PC Gamer",
-        "Push Square",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 11772,
-        "top_views": 328623,
-        "top_title": "Best Black Friday Tech Deals - 2026"
-      },
-      "youtube_query": "deals friday black ps5 gta",
-      "related": [
-        {
-          "headline": "\"Does changing where games run cross a legal line?\" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator",
-          "shared_terms": [
-            "celebrating"
-          ]
-        },
-        {
-          "headline": "PS5 Hit Ghost of Yotei Drops to an All-Time Low In PlayStation’s Black Friday Sale",
-          "shared_terms": [
-            "dualsense"
-          ]
-        },
-        {
-          "headline": "The better version of the wireless headset I love is $40 off right now",
-          "shared_terms": [
-            "love"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Here's A Handful Of The Spiciest Black Friday Switch 2 Deals",
-          "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-black-friday-switch-2-deals",
-          "published": "2026-11-27T10:15:00+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Fanatical is celebrating Black Friday with 20 flash deals for one day only, offering up to 96% off",
-          "url": "https://www.videogameschronicle.com/news/fanatical-is-celebrating-black-friday-with-20-flash-deals-for-one-day-only-offering-up-to-96-off/",
-          "published": "2026-11-27T16:19:45+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers",
-          "url": "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/",
-          "published": "2026-11-27T19:40:21+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "I went completely cordless and for $185 you can get better prices on better products than I did with these Black Friday PC peripheral deals",
-          "url": "https://www.pcgamer.com/hardware/i-went-completely-cordless-and-for-usd185-you-can-get-better-prices-on-better-products-than-i-did-with-these-black-friday-pc-peripheral-deals/",
-          "published": "2026-11-27T20:57:32+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals",
-          "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-          "published": "2026-11-28T00:00:00+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
-          "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
-          "published": "2026-11-28T10:31:06+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "plush-pok-mon-revealed-starter-waves-winds",
-      "score": 35.1,
-      "already_proposed": false,
-      "headline": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 13.0,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.17,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.95,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 3,
-        "median_views": 2983,
-        "top_views": 17612,
-        "top_title": "Pokémon GEN 10 Starter Plushes Revealed!"
-      },
-      "youtube_query": "plush winds revealed waves starter",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-          "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-          "published": "2026-11-28T01:05:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "arrivano-dec-epic-gratis-nov-playstation",
-      "score": 34.6,
-      "already_proposed": false,
-      "headline": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)",
-      "topics": [
-        "playstation",
-        "xbox",
-        "steam"
-      ],
-      "age_hours": 10.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon"
+        "Eurogamer",
+        "PC Gamer"
       ],
-      "coverage_it": [
-        "Multiplayer"
-      ],
+      "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 3,
+        "median_views": 38,
+        "top_views": 50,
+        "top_title": "Grand Theft Auto 6 Took So Long Partly Over This Detail"
       },
-      "youtube_query": "epic xbox dec nov provare",
-      "related": [],
-      "articles": [
+      "youtube_query": "grand theft auto hold stuff",
+      "related": [
         {
-          "source": "Polygon",
-          "title": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)",
-          "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3/",
-          "published": "2026-11-28T03:14:12+00:00"
+          "headline": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
+          "shared_terms": [
+            "because"
+          ]
         },
         {
-          "source": "Multiplayer",
-          "title": "La prossima settimana arrivano tanti giochi da provare gratis su Epic Games, PlayStation e Xbox",
-          "url": "https://multiplayer.it/notizie/la-prossima-settimana-arrivano-tanti-giochi-da-provare-gratis-su-epic-games-playstation-e-xbox.html",
-          "published": "2026-11-28T10:10:13+00:00"
+          "headline": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "shared_terms": [
+            "different"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+          "published": "2026-11-29T10:49:23+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+          "published": "2026-11-29T13:05:50+00:00"
         }
       ]
     },
     {
-      "story_id": "according-cancelled-developer-doom-former-fun",
+      "story_id": "between-drone-fans-fear-gta-platinum",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 13.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.94,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 1384,
+        "top_views": 1384,
+        "top_title": "GTA 6 Platinum: Beat 42 Drone Races or Miss Out"
+      },
+      "youtube_query": "trophy drone between fear racing",
+      "related": [
+        {
+          "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+          "shared_terms": [
+            "fans"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+          "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+          "published": "2026-11-29T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "buffy-debated-fans-heated-later-moment",
       "score": 33.5,
       "already_proposed": false,
-      "headline": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+      "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
       "topics": [
-        "xbox",
-        "storie"
+        "easter_egg",
+        "feel_good"
       ],
-      "age_hours": 3.2,
+      "age_hours": 0.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -401,6 +129,233 @@
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "buffy debated moment slayer heated",
+      "related": [
+        {
+          "headline": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+          "shared_terms": [
+            "fans"
+          ]
+        },
+        {
+          "headline": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
+          "shared_terms": [
+            "later",
+            "years"
+          ]
+        },
+        {
+          "headline": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
+          "shared_terms": [
+            "vampire"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+          "url": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
+          "published": "2026-11-29T14:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "boy-build-developer-home-likely-lose",
+      "score": 32.6,
+      "already_proposed": false,
+      "headline": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "topics": [
+        "industria"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 308,
+        "top_views": 308,
+        "top_title": "MindsEye Is SUING a YouTuber... Could He Lose His HOME?! Let's Ask Grok!"
+      },
+      "youtube_query": "build boy mindseye lose wins",
+      "related": [
+        {
+          "headline": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+          "shared_terms": [
+            "home"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+          "published": "2026-11-29T11:43:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "exclusive-legends-outfit-rabbids-rayman-retold",
+      "score": 31.8,
+      "already_proposed": false,
+      "headline": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 8.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 61,
+        "top_views": 61,
+        "top_title": "Rayman Legends Retold Gets Switch 2 Exclusive | AllGaming #Shorts"
+      },
+      "youtube_query": "rabbids exclusive reveals outfit retold",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+          "published": "2026-11-29T05:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "shirt-slaps-walmart-zelda",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 10.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Zelda T-Shirt Slaps At Walmart For Just $9.98"
+      },
+      "youtube_query": "slaps shirt walmart zelda",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+          "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+          "published": "2026-11-29T03:47:53+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "awards-dev-iron-man-ps5-updated",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 44,
+        "top_views": 44,
+        "top_title": "Iron Man PS5 Dev Website Updated | AllGaming #Shorts"
+      },
+      "youtube_query": "website awards iron updated dev",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+          "published": "2026-11-29T01:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "assets-canceled-canned-codenamed-different-early",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 10.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -414,41 +369,46 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "according software former fun problem",
+      "youtube_query": "canned assets codenamed shows favor",
       "related": [
         {
-          "headline": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
+          "headline": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
           "shared_terms": [
-            "problem"
+            "early"
+          ]
+        },
+        {
+          "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+          "shared_terms": [
+            "different"
           ]
         }
       ],
       "articles": [
         {
           "source": "PC Gamer",
-          "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
-          "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-          "published": "2026-11-28T10:52:25+00:00"
+          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "published": "2026-11-29T03:38:38+00:00"
         }
       ]
     },
     {
-      "story_id": "ending-hbo-later-near-perfect-series",
-      "score": 33.5,
+      "story_id": "calvin-classic-friendship-heartwarming-hobbes-later",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending",
+      "headline": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
       "topics": [
-        "xbox",
         "easter_egg"
       ],
-      "age_hours": 3.1,
+      "age_hours": 5.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -462,11 +422,12 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "unwatchable ending vampire near perfect",
+      "youtube_query": "calvin quote classic friendship hobbes",
       "related": [
         {
-          "headline": "At last, I've finally played Faraway, an enigma I've been waiting 16 years to see",
+          "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
           "shared_terms": [
+            "later",
             "years"
           ]
         }
@@ -474,120 +435,21 @@
       "articles": [
         {
           "source": "Polygon",
-          "title": "12 Years Later, Hbo's Near-Perfect Vampire Series Still Has an Unwatchable Ending",
-          "url": "https://www.polygon.com/true-blood-series-finale-look-back/",
-          "published": "2026-11-28T11:00:17+00:00"
+          "title": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/",
+          "published": "2026-11-29T09:00:17+00:00"
         }
       ]
     },
     {
-      "story_id": "152-2026-america-black-brings-buy",
-      "score": 32.8,
-      "already_proposed": false,
-      "headline": "PS5 Hit Ghost of Yotei Drops to an All-Time Low In PlayStation’s Black Friday Sale",
-      "topics": [
-        "playstation",
-        "xbox",
-        "steam"
-      ],
-      "age_hours": 22.7,
-      "signals": {
-        "coverage": 0.5,
-        "velocity": 0.29,
-        "it_gap": 0.5,
-        "yt_demand": 0.1,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.4,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Pure Xbox",
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 985,
-        "top_views": 985,
-        "top_title": "FINALLY! PS5 Price Drop in India! 🤯🔥 #ps5 #gaming #shorts"
-      },
-      "youtube_query": "friday black sale ps5 drops",
-      "related": [
-        {
-          "headline": "Here's A Handful Of The Spiciest Black Friday Switch 2 Deals",
-          "shared_terms": [
-            "dualsense"
-          ]
-        },
-        {
-          "headline": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-          "shared_terms": [
-            "north"
-          ]
-        },
-        {
-          "headline": "Metal Gear Solid Master Collection Vol. 2 Gets Its First Major Discount for Black Friday, Dropping to $30",
-          "shared_terms": [
-            "discounts"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "PS5 Hit Ghost of Yotei Drops to an All-Time Low In PlayStation’s Black Friday Sale",
-          "url": "https://www.ign.com/articles/ghost-of-yotei-plummets-to-35-in-stellar-50-off-black-friday-deal-from-playstation",
-          "published": "2026-11-27T15:20:00+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Feature: 25+ More Of The Best Discounted Games From Xbox's Black Friday 2026 Sale",
-          "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-black-friday-2026-sale",
-          "published": "2026-11-27T17:00:00+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Site News: Pure Xbox's Black Friday Sale",
-          "url": "https://www.purexbox.com/news/2026/11/site-news-pure-xboxs-black-friday-sale",
-          "published": "2026-11-27T18:00:00+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Steam's 2026 Black Friday Sale Brings First-Time Discounts to New PC Games",
-          "url": "https://www.ign.com/articles/best-game-deals-steam-black-friday-sale-2026",
-          "published": "2026-11-27T18:51:18+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-          "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-          "published": "2026-11-27T19:30:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Feature: 80+ PS5, PS4 Games to Buy in PS Store's Updated Black Friday Sale (North America/Europe)",
-          "url": "https://www.pushsquare.com/features/80plus-ps5-ps4-games-to-buy-in-ps-stores-updated-black-friday-sale-north-americaeurope",
-          "published": "2026-11-28T00:30:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
-          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-          "published": "2026-11-28T01:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "added-dream-included-life-living-music",
+      "story_id": "buried-dev-feature-gamble-great-mouse",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included",
+      "headline": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
       "topics": [
         "nintendo"
       ],
-      "age_hours": 12.0,
+      "age_hours": 1.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -608,26 +470,26 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "added dream included living soundtrack",
+      "youtube_query": "pay gamble work great buried",
       "related": [],
       "articles": [
         {
           "source": "Nintendo Life",
-          "title": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included",
-          "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
-          "published": "2026-11-28T02:05:00+00:00"
+          "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+          "published": "2026-11-29T13:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "barely-classic-playable-playstation-today",
+      "story_id": "currently-doing-don-doom-john-love",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "8 Classic PlayStation Games That Are Barely Playable Today",
+      "headline": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
       "topics": [
-        "playstation"
+        "xbox"
       ],
-      "age_hours": 10.5,
+      "age_hours": 0.4,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -639,7 +501,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon"
+        "PC Gamer"
       ],
       "coverage_it": [],
       "youtube": {
@@ -648,39 +510,33 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "barely classic playable today playstation",
+      "youtube_query": "romero doing love thrilled currently",
       "related": [
         {
-          "headline": "Eight Xbox Games Are Releasing Today, Including A Dark Fantasy 'Shooter-MOBA' On Xbox Game Pass (November 27)",
+          "headline": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
           "shared_terms": [
-            "today"
-          ]
-        },
-        {
-          "headline": "Feature: Eight Rockstar Xbox Games That Are Still Playable With Backwards Compatibility",
-          "shared_terms": [
-            "playable"
+            "software"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "8 Classic PlayStation Games That Are Barely Playable Today",
-          "url": "https://www.polygon.com/classic-playstation-games-unplayable-today/",
-          "published": "2026-11-28T03:31:15+00:00"
+          "source": "PC Gamer",
+          "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+          "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+          "published": "2026-11-29T13:43:47+00:00"
         }
       ]
     },
     {
-      "story_id": "archeage-chronicles-closure-developer-disappointing-faces",
+      "story_id": "feature-gta-hardly-particularly-tells-tips",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
+      "headline": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
       "topics": [
-        "industria"
+        "aaa"
       ],
-      "age_hours": 3.3,
+      "age_hours": 0.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -692,7 +548,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer"
+        "Pure Xbox"
       ],
       "coverage_it": [],
       "youtube": {
@@ -701,95 +557,29 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "disappointing possible sales faces layoffs",
-      "related": [
-        {
-          "headline": "The Simpsons Hit & Run remake may have been cancelled as developer seemingly hints they were working on it",
-          "shared_terms": [
-            "layoffs"
-          ]
-        },
-        {
-          "headline": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
-          "shared_terms": [
-            "closure"
-          ]
-        }
-      ],
+      "youtube_query": "useful hardly tells particularly tips",
+      "related": [],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-          "published": "2026-11-28T10:44:50+00:00"
+          "source": "Pure Xbox",
+          "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+          "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+          "published": "2026-11-29T14:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "notes-patch-splatoon-update-version",
-      "score": 31.2,
+      "story_id": "action-alan-jason-momoa-movie-officially",
+      "score": 29.0,
       "already_proposed": false,
-      "headline": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 13.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.03,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.91,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 3,
-        "median_views": 91,
-        "top_views": 163,
-        "top_title": "Splatoon 3 Version 12.0.1 Update Hits Anarchy Battle"
-      },
-      "youtube_query": "notes splatoon update version patch",
-      "related": [
-        {
-          "headline": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-          "shared_terms": [
-            "update"
-          ]
-        },
-        {
-          "headline": "The better version of the wireless headset I love is $40 off right now",
-          "shared_terms": [
-            "version"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-          "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-          "published": "2026-11-28T00:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "books-read-sci",
-      "score": 30.2,
-      "already_proposed": false,
-      "headline": "8 Sci-Fi Books That Get Even Better the Second Time You Read Them",
+      "headline": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
       "topics": [],
-      "age_hours": 5.1,
+      "age_hours": 11.3,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.05,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.0,
         "freshness": 1.0,
@@ -797,98 +587,112 @@
       },
       "coverage_en": [
         "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "officially sci replaces ritchson momoa",
+      "related": [
+        {
+          "headline": "Call of Duty movie will \"probably\" feature Captain Price",
+          "shared_terms": [
+            "movie"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+          "url": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+          "published": "2026-11-29T02:45:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "happen-nothing-planned-rayman-revivals",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+      "topics": [],
+      "age_hours": 9.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "happen revivals nothing planned rayman",
+      "related": [
+        {
+          "headline": "These 40+ Games Are Coming To Xbox Next Week (November 30 - December 4)",
+          "shared_terms": [
+            "planned"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
+          "published": "2026-11-29T04:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "papers-sunday",
+      "score": 30.5,
+      "already_proposed": true,
+      "headline": "The Sunday Papers",
+      "topics": [],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 10,
-        "median_views": 238,
-        "top_views": 1508,
-        "top_title": "2 dystopian sci-fi books i’ve read this year that genuinely left me staring at a wall :D #bookrecs"
+        "median_views": 349,
+        "top_views": 1584,
+        "top_title": "FDA & SDA ಹಳೆಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆ ವಿಶ್ಲೇಷಣೆ 🔥 | SUNDAY GK ಪ್ರಶ್ನೋತ್ತರಗಳು| Shreya Mam | LIVE #vidyakashi"
       },
-      "youtube_query": "books sci read",
+      "youtube_query": "papers sunday",
       "related": [],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "8 Sci-Fi Books That Get Even Better the Second Time You Read Them",
-          "url": "https://www.polygon.com/sci-fi-books-better-second-time/",
-          "published": "2026-11-28T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "comics-far-food-funniest-side",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "7 Funniest 'Far Side' Comics About Food",
-      "topics": [],
-      "age_hours": 9.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "comics funniest side food far",
-      "related": [],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "7 Funniest 'Far Side' Comics About Food",
-          "url": "https://www.polygon.com/7-funniest-far-side-comics-about-food/",
-          "published": "2026-11-28T05:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2014-bus-calls-charlatan-disgusting-woman",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
-      "topics": [],
-      "age_hours": 6.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "charlatan calls bus disgusting woman",
-      "related": [],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus",
-          "published": "2026-11-28T08:00:00+00:00"
+          "source": "Rock Paper Shotgun",
+          "title": "The Sunday Papers",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+          "published": "2026-11-29T11:00:00+00:00"
         }
       ]
     }

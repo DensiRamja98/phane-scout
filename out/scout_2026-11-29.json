@@ -1,0 +1,700 @@
+{
+  "generated_at": "2026-11-29T14:05:25.663771+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "auto-because-becomes-design-different-fidelity",
+      "score": 36.9,
+      "already_proposed": false,
+      "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 38,
+        "top_views": 50,
+        "top_title": "Grand Theft Auto 6 Took So Long Partly Over This Detail"
+      },
+      "youtube_query": "grand theft auto hold stuff",
+      "related": [
+        {
+          "headline": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
+          "shared_terms": [
+            "because"
+          ]
+        },
+        {
+          "headline": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "shared_terms": [
+            "different"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+          "published": "2026-11-29T10:49:23+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+          "published": "2026-11-29T13:05:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "between-drone-fans-fear-gta-platinum",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 13.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.94,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 1384,
+        "top_views": 1384,
+        "top_title": "GTA 6 Platinum: Beat 42 Drone Races or Miss Out"
+      },
+      "youtube_query": "trophy drone between fear racing",
+      "related": [
+        {
+          "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+          "shared_terms": [
+            "fans"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+          "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+          "published": "2026-11-29T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "buffy-debated-fans-heated-later-moment",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+      "topics": [
+        "easter_egg",
+        "feel_good"
+      ],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "buffy debated moment slayer heated",
+      "related": [
+        {
+          "headline": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+          "shared_terms": [
+            "fans"
+          ]
+        },
+        {
+          "headline": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
+          "shared_terms": [
+            "later",
+            "years"
+          ]
+        },
+        {
+          "headline": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
+          "shared_terms": [
+            "vampire"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+          "url": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
+          "published": "2026-11-29T14:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "boy-build-developer-home-likely-lose",
+      "score": 32.6,
+      "already_proposed": false,
+      "headline": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "topics": [
+        "industria"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 308,
+        "top_views": 308,
+        "top_title": "MindsEye Is SUING a YouTuber... Could He Lose His HOME?! Let's Ask Grok!"
+      },
+      "youtube_query": "build boy mindseye lose wins",
+      "related": [
+        {
+          "headline": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+          "shared_terms": [
+            "home"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+          "published": "2026-11-29T11:43:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "exclusive-legends-outfit-rabbids-rayman-retold",
+      "score": 31.8,
+      "already_proposed": false,
+      "headline": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 8.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 61,
+        "top_views": 61,
+        "top_title": "Rayman Legends Retold Gets Switch 2 Exclusive | AllGaming #Shorts"
+      },
+      "youtube_query": "rabbids exclusive reveals outfit retold",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+          "published": "2026-11-29T05:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "shirt-slaps-walmart-zelda",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 10.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Zelda T-Shirt Slaps At Walmart For Just $9.98"
+      },
+      "youtube_query": "slaps shirt walmart zelda",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+          "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+          "published": "2026-11-29T03:47:53+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "awards-dev-iron-man-ps5-updated",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 44,
+        "top_views": 44,
+        "top_title": "Iron Man PS5 Dev Website Updated | AllGaming #Shorts"
+      },
+      "youtube_query": "website awards iron updated dev",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+          "published": "2026-11-29T01:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "assets-canceled-canned-codenamed-different-early",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 10.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "canned assets codenamed shows favor",
+      "related": [
+        {
+          "headline": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+          "shared_terms": [
+            "early"
+          ]
+        },
+        {
+          "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+          "shared_terms": [
+            "different"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "published": "2026-11-29T03:38:38+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "calvin-classic-friendship-heartwarming-hobbes-later",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 5.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "calvin quote classic friendship hobbes",
+      "related": [
+        {
+          "headline": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+          "shared_terms": [
+            "later",
+            "years"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "37 Years Later, the Best ‘Calvin and Hobbes’ Quote About Friendship Is Still a Heartwarming Classic",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-quote-about-friendship/",
+          "published": "2026-11-29T09:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "buried-dev-feature-gamble-great-mouse",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 1.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "pay gamble work great buried",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+          "published": "2026-11-29T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "currently-doing-don-doom-john-love",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 0.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "romero doing love thrilled currently",
+      "related": [
+        {
+          "headline": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+          "shared_terms": [
+            "software"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+          "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+          "published": "2026-11-29T13:43:47+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "feature-gta-hardly-particularly-tells-tips",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "useful hardly tells particularly tips",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+          "url": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+          "published": "2026-11-29T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "action-alan-jason-momoa-movie-officially",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+      "topics": [],
+      "age_hours": 11.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "officially sci replaces ritchson momoa",
+      "related": [
+        {
+          "headline": "Call of Duty movie will \"probably\" feature Captain Price",
+          "shared_terms": [
+            "movie"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+          "url": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+          "published": "2026-11-29T02:45:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "happen-nothing-planned-rayman-revivals",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+      "topics": [],
+      "age_hours": 9.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "happen revivals nothing planned rayman",
+      "related": [
+        {
+          "headline": "These 40+ Games Are Coming To Xbox Next Week (November 30 - December 4)",
+          "shared_terms": [
+            "planned"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
+          "published": "2026-11-29T04:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "papers-sunday",
+      "score": 30.5,
+      "already_proposed": true,
+      "headline": "The Sunday Papers",
+      "topics": [],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 349,
+        "top_views": 1584,
+        "top_title": "FDA & SDA ಹಳೆಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆ ವಿಶ್ಲೇಷಣೆ 🔥 | SUNDAY GK ಪ್ರಶ್ನೋತ್ತರಗಳು| Shreya Mam | LIVE #vidyakashi"
+      },
+      "youtube_query": "papers sunday",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The Sunday Papers",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+          "published": "2026-11-29T11:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
