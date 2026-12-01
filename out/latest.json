@@ -1,576 +1,326 @@
 {
-  "generated_at": "2026-11-30T16:46:07.722793+00:00",
+  "generated_at": "2026-12-01T23:41:38.518371+00:00",
   "lookback_hours": 30,
   "feed_failures": [],
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "acquired-ammaestrarli-bare-catch-charming-cosy",
-      "score": 56.8,
+      "story_id": "activate-discovered-easier-found-glitch-gta",
+      "score": 58.0,
       "already_proposed": false,
-      "headline": "Dragon Quest Monsters: The Withered World Review",
+      "headline": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
       "topics": [
-        "nintendo",
-        "playstation",
-        "industria"
+        "aaa",
+        "easter_egg"
       ],
-      "age_hours": 1.8,
+      "age_hours": 11.3,
       "signals": {
         "coverage": 0.5,
         "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.56,
+        "it_gap": 0.5,
+        "yt_demand": 0.55,
         "yt_room": 0.0,
-        "topic": 1.0,
+        "topic": 0.67,
         "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "coverage_it": [
-        "Gamesurf"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 31142,
-        "top_views": 182768,
-        "top_title": "何回見てもおもしろいももんじゃの悲劇【DQM4】　【ドラクエモンスターズ４】 #ドラクエ  #ドラクエモンスターズ4 #shorts"
-      },
-      "youtube_query": "dragon monsters quest withered world",
-      "related": [],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Dragon Quest Monsters: The Withered World Review",
-          "url": "https://www.ign.com/articles/dragon-quest-monsters-the-withered-world-review",
-          "published": "2026-11-30T15:00:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare",
-          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world",
-          "published": "2026-11-30T15:00:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Review: Dragon Quest Monsters: The Withered World (PS5) - Relentless Grinding Makes This Charming RPG an Acquired Taste",
-          "url": "https://www.pushsquare.com/reviews/ps5/dragon-quest-monsters-the-withered-world",
-          "published": "2026-11-30T15:00:00+00:00"
-        },
-        {
-          "source": "Gamesurf",
-          "title": "Dragon Quest Monsters: Il Regno Sfiorito, una recensione per ammaestrarli tutti!",
-          "url": "https://www.gamesurf.it/recensioni/gioco/dragon-quest-monsters-il-regno-sfiorito-recensione",
-          "published": "2026-11-30T15:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "abbiamo-await-concurrent-continue-cosa-count",
-      "score": 51.1,
-      "already_proposed": false,
-      "headline": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-      "topics": [
-        "pc_gaming",
-        "steam",
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 21.1,
-      "signals": {
-        "coverage": 0.83,
-        "velocity": 0.6,
-        "it_gap": 0.28,
-        "yt_demand": 0.65,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.49,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
         "GameSpot",
-        "IGN",
-        "PC Gamer",
-        "VGC"
-      ],
-      "coverage_it": [
-        "Everyeye",
-        "Multiplayer"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 42713,
-        "top_views": 416846,
-        "top_title": "Red Dead Redemption 2 vs GTA 6: Which Map Is Actually Bigger?!"
-      },
-      "youtube_query": "dead redemption red gta player",
-      "related": [
-        {
-          "headline": "Should you call Valentina or wait in GTA 6?",
-          "shared_terms": [
-            "wait"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-          "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
-          "published": "2026-11-29T19:39:23+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-          "published": "2026-11-29T19:46:57+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-          "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-          "published": "2026-11-30T09:25:50+00:00"
-        },
-        {
-          "source": "Multiplayer",
-          "title": "In mancanza di GTA 6, i giocatori PC si riversano in massa su Red Dead Redemption 2",
-          "url": "https://multiplayer.it/notizie/in-mancanza-di-gta-6-i-giocatori-pc-si-riversano-in-massa-su-red-dead-redemption-2.html",
-          "published": "2026-11-30T10:22:48+00:00"
-        },
-        {
-          "source": "Everyeye",
-          "title": "GTA 6 non c'è su PC? I fan tornano su Red Dead Redemption 2: \"È la cosa migliore che abbiamo\"",
-          "url": "https://www.everyeye.it/notizie/gta-6-non-pc-fan-tornano-red-dead-redemption-2-cosa-migliore-abbiamo-914312.html",
-          "published": "2026-11-30T10:33:00+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count",
-          "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
-          "published": "2026-11-30T10:33:53+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-          "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
-          "published": "2026-11-30T11:11:29+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "amid-anybody-anything-attempt-avowed-bethesda",
-      "score": 45.8,
-      "already_proposed": false,
-      "headline": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-      "topics": [
-        "xbox",
-        "aaa",
-        "industria"
-      ],
-      "age_hours": 16.4,
-      "signals": {
-        "coverage": 0.67,
-        "velocity": 0.75,
-        "it_gap": 0.67,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.76,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Kotaku",
-        "PC Gamer",
-        "Rock Paper Shotgun"
+        "IGN"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 9,
-        "median_views": 7,
-        "top_views": 1228,
-        "top_title": "Four Fallout Games in Development: Bethesda Says Nobody Is Being Forced #fallout4"
+        "video_count": 10,
+        "median_views": 30574,
+        "top_views": 86832,
+        "top_title": "GTA 6 NEW UPDATE is HUGE! (GTA 6 Online News, First Person & Money Glitches FIXED)"
       },
-      "youtube_query": "nobody forcing anybody anything don",
+      "youtube_query": "person glitch gta patched hours",
       "related": [
         {
-          "headline": "Guide: The Game Awards 2026: Date, Start Times & Everything You Need To Know",
+          "headline": "Beer Cans, Freight Trucks, And Cop Blocking: 5 Incredible GTA 6 Heist Strats Players Have Found",
           "shared_terms": [
-            "everything"
-          ]
-        },
-        {
-          "headline": "Fanatical’s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title",
-          "shared_terms": [
-            "latest"
-          ]
-        },
-        {
-          "headline": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
-          "shared_terms": [
-            "boss"
+            "found"
           ]
         }
       ],
       "articles": [
         {
-          "source": "PC Gamer",
-          "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-          "published": "2026-11-30T00:23:33+00:00"
-        },
-        {
           "source": "IGN",
-          "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
-          "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
-          "published": "2026-11-30T06:24:02+00:00"
+          "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
+          "url": "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
+          "published": "2026-12-01T12:22:02+00:00"
         },
         {
-          "source": "Rock Paper Shotgun",
-          "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
-          "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
-          "published": "2026-11-30T13:30:00+00:00"
+          "source": "Eurogamer",
+          "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+          "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+          "published": "2026-12-01T15:18:20+00:00"
         },
         {
-          "source": "Kotaku",
-          "title": "Bethesda Boss Says ‘Nobody’s Forcing Anybody to Build Anything They Don’t Want To’",
-          "url": "https://kotaku.com/bethesda-boss-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-2001001893",
-          "published": "2026-11-30T14:49:29+00:00"
+          "source": "GameSpot",
+          "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
+          "url": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
+          "published": "2026-12-01T15:29:24+00:00"
         }
       ]
     },
     {
-      "story_id": "bethesda-breath-clip-confirms-creating-day",
-      "score": 43.4,
+      "story_id": "2027-address-approval-because-canceled-cancelled",
+      "score": 56.9,
       "already_proposed": false,
-      "headline": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+      "headline": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
       "topics": [
-        "xbox"
+        "steam",
+        "indie",
+        "storie"
       ],
-      "age_hours": 15.4,
+      "age_hours": 26.1,
       "signals": {
-        "coverage": 0.67,
-        "velocity": 0.75,
-        "it_gap": 0.67,
-        "yt_demand": 0.07,
+        "coverage": 1.0,
+        "velocity": 0.33,
+        "it_gap": 1.0,
+        "yt_demand": 0.47,
         "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.81,
+        "topic": 1.0,
+        "freshness": 0.21,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
+        "GameSpot",
+        "GamesIndustry",
         "PC Gamer",
-        "Polygon",
+        "Rock Paper Shotgun",
         "VGC"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 10,
-        "median_views": 558,
-        "top_views": 44155,
-        "top_title": "Todd Howard working hard for the past 8 years to produce a 1 minute trailer #elderscrolls"
+        "median_views": 21889,
+        "top_views": 84282,
+        "top_title": "Steam Is Drowning in AI Slop (And Valve Just Hit Pause)"
       },
-      "youtube_query": "elder scrolls sentinel howard todd",
+      "youtube_query": "february fest steam valve cancels",
       "related": [
         {
-          "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+          "headline": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
           "shared_terms": [
-            "hold"
+            "works"
           ]
         },
         {
-          "headline": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+          "headline": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Choice",
           "shared_terms": [
-            "confirms"
+            "fire"
+          ]
+        },
+        {
+          "headline": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+          "shared_terms": [
+            "indie"
           ]
         }
       ],
       "articles": [
         {
+          "source": "GameSpot",
+          "title": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+          "url": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+          "published": "2026-11-30T21:33:37+00:00"
+        },
+        {
           "source": "PC Gamer",
-          "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-          "published": "2026-11-30T01:23:19+00:00"
+          "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+          "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+          "published": "2026-11-30T23:20:43+00:00"
         },
         {
           "source": "Eurogamer",
-          "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
-          "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
-          "published": "2026-11-30T12:53:20+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Todd Howard says The Elder Scrolls 6: Sentinel’s progress is ‘where we planned to be’, with most of the studio now on it",
-          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
-          "published": "2026-11-30T13:27:47+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "The Elder Scrolls 6 Officially Gets New Update From Bethesda",
-          "url": "https://www.polygon.com/elder-scrolls-6-sentinel-update-todd-howard/",
-          "published": "2026-11-30T16:21:31+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "birthday-dawn-foundations-future-legends-murderous",
-      "score": 42.4,
-      "already_proposed": false,
-      "headline": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 4.1,
-      "signals": {
-        "coverage": 0.5,
-        "velocity": 1.0,
-        "it_gap": 0.5,
-        "yt_demand": 0.03,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GamesIndustry",
-        "PC Gamer",
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 5,
-        "median_views": 93,
-        "top_views": 1020,
-        "top_title": "LES SORTIES JEUX VIDÉO DE LA SEMAINE 🔥 Rayman Legends Retold, Dawn of War IV, Xenoblade 3..."
-      },
-      "youtube_query": "legends retold war dawn rayman",
-      "related": [
-        {
-          "headline": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
-          "shared_terms": [
-            "region"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
-          "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
-          "published": "2026-11-30T12:43:00+00:00"
+          "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+          "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+          "published": "2026-12-01T09:04:20+00:00"
         },
         {
           "source": "GamesIndustry",
-          "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
-          "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
-          "published": "2026-11-30T13:10:10+00:00"
+          "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+          "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+          "published": "2026-12-01T09:20:40+00:00"
         },
         {
-          "source": "PC Gamer",
-          "title": "Here's the Dawn of War 4 release time for your region",
-          "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
-          "published": "2026-11-30T13:32:54+00:00"
+          "source": "VGC",
+          "title": "Valve has cancelled its February 2027 Steam Next Fest so it can take time to improve how it works",
+          "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/",
+          "published": "2026-12-01T09:58:59+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
+          "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+          "published": "2026-12-01T13:54:20+00:00"
         }
       ]
     },
     {
-      "story_id": "achieved-album-billboard-close-done-else",
-      "score": 41.9,
+      "story_id": "2027-adorable-beyond-confirmed-cons-controllers",
+      "score": 49.5,
       "already_proposed": false,
-      "headline": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+      "headline": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
       "topics": [
-        "aaa"
+        "nintendo"
       ],
-      "age_hours": 5.1,
+      "age_hours": 9.7,
       "signals": {
         "coverage": 0.5,
         "velocity": 1.0,
         "it_gap": 0.5,
-        "yt_demand": 0.01,
+        "yt_demand": 0.31,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "GameSpot",
-        "IGN",
-        "Polygon"
+        "Kotaku",
+        "Nintendo Life",
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 8,
-        "top_views": 8,
-        "top_title": "The GTA 6 soundtrack hit number one!"
+        "video_count": 10,
+        "median_views": 9508,
+        "top_views": 1606349,
+        "top_title": "Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2"
       },
-      "youtube_query": "ever video gta number else",
+      "youtube_query": "date release beyond kirby world",
       "related": [
         {
-          "headline": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
+          "headline": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
           "shared_terms": [
-            "close"
+            "special"
+          ]
+        },
+        {
+          "headline": "Kirby Has A Gun, And He’s Bringing It To Switch 2 Next March",
+          "shared_terms": [
+            "controllers"
+          ]
+        },
+        {
+          "headline": "I Didn’t Know How Much I Wanted To Play Another Animal Well Until I Tried This Adorable Puzzle Adventure",
+          "shared_terms": [
+            "adorable"
           ]
         }
       ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
-          "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
-          "published": "2026-11-30T11:38:09+00:00"
+          "source": "Nintendo Life",
+          "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
+          "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
+          "published": "2026-12-01T13:58:00+00:00"
         },
         {
-          "source": "GameSpot",
-          "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
-          "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
-          "published": "2026-11-30T12:07:47+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "GTA 6 Sets a New Record No Other Video Game Has Ever Come Close To",
-          "url": "https://www.polygon.com/gta-6-album-billboard-200-chart/",
-          "published": "2026-11-30T16:25:01+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "100-achievements-bug-days-gta-massive",
-      "score": 39.7,
-      "already_proposed": false,
-      "headline": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-      "topics": [
-        "xbox",
-        "aaa"
-      ],
-      "age_hours": 2.9,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.04,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "Kotaku"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 9,
-        "median_views": 152,
-        "top_views": 3912,
-        "top_title": "Someone Already 100%'d GTA 6 in 9 Days 😳 #shorts"
-      },
-      "youtube_query": "rockstar players gta nine unlocking",
-      "related": [
-        {
-          "headline": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-          "shared_terms": [
-            "massive"
-          ]
-        },
-        {
-          "headline": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
-          "shared_terms": [
-            "person"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-          "published": "2026-11-30T13:55:00+00:00"
+          "source": "VGC",
+          "title": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+          "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+          "published": "2026-12-01T14:04:32+00:00"
         },
         {
           "source": "Kotaku",
-          "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
-          "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
-          "published": "2026-11-30T15:45:30+00:00"
+          "title": "Kirby And The World Beyond Gets Its 2027 Release Date And Some Adorable Pink Joy-Cons",
+          "url": "https://kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063",
+          "published": "2026-12-01T14:12:27+00:00"
         }
       ]
     },
     {
-      "story_id": "biggest-far-fix-fixes-glitches-gta",
-      "score": 39.0,
+      "story_id": "analyst-chunk-console-deck-gta-launch",
+      "score": 42.5,
       "already_proposed": false,
-      "headline": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
+      "headline": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
       "topics": [
-        "xbox",
+        "pc_gaming",
+        "steam",
         "aaa"
       ],
-      "age_hours": 5.7,
+      "age_hours": 6.5,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.01,
+        "yt_demand": 0.06,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer",
-        "Pure Xbox"
+        "GameSpot",
+        "IGN"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 9,
-        "median_views": 13,
-        "top_views": 18150,
-        "top_title": "100+ Fixes! GTA 6 Just Got The Biggest Update Since Launch!"
+        "video_count": 2,
+        "median_views": 379,
+        "top_views": 379,
+        "top_title": "Steam en problemas? El impacto real de GTA 6 📉 #gaming #gta6"
       },
-      "youtube_query": "biggest update gta glitches includes",
-      "related": [],
-      "articles": [
+      "youtube_query": "steam gta revenue analyst took",
+      "related": [
         {
-          "source": "Pure Xbox",
-          "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
-          "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
-          "published": "2026-11-30T11:03:00+00:00"
+          "headline": "The only Steam Deck dock you'll ever need is a very reasonable $22 today",
+          "shared_terms": [
+            "deck"
+          ]
         },
         {
-          "source": "Eurogamer",
-          "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-          "published": "2026-11-30T11:17:20+00:00"
+          "headline": "All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy",
+          "shared_terms": [
+            "november"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
+          "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
+          "published": "2026-12-01T17:09:37+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+          "url": "https://www.ign.com/articles/gta-6-steam-deck-streaming-impressions",
+          "published": "2026-12-01T18:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "000-003-details-gta-notes-official",
-      "score": 38.7,
+      "story_id": "2025-breaking-crime-friendslop-gta-hit",
+      "score": 41.0,
       "already_proposed": false,
-      "headline": "GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes",
+      "headline": "Game Pass Is About To Get Steam’s Big Crime Sim Friendslop Hit Of 2025",
       "topics": [
-        "playstation",
+        "xbox",
+        "steam",
         "aaa"
       ],
-      "age_hours": 6.3,
+      "age_hours": 4.7,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN",
-        "Push Square"
+        "Kotaku",
+        "Polygon"
       ],
       "coverage_it": [],
       "youtube": {
@@ -579,32 +329,188 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "003 patch gta rolling releases",
-      "related": [],
+      "youtube_query": "sim crime hit pass steam",
+      "related": [
+        {
+          "headline": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+          "shared_terms": [
+            "breaking"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes",
-          "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
-          "published": "2026-11-30T10:30:19+00:00"
+          "source": "Kotaku",
+          "title": "Game Pass Is About To Get Steam’s Big Crime Sim Friendslop Hit Of 2025",
+          "url": "https://kotaku.com/game-pass-is-about-to-get-steams-big-crime-sim-friendslop-hit-of-2025-2001002149",
+          "published": "2026-12-01T19:00:55+00:00"
         },
         {
-          "source": "Push Square",
-          "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
-          "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
-          "published": "2026-11-30T10:35:00+00:00"
+          "source": "Polygon",
+          "title": "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
+          "url": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving/",
+          "published": "2026-12-01T21:36:58+00:00"
         }
       ]
     },
     {
-      "story_id": "beyond-cyber-deals-drops-handful-metroid",
+      "story_id": "challenging-grotti-gta-guide-itali-rhino",
+      "score": 39.1,
+      "already_proposed": false,
+      "headline": "How to steal the Grotti Itali RSX in GTA 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 8.4,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1098,
+        "top_views": 25129,
+        "top_title": "You can steal cars straight off a GTA 6 dealership floor 🏎️"
+      },
+      "youtube_query": "steal gta itali grotti rsx",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "How to steal the Grotti Itali RSX in GTA 6",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+          "published": "2026-12-01T15:19:04+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/",
+          "published": "2026-12-01T17:21:12+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "card-fans-key-kirby-latest-lets",
+      "score": 38.7,
+      "already_proposed": false,
+      "headline": "Nintendo Once Again Lets Down Fans Of Physical Media With Kirby’s Game Key Card",
+      "topics": [
+        "nintendo",
+        "feel_good"
+      ],
+      "age_hours": 7.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "card key kirby lets media",
+      "related": [
+        {
+          "headline": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+          "shared_terms": [
+            "once"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Nintendo Once Again Lets Down Fans Of Physical Media With Kirby’s Game Key Card",
+          "url": "https://kotaku.com/kirby-and-the-world-beyond-game-key-card-nintendo-games-preservation-2001002077",
+          "published": "2026-12-01T16:00:12+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "The Latest Kirby Is On A Game-Key Card, And Players Have Some Thoughts",
+          "url": "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/",
+          "published": "2026-12-01T16:11:49+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "arkane-blade-close-dead-finalizing-isn",
+      "score": 38.5,
+      "already_proposed": false,
+      "headline": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 5.9,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.08,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Game Developer",
+        "GameSpot"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 650,
+        "top_views": 650,
+        "top_title": "MARVEL’S BLADE GAME IS OFFICIALLY RELEASING IN 2028!!! 🎮🩸"
+      },
+      "youtube_query": "close report lyon arkane xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
+          "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/",
+          "published": "2026-12-01T17:44:49+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+          "published": "2026-12-01T21:13:48+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "age-blizzard-charge-dark-dedicated-establishes",
       "score": 36.4,
       "already_proposed": false,
-      "headline": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+      "headline": "Former WoW lead who pulled the MMO out of its dark age now in charge of 'a dedicated team' for Blizzard's legacy games",
       "topics": [
-        "nintendo"
+        "xbox"
       ],
-      "age_hours": 6.6,
+      "age_hours": 12.1,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
@@ -616,7 +522,68 @@
         "weak_format": false
       },
       "coverage_en": [
-        "IGN",
+        "Game Developer",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "dedicated blizzard team former pulled",
+      "related": [
+        {
+          "headline": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
+          "shared_terms": [
+            "charge",
+            "legacy"
+          ]
+        },
+        {
+          "headline": "Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
+          "shared_terms": [
+            "lead"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Former WoW lead who pulled the MMO out of its dark age now in charge of 'a dedicated team' for Blizzard's legacy games",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/",
+          "published": "2026-12-01T11:38:11+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Blizzard establishes a team dedicated to managing older titles",
+          "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+          "published": "2026-12-01T20:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bringing-controllers-gun-joy-kirby-march",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Kirby Has A Gun, And He’s Bringing It To Switch 2 Next March",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 9.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
         "Nintendo Life"
       ],
       "coverage_it": [],
@@ -626,208 +593,64 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "monday cyber switch spiciest handful",
+      "youtube_query": "kirby switch gun bringing march",
       "related": [
         {
-          "headline": "Fanatical's Black Friday Sale Has Thousands of PC Game Deals",
+          "headline": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details",
           "shared_terms": [
-            "deals"
+            "bringing"
           ]
         },
         {
-          "headline": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+          "headline": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
           "shared_terms": [
-            "drops"
+            "controllers"
+          ]
+        },
+        {
+          "headline": "Marathon Keeps Becoming More Like Destiny As It Builds Toward A Big 2.0 Anniversary In March: ‘We Keep Discovering What The Game Can Be’",
+          "shared_terms": [
+            "march"
           ]
         }
       ],
       "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Kirby Has A Gun, And He’s Bringing It To Switch 2 Next March",
+          "url": "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/",
+          "published": "2026-12-01T14:01:07+00:00"
+        },
         {
           "source": "Nintendo Life",
-          "title": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
-          "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
-          "published": "2026-11-30T10:10:00+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Metroid Prime 4: Beyond Drops to $30 on Switch 2 for Cyber Monday",
-          "url": "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday",
-          "published": "2026-11-30T14:22:13+00:00"
+          "title": "Nintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-new-kirby-themed-joy-con-controllers-for-switch-2",
+          "published": "2026-12-01T14:17:00+00:00"
         }
       ]
     },
     {
-      "story_id": "dream-father-influence-intention-playstation-reveals",
-      "score": 35.7,
+      "story_id": "2027-ahead-april-classic-lufia-package",
+      "score": 36.4,
       "already_proposed": false,
-      "headline": "'I Had A Dream' - Father Of PlayStation Reveals His 'Secret Intention' To Influence The Xbox",
+      "headline": "Classic SNES RPGs Lufia I & II Will Rise On Switch 1 & 2 April 2027",
       "topics": [
-        "playstation",
-        "xbox",
-        "easter_egg"
+        "nintendo"
       ],
-      "age_hours": 3.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "secret intention father dream playstation",
-      "related": [
-        {
-          "headline": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
-          "shared_terms": [
-            "influence"
-          ]
-        },
-        {
-          "headline": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-          "shared_terms": [
-            "playstation"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "'I Had A Dream' - Father Of PlayStation Reveals His 'Secret Intention' To Influence The Xbox",
-          "url": "https://www.purexbox.com/news/2026/11/i-had-a-dream-father-of-playstation-reveals-his-secret-intention-to-influence-the-xbox",
-          "published": "2026-11-30T13:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "enix-fantasy-final-hook-players-plummets",
-      "score": 35.7,
-      "already_proposed": false,
-      "headline": "Final Fantasy 7 Rebirth Price Plummets on PS5 as Square Enix Tries to Hook Players Before Revelation",
-      "topics": [
-        "playstation",
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 0.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "revelation price square hook enix",
-      "related": [],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Final Fantasy 7 Rebirth Price Plummets on PS5 as Square Enix Tries to Hook Players Before Revelation",
-          "url": "https://www.pushsquare.com/news/2026/11/final-fantasy-7-rebirth-price-plummets-on-ps5-as-square-enix-tries-to-hook-players-before-revelation",
-          "published": "2026-11-30T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "200-album-auto-becoming-billboard-dettaglio",
-      "score": 34.6,
-      "already_proposed": false,
-      "headline": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No. 1 On The Billboard Top 200",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 5.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.22,
-        "yt_demand": 0.02,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku",
-        "VGC"
-      ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 44,
-        "top_views": 3062,
-        "top_title": "GTA 6's Album Is Now No. 1 in America 🎮"
-      },
-      "youtube_query": "reach top soundtrack album theft",
-      "related": [],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No. 1 On The Billboard Top 200",
-          "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
-          "published": "2026-11-30T11:00:24+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
-          "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
-          "published": "2026-11-30T16:24:41+00:00"
-        },
-        {
-          "source": "SpazioGames",
-          "title": "Grand Theft Auto VI, c’è un dettaglio che ha fatto penare Rockstar",
-          "url": "https://www.spaziogames.it/notizie/grand-theft-auto-vi-il-dettaglio-che-ha-fatto-penare-rockstar",
-          "published": "2026-11-30T16:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "closes-coverage-gamecentral-metro-shuts-years",
-      "score": 34.2,
-      "already_proposed": false,
-      "headline": "Metro closes GameCentral after 16 years of coverage",
-      "topics": [],
-      "age_hours": 5.2,
+      "age_hours": 8.2,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "GamesIndustry",
-        "VGC"
+        "Nintendo Life",
+        "Rock Paper Shotgun"
       ],
       "coverage_it": [],
       "youtube": {
@@ -836,37 +659,170 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "metro gamecentral years coverage closes",
-      "related": [],
-      "articles": [
+      "youtube_query": "snes april rpgs lufia classic",
+      "related": [
         {
-          "source": "VGC",
-          "title": "Metro closes GameCentral after 16 years of coverage",
-          "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
-          "published": "2026-11-30T11:33:35+00:00"
+          "headline": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
+          "shared_terms": [
+            "sounding"
+          ]
         },
         {
-          "source": "GamesIndustry",
-          "title": "Metro's GameCentral shuts down after 23 years",
-          "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
-          "published": "2026-11-30T14:49:40+00:00"
+          "headline": "All the RPS Supporter rewards for November 2026: Tortured princes, warring states, and the rise of the Bird Guy",
+          "shared_terms": [
+            "rise"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Classic SNES RPGs Lufia I & II Will Rise On Switch 1 & 2 April 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/classic-snes-rpgs-lufia-i-and-ii-will-rise-on-switch-1-and-2-april-2027",
+          "published": "2026-12-01T15:30:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April",
+          "url": "https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april",
+          "published": "2026-12-01T22:58:10+00:00"
         }
       ]
     },
     {
-      "story_id": "confirmed-remakes-remasters-six-xbox",
-      "score": 33.5,
+      "story_id": "actual-cancelling-cut-dealing-dropped-else",
+      "score": 36.4,
       "already_proposed": false,
-      "headline": "Six Remasters & Remakes Are All Confirmed For Xbox This Week",
+      "headline": "\"They cut off everyone else's legs instead of dealing with the actual problem\" –  The industry reacts to Valve cancelling Steam Next Fest",
       "topics": [
-        "xbox",
-        "aaa"
+        "steam"
       ],
-      "age_hours": 4.8,
+      "age_hours": 5.8,
       "signals": {
-        "coverage": 0.17,
+        "coverage": 0.33,
         "velocity": 1.0,
-        "it_gap": 0.17,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "GamesIndustry"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "fest steam actual everyone legs",
+      "related": [
+        {
+          "headline": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+          "shared_terms": [
+            "industry"
+          ]
+        },
+        {
+          "headline": "One Of Pokémon’s Best Collaborations Is Still Being Scalped Years Later, So A Fan’s Mother Hand-Painted Its Most Iconic Piece Instead",
+          "shared_terms": [
+            "instead"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" –  The industry reacts to Valve cancelling Steam Next Fest",
+          "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+          "published": "2026-12-01T17:53:20+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Looking For Game Is Picking Up What Steam Next Fest Dropped",
+          "url": "https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped/",
+          "published": "2026-12-01T22:46:52+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "arkane-blade-complicated-deal-hope-keeps",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 5.4,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "deal arkane blade complicated uncertain",
+      "related": [
+        {
+          "headline": "Classic SNES RPGs Lufia I & II Will Rise On Switch 1 & 2 April 2027",
+          "shared_terms": [
+            "sounding"
+          ]
+        },
+        {
+          "headline": "Marathon Keeps Becoming More Like Destiny As It Builds Toward A Big 2.0 Anniversary In March: ‘We Keep Discovering What The Game Can Be’",
+          "shared_terms": [
+            "keeps"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
+          "url": "https://kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
+          "published": "2026-12-01T18:16:22+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+          "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+          "published": "2026-12-01T18:54:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ambientato-announces-annunciato-giappone-kaguyahime-layton",
+      "score": 36.3,
+      "already_proposed": false,
+      "headline": "Level-5 Reveals Yet Another Professor Layton Game, The Second In A New Trilogy",
+      "topics": [
+        "playstation",
+        "steam"
+      ],
+      "age_hours": 11.2,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
@@ -874,7 +830,71 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Pure Xbox"
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "level professor layton ambientato sarà",
+      "related": [
+        {
+          "headline": "Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
+          "shared_terms": [
+            "trilogy"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Level-5 Reveals Yet Another Professor Layton Game, The Second In A New Trilogy",
+          "url": "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy",
+          "published": "2026-12-01T12:30:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Level-5 Announces Another Professor Layton Game Before PS5's New World of Steam Is Even Out",
+          "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out",
+          "published": "2026-12-01T12:30:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Level-5 ha annunciato Professor Layton to Tsukiyomi no Kaguyahime, che sarà ambientato in Giappone",
+          "url": "https://multiplayer.it/notizie/professor-layton-to-tsukiyomi-no-kaguyahime-annunciato-il-prossimo-capitolo-sara-ambientato-in-giappone.html",
+          "published": "2026-12-01T14:00:28+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "collaborations-fan-hand-iconic-instead-later",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "One Of Pokémon’s Best Collaborations Is Still Being Scalped Years Later, So A Fan’s Mother Hand-Painted Its Most Iconic Piece Instead",
+      "topics": [
+        "pokemon",
+        "easter_egg",
+        "feel_good"
+      ],
+      "age_hours": 8.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
       ],
       "coverage_it": [],
       "youtube": {
@@ -883,14 +903,21 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "remasters remakes confirmed six xbox",
-      "related": [],
+      "youtube_query": "collaborations hand painted scalped mother",
+      "related": [
+        {
+          "headline": "\"They cut off everyone else's legs instead of dealing with the actual problem\" –  The industry reacts to Valve cancelling Steam Next Fest",
+          "shared_terms": [
+            "instead"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "Pure Xbox",
-          "title": "Six Remasters & Remakes Are All Confirmed For Xbox This Week",
-          "url": "https://www.purexbox.com/news/2026/11/six-remasters-and-remakes-are-all-confirmed-for-xbox-this-week",
-          "published": "2026-11-30T12:00:00+00:00"
+          "source": "Kotaku",
+          "title": "One Of Pokémon’s Best Collaborations Is Still Being Scalped Years Later, So A Fan’s Mother Hand-Painted Its Most Iconic Piece Instead",
+          "url": "https://kotaku.com/pokemon-van-gogh-card-pikachu-painting-grey-felt-hat-2001002075",
+          "published": "2026-12-01T15:00:09+00:00"
         }
       ]
     }
