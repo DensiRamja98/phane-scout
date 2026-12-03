@@ -1,0 +1,1003 @@
+{
+  "generated_at": "2026-12-03T04:48:53.303204+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "access-announced-data-date-debuts-decay",
+      "score": 67.5,
+      "already_proposed": false,
+      "headline": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
+      "topics": [
+        "playstation",
+        "xbox",
+        "steam"
+      ],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.53,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "Kotaku",
+        "PC Gamer",
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 28492,
+        "top_views": 253092,
+        "top_title": "State of Decay 3: Official Early Access Release Date Trailer"
+      },
+      "youtube_query": "early access decay state date",
+      "related": [
+        {
+          "headline": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+          "shared_terms": [
+            "finds"
+          ]
+        },
+        {
+          "headline": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
+          "shared_terms": [
+            "divorce"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
+          "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+          "published": "2026-12-02T15:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "State Of Decay 3 Gets Early Access Release Date & New Publisher Following Xbox Split",
+          "url": "https://www.purexbox.com/news/2026/12/state-of-decay-3-gets-early-access-release-date-and-new-publisher-following-xbox-split",
+          "published": "2026-12-02T15:30:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "State of Decay 3 Debuts First in Early Access on PC, with a Full PS5 Version Later",
+          "url": "https://www.pushsquare.com/news/2026/12/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later",
+          "published": "2026-12-02T15:45:00+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "State of Decay 3 trova un nuovo publisher: l'Early Access ha una data su PC",
+          "url": "https://www.everyeye.it/notizie/state-of-decay-3-trova-publisher-early-access-data-pc-914864.html",
+          "published": "2026-12-02T15:53:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
+          "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+          "published": "2026-12-02T15:55:56+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
+          "url": "https://kotaku.com/state-of-decay-3-finally-has-an-early-access-release-date-six-years-after-being-announced-but-not-on-xbox-2001002654",
+          "published": "2026-12-02T16:45:18+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+          "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+          "published": "2026-12-02T17:52:30+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "State Of Decay 3 Launches In Early Access This March, But PS5 Players Will Have To Wait",
+          "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/",
+          "published": "2026-12-02T17:53:02+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-brand-credits-day-doomsday-leaks",
+      "score": 61.7,
+      "already_proposed": false,
+      "headline": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 12.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.98,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 183715,
+        "top_views": 2277122,
+        "top_title": "Dr Doom Collects Dr Strange | Spiderman Brand New Day Post credit Scene with English Subtitles "
+      },
+      "youtube_query": "brand day credits doomsday scene",
+      "related": [
+        {
+          "headline": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+          "shared_terms": [
+            "leaks"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
+          "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649",
+          "published": "2026-12-02T16:30:35+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
+          "url": "https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/",
+          "published": "2026-12-02T20:47:19+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "comparison-dropped-ever-graphics-hero-launches",
+      "score": 53.8,
+      "already_proposed": false,
+      "headline": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
+      "topics": [
+        "nintendo",
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 17.8,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.14,
+        "it_gap": 0.56,
+        "yt_demand": 0.74,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.68,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "IGN",
+        "Nintendo Life",
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Tom's Hardware IT"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 55087,
+        "top_views": 120133,
+        "top_title": "Das ist SO viel mehr als \"nur\" ein gutes Remake! - Rayman Legends Retold im Test / Review"
+      },
+      "youtube_query": "retold legends rayman reviews ps5",
+      "related": [
+        {
+          "headline": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
+          "shared_terms": [
+            "graphics"
+          ]
+        },
+        {
+          "headline": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+          "shared_terms": [
+            "hero"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Review: Rayman Legends Retold (Switch 2) - One Of The Best 2D Platformers Ever, Again",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/rayman-legends-retold",
+          "published": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Review: Rayman Legends Retold (PS5) - The Hero with No Limbs Still Has Legs",
+          "url": "https://www.pushsquare.com/reviews/ps5/rayman-legends-retold",
+          "published": "2026-12-02T11:00:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Rayman Legends Retold review",
+          "url": "https://www.eurogamer.net/rayman-legends-retold-review",
+          "published": "2026-12-02T11:00:30+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "The First Reviews Have Dropped For Rayman Legends Retold, Launches On Xbox This Thursday",
+          "url": "https://www.purexbox.com/news/2026/12/the-first-reviews-have-dropped-for-rayman-legends-retold-launches-on-xbox-this-thursday",
+          "published": "2026-12-02T12:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Rayman Legends Retold Review",
+          "url": "https://www.ign.com/articles/rayman-legends-retold-review",
+          "published": "2026-12-02T12:05:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold",
+          "published": "2026-12-02T13:30:00+00:00"
+        },
+        {
+          "source": "Tom's Hardware IT",
+          "title": "Recensione Rayman Legends Retold",
+          "url": "https://www.tomshw.it/videogioco/recensione-rayman-legends-retold",
+          "published": "2026-12-02T15:30:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Video: Rayman Legends: Retold Side-By-Side Graphics Comparison (Switch 2, PS5, Xbox)",
+          "url": "https://www.nintendolife.com/news/2026/12/video-rayman-legends-retold-side-by-side-graphics-comparison-switch-2-ps5-xbox",
+          "published": "2026-12-03T00:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-biggest-box-buy-code-despite",
+      "score": 50.0,
+      "already_proposed": false,
+      "headline": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 220,
+        "top_views": 1241,
+        "top_title": "Why GTA 6 Might Not Have A Disc #gta6 #gaming #shorts"
+      },
+      "youtube_query": "physical gta box code despite",
+      "related": [
+        {
+          "headline": "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
+          "shared_terms": [
+            "biggest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
+          "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026",
+          "published": "2026-12-02T16:00:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
+          "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+          "published": "2026-12-02T16:02:57+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+          "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+          "published": "2026-12-02T18:58:20+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+          "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+          "published": "2026-12-02T20:26:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "campaign-classic-dark-deserved-elaborate-essential",
+      "score": 43.3,
+      "already_proposed": false,
+      "headline": "Thief: The Dark Project Remastered review",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 14.8,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.5,
+        "it_gap": 0.67,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.84,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Nintendo Life",
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1469,
+        "top_views": 225239,
+        "top_title": "So They Finally Remastered Thief..."
+      },
+      "youtube_query": "remastered thief project dark stealth",
+      "related": [
+        {
+          "headline": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April",
+          "shared_terms": [
+            "classic"
+          ]
+        },
+        {
+          "headline": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+          "shared_terms": [
+            "return"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Thief: The Dark Project Remastered review",
+          "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+          "published": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Review: Thief: The Dark Project Remastered (Switch 2) - Groundbreaking, Silly Stealth Makes A Faithfully Frustrating Return",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/thief-the-dark-project-remastered-nintendo-switch-2-edition",
+          "published": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+          "published": "2026-12-02T16:28:38+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
+          "url": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
+          "published": "2026-12-02T17:27:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "capcom-com-filled-hours-hunter-monster",
+      "score": 41.6,
+      "already_proposed": false,
+      "headline": "Review: Monster Hunter Wilds (Switch 2) - A Wild Port Filled With Capcom's Seikret Sauce",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.24,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 5838,
+        "top_views": 15858,
+        "top_title": "Reviewing Monster Hunter Wilds on the Switch 2 - Heavy Wings"
+      },
+      "youtube_query": "monster hunter wilds switch port",
+      "related": [
+        {
+          "headline": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
+          "shared_terms": [
+            "hours"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Review: Monster Hunter Wilds (Switch 2) - A Wild Port Filled With Capcom's Seikret Sauce",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds",
+          "published": "2026-12-02T15:00:00+00:00"
+        },
+        {
+          "source": "SpazioGames",
+          "title": "Com'è Monster Hunter Wilds su Nintendo Switch 2?",
+          "url": "https://www.spaziogames.it/recensioni/come-monster-hunter-wilds-su-nintendo-switch-2",
+          "published": "2026-12-02T15:00:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
+          "url": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
+          "published": "2026-12-02T15:04:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Round Up: The Reviews Are In For Monster Hunter Wilds' Switch 2 Port",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port",
+          "published": "2026-12-03T03:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-aaa-action-adventure-announces-comedy",
+      "score": 41.4,
+      "already_proposed": false,
+      "headline": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 14.8,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.75,
+        "it_gap": 0.44,
+        "yt_demand": 0.17,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.84,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "IGN",
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 2876,
+        "top_views": 22974,
+        "top_title": "Rockstar Games Co-Founder Signs Deal for AAA Open-World 'Satirical' Game - IGN Daily Fix"
+      },
+      "youtube_query": "gta houser dan open world",
+      "related": [
+        {
+          "headline": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
+          "shared_terms": [
+            "forma"
+          ]
+        },
+        {
+          "headline": "Bastano 12,38€ per un regalo Star Wars firmato Funko Pop! D-O",
+          "shared_terms": [
+            "development"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+          "url": "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+          "published": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "GTA 5 And Red Dead Redemption 2 Writer Dan Houser Says His New Comedy Open-World Game Is Headed For A 2027 Reveal",
+          "url": "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650",
+          "published": "2026-12-02T17:00:08+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+          "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+          "published": "2026-12-02T17:32:20+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+          "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+          "published": "2026-12-02T21:13:12+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Uno dei papà di GTA torna alla satira: prende forma il suo nuovo open world AAA",
+          "url": "https://www.everyeye.it/notizie/papa-gta-torna-satira-prende-forma-open-world-aaa-914931.html",
+          "published": "2026-12-02T22:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announces-ceo-clancy-dan-departure-leaving",
+      "score": 41.1,
+      "already_proposed": false,
+      "headline": "Twitch’s CEO Is Leaving",
+      "topics": [],
+      "age_hours": 11.3,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 449,
+        "top_views": 272410,
+        "top_title": "Twitch CEO Leaving"
+      },
+      "youtube_query": "twitch ceo clancy dan leaving",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Twitch’s CEO Is Leaving",
+          "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
+          "published": "2026-12-02T17:29:32+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Twitch CEO Dan Clancy Announces Shock Departure",
+          "url": "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
+          "published": "2026-12-02T17:52:24+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Twitch CEO Dan Clancy is stepping down",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
+          "published": "2026-12-02T19:02:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "because-completely-cut-devastating-devs-due",
+      "score": 37.9,
+      "already_proposed": false,
+      "headline": "Former id Software devs say Xbox’s layoffs were ‘just shocking’ because it was a lean studio with ‘nowhere to cut’",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 13.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.91,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "layoffs software devs former xbox",
+      "related": [
+        {
+          "headline": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed",
+          "shared_terms": [
+            "size"
+          ]
+        },
+        {
+          "headline": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+          "shared_terms": [
+            "team"
+          ]
+        },
+        {
+          "headline": "GTA 6 Is An Unexpected Time Capsule For A Real-Life Town That Was Partially Destroyed",
+          "shared_terms": [
+            "unexpected"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Former id Software devs say Xbox’s layoffs were ‘just shocking’ because it was a lean studio with ‘nowhere to cut’",
+          "url": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/",
+          "published": "2026-12-02T15:09:29+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
+          "url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
+          "published": "2026-12-03T00:11:29+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "finally-image-iron-leaks-man-officially",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 12.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "iron trailer man image sanctioned",
+      "related": [
+        {
+          "headline": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
+          "shared_terms": [
+            "teaser"
+          ]
+        },
+        {
+          "headline": "Il primo trailer di Star Wars: Starfighter è il più visto nella storia della saga",
+          "shared_terms": [
+            "officially",
+            "sets"
+          ]
+        },
+        {
+          "headline": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
+          "shared_terms": [
+            "leaks"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+          "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
+          "published": "2026-12-02T16:49:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "After Leaks, We’re Finally Getting An Officially Sanctioned Iron Man Trailer",
+          "url": "https://kotaku.com/marvel-iron-man-video-game-trailer-announcement-date-2001002661",
+          "published": "2026-12-02T17:15:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "apparently-considered-discovered-fans-gta-protagonist",
+      "score": 36.2,
+      "already_proposed": false,
+      "headline": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+      "topics": [
+        "aaa",
+        "easter_egg",
+        "feel_good"
+      ],
+      "age_hours": 4.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 33,
+        "top_views": 33,
+        "top_title": "GTA 6's Secret Third Protagonist? #gta6 #shorts"
+      },
+      "youtube_query": "discovered third apparently protagonist references",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+          "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+          "published": "2026-12-03T00:32:49+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "80k-approval-backlog-breaks-consequences-debt",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game’s Launch Up",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 13.9,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.89,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Steam Buries Food Devils Launch Visibility | AllGaming #Shorts"
+      },
+      "youtube_query": "food devils launch steam sexy",
+      "related": [],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game’s Launch Up",
+          "url": "https://www.gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up/",
+          "published": "2026-12-02T14:52:16+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch",
+          "url": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
+          "published": "2026-12-02T17:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "binaries-citing-console-copyright-efforts-enorme",
+      "score": 35.2,
+      "already_proposed": false,
+      "headline": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
+      "topics": [
+        "pc_gaming",
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 11.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 58,
+        "top_views": 58,
+        "top_title": "GTA 6 PC Port: Take-Two Targets 7,900 GitHub Repositories"
+      },
+      "youtube_query": "porting gta binaries citing copyright",
+      "related": [
+        {
+          "headline": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+          "shared_terms": [
+            "github"
+          ]
+        },
+        {
+          "headline": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+          "shared_terms": [
+            "leaked"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "11 unofficial GTA 6 PC porting efforts taken off the streets after Take-Two launch copyright raid on GitHub, citing fears about \"leaked console binaries\"",
+          "url": "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-taken-off-the-streets-after-take-two-launch-copyright-raid-on-github-citing-fears-about-leaked-console-binaries",
+          "published": "2026-12-02T17:21:50+00:00"
+        },
+        {
+          "source": "SpazioGames",
+          "title": "GTA 6, la stretta di Take-Two sui porting PC è enorme",
+          "url": "https://www.spaziogames.it/notizie/gta-6-la-stretta-di-take-two-riaccende-un-vecchio-dubbio",
+          "published": "2026-12-02T17:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "charts-climb-gta-influencing-loads-xbox",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 11.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "influencing loads charts climb xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
+          "published": "2026-12-02T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "banned-budget-horror-horse-making-steam",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "The Horse Horror Game Banned From Steam Is Still On Its Way To Making Its Budget Back",
+      "topics": [
+        "steam",
+        "industria"
+      ],
+      "age_hours": 11.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "banned budget horse horror making",
+      "related": [
+        {
+          "headline": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+          "shared_terms": [
+            "making"
+          ]
+        },
+        {
+          "headline": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
+          "shared_terms": [
+            "horror"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "The Horse Horror Game Banned From Steam Is Still On Its Way To Making Its Budget Back",
+          "url": "https://kotaku.com/the-horse-horror-game-banned-from-steam-is-still-on-its-way-to-making-its-budget-back-2001002647",
+          "published": "2026-12-02T17:30:54+00:00"
+        }
+      ]
+    }
+  ]
+}
