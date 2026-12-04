@@ -1,0 +1,954 @@
+{
+  "generated_at": "2026-12-04T05:50:40.836590+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "acquires-activision-devastating-develop-halo-handing",
+      "score": 41.7,
+      "already_proposed": false,
+      "headline": "Xbox Officially Acquires New Studio To Develop The Next Halo Game",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 12.3,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.98,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Game Developer",
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 3,
+        "top_views": 3,
+        "top_title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires..."
+      },
+      "youtube_query": "develop acquires halo activision devastating",
+      "related": [
+        {
+          "headline": "Part spirited samurai, part nimble ninja, Nioh 3 is one of 2026's sharpest Soulslikes",
+          "shared_terms": [
+            "part"
+          ]
+        },
+        {
+          "headline": "Sony Subsidiary Aniplex Remembers to Bring The House in Fata Morgana Dev's New Title to PS5",
+          "shared_terms": [
+            "title"
+          ]
+        },
+        {
+          "headline": "The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward",
+          "shared_terms": [
+            "industry"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Xbox Officially Acquires New Studio To Develop The Next Halo Game",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game",
+          "published": "2026-12-03T17:33:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+          "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+          "published": "2026-12-03T18:18:10+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Activision acquires Methodical Games to develop next Halo title",
+          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+          "published": "2026-12-03T20:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cheats-codes-ending-gta-lux-secret",
+      "score": 41.5,
+      "already_proposed": false,
+      "headline": "I Suffered Through GTA 6′s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It",
+      "topics": [
+        "aaa",
+        "easter_egg",
+        "industria"
+      ],
+      "age_hours": 10.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 39,
+        "top_views": 59,
+        "top_title": "Beat Tenebrae Lux in 22:11 for the TRUE ending in GTA 6"
+      },
+      "youtube_query": "unlock gta ending lux tenebrae",
+      "related": [
+        {
+          "headline": "GTA 6’s Biggest Secret Was Staring Us In The Face The Whole Time",
+          "shared_terms": [
+            "secret"
+          ]
+        },
+        {
+          "headline": "All active Petit Planet codes for December 2026 at launch",
+          "shared_terms": [
+            "codes"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "I Suffered Through GTA 6′s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It",
+          "url": "https://kotaku.com/i-suffered-through-gta-6s-tenebrae-lux-secret-ending-for-you-heres-how-to-unlock-it-2001003323",
+          "published": "2026-12-03T19:30:29+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "GTA 6 cheats: All the codes and how to unlock them",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/",
+          "published": "2026-12-04T01:01:39+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "activision-affida-announced-developer-era-fine",
+      "score": 40.0,
+      "already_proposed": false,
+      "headline": "Halo's New Developer Announced by Activision",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 1.0,
+        "it_gap": 0.28,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.96,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN",
+        "Kotaku",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Everyeye",
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "halo activision reveals studio affida",
+      "related": [
+        {
+          "headline": "Il producer di Resident Evil Requiem ci aggiorna sullo sviluppo della prima espansione",
+          "shared_terms": [
+            "sviluppo"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Halo's New Developer Announced by Activision",
+          "url": "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
+          "published": "2026-12-03T17:05:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Activision Reveals Who’s Making The Next Halo Game",
+          "url": "https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/",
+          "published": "2026-12-03T17:05:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Activision Reveals New Studio Making The Next Halo Game",
+          "url": "https://kotaku.com/activision-reveals-new-studio-making-the-next-halo-game-2001003324",
+          "published": "2026-12-03T17:15:37+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Activision affida a Methodical Games lo sviluppo del prossimo Halo",
+          "url": "https://multiplayer.it/notizie/activision-affida-a-methodical-games-lo-sviluppo-del-prossimo-halo.html",
+          "published": "2026-12-03T17:26:04+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Activision reveals new studio to lead next Halo game",
+          "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+          "published": "2026-12-03T17:30:32+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Halo, è la fine di un'era? Activision affida il prossimo gioco a un nuovo studio",
+          "url": "https://www.everyeye.it/notizie/halo-era-activision-affida-prossimo-gioco-studio-915114.html",
+          "published": "2026-12-03T18:01:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "New Halo Developer Announced as Methodical Games, Under Activision",
+          "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
+          "published": "2026-12-03T19:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announces-anxiety-based-carve-crave-creator",
+      "score": 38.9,
+      "already_proposed": false,
+      "headline": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 8.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 925,
+        "top_views": 3116,
+        "top_title": "Roadless - Officia Announcement Trailer"
+      },
+      "youtube_query": "roadless roadwarden world rpg text",
+      "related": [
+        {
+          "headline": "Backbone Announces Neo Controller, Finally Brings Game Streaming To Roku",
+          "shared_terms": [
+            "announces"
+          ]
+        },
+        {
+          "headline": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
+          "shared_terms": [
+            "open"
+          ]
+        },
+        {
+          "headline": "PUBG Creator’s Independent Studio Had Grand Ambitions, Now It’s Filed For Bankruptcy",
+          "shared_terms": [
+            "creator"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
+          "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
+          "published": "2026-12-03T21:49:01+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "\"We carve, we crave\": Roadwarden developer Moral Anxiety announces Roadless, a new party-based fantasy RPG set in the same world",
+          "url": "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-moral-anxiety-announces-roadless-a-new-party-based-fantasy-rpg-set-in-the-same-world",
+          "published": "2026-12-03T22:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "activision-contract-crunch-guaranteed-guardrails-implementat",
+      "score": 38.3,
+      "already_proposed": false,
+      "headline": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Game Developer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "contract union activision unilateral worker",
+      "related": [
+        {
+          "headline": "Call Of Duty QA Union Declares Victory, Improving Pay And Working Conditions",
+          "shared_terms": [
+            "victory"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+          "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+          "published": "2026-12-03T16:59:50+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Activision QA testers win a victory with a ratified union contract",
+          "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+          "published": "2026-12-03T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alien-annunciata-dello-fps-iconic-nightdive",
+      "score": 37.0,
+      "already_proposed": false,
+      "headline": "Alien Trilogy torna a terrorizzarci: annunciata la remaster dello storico FPS",
+      "topics": [
+        "playstation",
+        "aaa"
+      ],
+      "age_hours": 8.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 73,
+        "top_views": 26728,
+        "top_title": "Alien Trilogy Definitive Edition Reveal | Nightdive Studios"
+      },
+      "youtube_query": "alien trilogy fps remaster nightdive",
+      "related": [],
+      "articles": [
+        {
+          "source": "Everyeye",
+          "title": "Alien Trilogy torna a terrorizzarci: annunciata la remaster dello storico FPS",
+          "url": "https://www.everyeye.it/notizie/alien-trilogy-torna-terrorizzarci-annunciata-remaster-storico-fps-915144.html",
+          "published": "2026-12-03T21:02:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
+          "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
+          "published": "2026-12-03T21:15:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5",
+          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
+          "published": "2026-12-04T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "awards-emblem-fire-gacha-lose-nominated",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Here Are the 8 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "voice awards gacha lose nominated",
+      "related": [
+        {
+          "headline": "Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone",
+          "shared_terms": [
+            "players"
+          ]
+        },
+        {
+          "headline": "Nearly 50 Games Are Coming To Switch eShop This Week (North America)",
+          "shared_terms": [
+            "ocarina"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Here Are the 8 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
+          "url": "https://www.pushsquare.com/news/2026/12/here-are-the-8-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
+          "published": "2026-12-03T18:45:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
+          "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice",
+          "published": "2026-12-04T03:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bundles-console-demand-hard-making-model",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 7.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "pre order refurbished sony ps5s",
+      "related": [
+        {
+          "headline": "GTA 6 Had a Profound Impact on Other AAA PS5 Games",
+          "shared_terms": [
+            "slim"
+          ]
+        },
+        {
+          "headline": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+          "shared_terms": [
+            "people"
+          ]
+        },
+        {
+          "headline": "Larian says Divinity will go hard on 'world changes', and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them",
+          "shared_terms": [
+            "hard"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
+          "url": "https://kotaku.com/refurbished-ps5s-are-so-hard-to-get-sony-is-making-people-pre-order-them-2001003422",
+          "published": "2026-12-03T22:47:55+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
+          "url": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+          "published": "2026-12-03T23:29:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "baldur-boss-choices-crowd-day-details",
+      "score": 35.3,
+      "already_proposed": false,
+      "headline": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
+      "topics": [],
+      "age_hours": 7.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 210,
+        "top_views": 210,
+        "top_title": "Larian’s New RPG Makes BG3 Look Tiny 🎮 #larian #shorts"
+      },
+      "youtube_query": "baldur gate larian divinity vincke",
+      "related": [
+        {
+          "headline": "Granblue Fantasy: Relink Switch 2 Update & New Outfits Now Available, Here Are All The Details",
+          "shared_terms": [
+            "details"
+          ]
+        },
+        {
+          "headline": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
+          "shared_terms": [
+            "studios"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
+          "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
+          "published": "2026-12-03T22:01:49+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
+          "url": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
+          "published": "2026-12-03T22:07:08+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
+          "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+          "published": "2026-12-03T22:33:45+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-action-campaign-dlc-early-fight",
+      "score": 34.2,
+      "already_proposed": false,
+      "headline": "Fight the Great War as three rodent action heroes in Mouse: PI For Hire’s new DLC campaign",
+      "topics": [],
+      "age_hours": 8.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "hire dlc mouse great rodent",
+      "related": [
+        {
+          "headline": "Impressions: Xenoblade Chronicles 3 Gets A Stellar Upgrade On Switch 2, But Heroes' Vault Lets It Down",
+          "shared_terms": [
+            "heroes"
+          ]
+        },
+        {
+          "headline": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
+          "shared_terms": [
+            "campaign"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Fight the Great War as three rodent action heroes in Mouse: PI For Hire’s new DLC campaign",
+          "url": "https://www.pcgamer.com/games/fps/fight-the-great-war-as-three-rodent-action-heroes-in-mouse-pi-for-hires-new-dlc-campaign/",
+          "published": "2026-12-03T21:00:44+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Mouse: P.I. For Hire DLC Releasing Early 2027",
+          "url": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/",
+          "published": "2026-12-03T21:48:38+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "closing-elder-forums-layoffs-massive-months",
+      "score": 33.7,
+      "already_proposed": false,
+      "headline": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 7.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 11,
+        "top_views": 11,
+        "top_title": "ZeniMax Closing Elder Scrolls Forums"
+      },
+      "youtube_query": "elder forums closing months layoffs",
+      "related": [
+        {
+          "headline": "Prime Video's Official The Boys Replacement Reveals New Look at Series",
+          "shared_terms": [
+            "official"
+          ]
+        },
+        {
+          "headline": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
+          "shared_terms": [
+            "studios"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Months after massive Xbox layoffs, ZeniMax Online Studios is closing the official Elder Scrolls Online forums",
+          "url": "https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/",
+          "published": "2026-12-03T21:58:08+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-brand-campaign-dark-featuring-garrett",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
+      "topics": [
+        "steam",
+        "aaa"
+      ],
+      "age_hours": 8.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "actor remastered featuring onto garrett",
+      "related": [
+        {
+          "headline": "LOL, LMAO, The Spider-Man: Brand New Day Re-Release Has Second Post-Credits Scene Leading Into X-Men",
+          "shared_terms": [
+            "brand"
+          ]
+        },
+        {
+          "headline": "Rumour: Elden Ring Dev FromSoftware Set to Unveil Ambitious New Project at The Game Awards",
+          "shared_terms": [
+            "project"
+          ]
+        },
+        {
+          "headline": "Fight the Great War as three rodent action heroes in Mouse: PI For Hire’s new DLC campaign",
+          "shared_terms": [
+            "campaign"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
+          "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
+          "published": "2026-12-03T21:20:57+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-announced-baldur-character-creation-customise",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
+      "topics": [
+        "pc_gaming",
+        "feel_good"
+      ],
+      "age_hours": 7.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "customise genitals show lizard wanted",
+      "related": [
+        {
+          "headline": "Three More Games Added To Xbox Game Pass, Highlighted By A Massive ARC Raiders Surprise",
+          "shared_terms": [
+            "surprise"
+          ]
+        },
+        {
+          "headline": "GTA 6: All Randy’s Wish List car locations",
+          "shared_terms": [
+            "list"
+          ]
+        },
+        {
+          "headline": "The Witcher 4 Reveal Teased for The Game Awards 2026",
+          "shared_terms": [
+            "guest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
+          "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
+          "published": "2026-12-03T22:05:25+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Everything announced at the PC Gaming Show: Most Wanted 2026",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
+          "published": "2026-12-03T22:11:09+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
+          "url": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
+          "published": "2026-12-03T22:11:36+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "aims-definitive-experience-fight-flight-forge",
+      "score": 33.3,
+      "already_proposed": false,
+      "headline": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+      "topics": [],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "motive iron man aims tony",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+          "published": "2026-12-03T16:01:20+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Motive’s Iron Man Looks Pretty Sick In Its First Trailer",
+          "url": "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305",
+          "published": "2026-12-03T16:06:56+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "biggest-face-gta-secret-staring-whole",
+      "score": 32.8,
+      "already_proposed": false,
+      "headline": "GTA 6’s Biggest Secret Was Staring Us In The Face The Whole Time",
+      "topics": [
+        "aaa",
+        "easter_egg"
+      ],
+      "age_hours": 13.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.93,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "staring whole secret face biggest",
+      "related": [
+        {
+          "headline": "Nintendo Mobile Game 'Pictonico' Adds Game Pack Vol. 3 And Pet Face Support",
+          "shared_terms": [
+            "face"
+          ]
+        },
+        {
+          "headline": "I Suffered Through GTA 6′s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It",
+          "shared_terms": [
+            "secret"
+          ]
+        },
+        {
+          "headline": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
+          "shared_terms": [
+            "biggest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "GTA 6’s Biggest Secret Was Staring Us In The Face The Whole Time",
+          "url": "https://kotaku.com/grand-theft-auto-6-gta-6-tomas-reveal-baby-child-necklace-2001003301",
+          "published": "2026-12-03T16:30:08+00:00"
+        }
+      ]
+    }
+  ]
+}
