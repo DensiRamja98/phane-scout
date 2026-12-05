@@ -1,0 +1,739 @@
+{
+  "generated_at": "2026-12-05T14:11:15.555376+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "2026-dlc-forget-metroidvania-silksong-steam",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+      "topics": [
+        "nintendo",
+        "steam"
+      ],
+      "age_hours": 3.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "metroidvania silksong forget steam dlc",
+      "related": [
+        {
+          "headline": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+          "shared_terms": [
+            "forget"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+          "url": "https://www.polygon.com/monomoon-pc-recommendation/",
+          "published": "2026-12-05T11:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "confirmed-plush-pok-mon-release-revealed-starter",
+      "score": 32.0,
+      "already_proposed": false,
+      "headline": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 12.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 226,
+        "top_views": 226,
+        "top_title": "The first Pokémon Winds & Waves product is here, and it's plushies"
+      },
+      "youtube_query": "winds plush worldwide waves starter",
+      "related": [
+        {
+          "headline": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+          "shared_terms": [
+            "confirmed"
+          ]
+        },
+        {
+          "headline": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+          "shared_terms": [
+            "revealed"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+          "published": "2026-12-05T01:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "chronicles-edition-impressions-round-switch-xenoblade",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 11.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "round xenoblade chronicles impressions edition",
+      "related": [
+        {
+          "headline": "Path of Exile 2: First Impressions of the Big 1.0 Release",
+          "shared_terms": [
+            "impressions"
+          ]
+        },
+        {
+          "headline": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+          "shared_terms": [
+            "edition"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+          "published": "2026-12-05T02:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "books-expansive-fantasy-worldbuilding",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "8 Fantasy Books With the Most Expansive Worldbuilding",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 9.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "worldbuilding expansive books fantasy",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "8 Fantasy Books With the Most Expansive Worldbuilding",
+          "url": "https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/",
+          "published": "2026-12-05T05:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "battle-delisted-eshop-grid-power-psa",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "topics": [
+        "industria"
+      ],
+      "age_hours": 8.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "grid rangers psa power delisted",
+      "related": [
+        {
+          "headline": "10+ Xbox Games Are Out Today, Including A New Co-op Game About Digging A Hole (December 4)",
+          "shared_terms": [
+            "today"
+          ]
+        },
+        {
+          "headline": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+          "shared_terms": [
+            "eshop"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+          "published": "2026-12-05T06:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "calvin-classic-final-hobbes-later-love",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "33 Years Later, the Best 'Calvin and Hobbes' Quote About Love Is Still an All-Time Classic",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 5.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "quote later years calvin classic",
+      "related": [
+        {
+          "headline": "AMD conferma lo sviluppo del neural rendering: nuove tecnologie grafiche e supporto FSR per le vecchie GPU",
+          "shared_terms": [
+            "love"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "33 Years Later, the Best 'Calvin and Hobbes' Quote About Love Is Still an All-Time Classic",
+          "url": "https://www.polygon.com/calvin-hobbes-love/",
+          "published": "2026-12-05T09:00:17+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
+          "url": "https://www.polygon.com/peanuts-best-peppermint-patty-quote/",
+          "published": "2026-12-05T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2099-blade-canceled-forget-meets-ridley",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 4.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sci westworld 2099 meets scott",
+      "related": [
+        {
+          "headline": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+          "shared_terms": [
+            "forget"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+          "url": "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
+          "published": "2026-12-05T10:05:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "13th-december-guide-ps5",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 2.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "13th guide december ps5",
+      "related": [
+        {
+          "headline": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+          "shared_terms": [
+            "guide"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)",
+          "url": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
+          "published": "2026-12-05T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "effects-feasible-hill-immediately-integrate-mod",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 0.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "integrate stopped sound effects superb",
+      "related": [
+        {
+          "headline": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+          "shared_terms": [
+            "hill",
+            "silent"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+          "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+          "published": "2026-12-05T13:53:04+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "edition-enhanced-offer-origins-rayman-separately",
+      "score": 30.5,
+      "already_proposed": false,
+      "headline": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ubisoft offer separately enhanced edition",
+      "related": [
+        {
+          "headline": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+          "shared_terms": [
+            "edition"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+          "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+          "published": "2026-12-05T00:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "25th-anniversary-avatars-celebrated-daxter-jak",
+      "score": 30.4,
+      "already_proposed": false,
+      "headline": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 13.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.91,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "25th celebrated theme avatars daxter",
+      "related": [
+        {
+          "headline": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+          "shared_terms": [
+            "anniversary"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+          "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+          "published": "2026-12-05T00:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "amid-backlash-boss-layton-level-professor",
+      "score": 30.3,
+      "already_proposed": false,
+      "headline": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 13.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.89,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "backlash restrictions relax promises streaming",
+      "related": [
+        {
+          "headline": "Unity Promises AI Vibecoding Tools That Would Let Anyone Make A Game Without Even Booting Its Engine",
+          "shared_terms": [
+            "promises"
+          ]
+        },
+        {
+          "headline": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
+          "shared_terms": [
+            "amid"
+          ]
+        },
+        {
+          "headline": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+          "shared_terms": [
+            "streaming"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+          "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+          "published": "2026-12-05T00:15:44+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cartoons-ever-pluto-streaming",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+      "topics": [],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "pluto cartoons streaming ever",
+      "related": [
+        {
+          "headline": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+          "shared_terms": [
+            "streaming"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+          "url": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
+          "published": "2026-12-05T11:06:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "biggest-colony-developer-generation-indigenous-issues",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+      "topics": [],
+      "age_hours": 2.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "tackling generation colony small indigenous",
+      "related": [
+        {
+          "headline": "'Xbox Enjoyed The Biggest Jump' - Series X|S Sales Increase By Over 250% In Latest UK Data",
+          "shared_terms": [
+            "biggest"
+          ]
+        },
+        {
+          "headline": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+          "shared_terms": [
+            "developer"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+          "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+          "published": "2026-12-05T11:40:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "weekend",
+      "score": 46.8,
+      "already_proposed": true,
+      "headline": "What are we all playing this weekend?",
+      "topics": [],
+      "age_hours": 5.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "skipped": "query troppo generica per misurare la storia"
+      },
+      "youtube_query": "weekend",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "What are we all playing this weekend?",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+          "published": "2026-12-05T09:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
