@@ -1,0 +1,669 @@
+{
+  "generated_at": "2026-12-06T14:18:09.827390+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "adds-breaks-concurrent-event-fortnite-fps",
+      "score": 56.4,
+      "already_proposed": false,
+      "headline": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
+      "topics": [],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1234252,
+        "top_views": 3717251,
+        "top_title": "🔴 FORTNITE NEW INFINITE SEASON!"
+      },
+      "youtube_query": "infinite fortnite season player live",
+      "related": [
+        {
+          "headline": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+          "shared_terms": [
+            "adds",
+            "mode"
+          ]
+        },
+        {
+          "headline": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
+          "shared_terms": [
+            "breaks"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
+          "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
+          "published": "2026-12-06T00:30:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "All new sprites in Fortnite Infinite Season 1",
+          "url": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
+          "published": "2026-12-06T02:11:21+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Fortnite Infinite: tutti i nuovi Spiritelli e le loro varianti",
+          "url": "https://www.everyeye.it/notizie/fortnite-infinite-spiritelli-varianti-915407.html",
+          "published": "2026-12-06T09:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "altro-boon-interviene-kombat-mortal-prossimo",
+      "score": 34.9,
+      "already_proposed": false,
+      "headline": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 8.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.19,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 3708,
+        "top_views": 35277,
+        "top_title": "Mortal Kombat could be getting REBOOTED again..."
+      },
+      "youtube_query": "boon mortal reboot kombat rumors",
+      "related": [
+        {
+          "headline": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
+          "shared_terms": [
+            "rumor"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+          "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+          "published": "2026-12-06T06:06:25+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Il prossimo Mortal Kombat sarà un altro reboot? Ed Boon interviene e smentisce i rumor",
+          "url": "https://multiplayer.it/notizie/il-prossimo-mortal-kombat-sara-un-altro-reboot-ed-boon-interviene-e-smentisce-i-rumor.html",
+          "published": "2026-12-06T11:03:44+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "america-clear-ever-gta-key-message",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 2.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "message key understanding ever clear",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+          "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+          "published": "2026-12-06T12:14:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "feature-pleasures-proustian-remakes-video",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Feature: The Proustian Pleasures Of Video Game Remakes",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 0.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "proustian remakes feature pleasures video",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Feature: The Proustian Pleasures Of Video Game Remakes",
+          "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
+          "published": "2026-12-06T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "obsession-ps5-rpg",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "This Is Your Next Free PS5 RPG Obsession",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 0.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "obsession rpg ps5",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "This Is Your Next Free PS5 RPG Obsession",
+          "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
+          "published": "2026-12-06T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "kick-month-reduced-xbox",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "30+ Xbox Games Are Reduced By 90-95% To Kick Off The New Month",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 0.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "kick reduced month xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "30+ Xbox Games Are Reduced By 90-95% To Kick Off The New Month",
+          "url": "https://www.purexbox.com/news/2026/12/30plus-xbox-games-are-reduced-by-90-95percent-to-kick-off-the-new-month",
+          "published": "2026-12-06T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "corporate-expand-jojamart-players-route-soulless",
+      "score": 29.3,
+      "already_proposed": false,
+      "headline": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "topics": [],
+      "age_hours": 11.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 16,
+        "top_views": 16,
+        "top_title": "Stardew Valley’s JojaMart Route Could Get a Major Upgrade"
+      },
+      "youtube_query": "theorizing expand soulless valley jojamart",
+      "related": [
+        {
+          "headline": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
+          "shared_terms": [
+            "players"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+          "published": "2026-12-06T02:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "daddy-detective-hero-hudson-overwatch-stylish",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "topics": [],
+      "age_hours": 9.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "hudson hero yet daddy overwatch",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+          "url": "https://www.polygon.com/overwatch-hudson-preview/",
+          "published": "2026-12-06T04:30:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-dlc-february-hire-invincible-mouse",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
+      "topics": [],
+      "age_hours": 8.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "unveils invincible february trio mouse",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
+          "published": "2026-12-06T05:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "among-babysitter-calvin-comic-funniest-history",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+      "topics": [],
+      "age_hours": 5.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "babysitter funniest among history quote",
+      "related": [
+        {
+          "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+          "shared_terms": [
+            "calvin",
+            "hobbes"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
+          "published": "2026-12-06T09:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "calvin-capture-christmas-classic-comics-hobbes",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+      "topics": [],
+      "age_hours": 4.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "capture comics magic classic christmas",
+      "related": [
+        {
+          "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+          "shared_terms": [
+            "calvin",
+            "hobbes"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+          "published": "2026-12-06T10:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "codebreaking-databases-delving-evocative-fascinating-inkle",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+      "topics": [],
+      "age_hours": 2.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "databases fascinating codebreaking puzzler inkle",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+          "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+          "published": "2026-12-06T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "dragon-monsters-quest-reviews-round-withered",
+      "score": 28.6,
+      "already_proposed": false,
+      "headline": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+      "topics": [],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.96,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "round withered monsters quest reviews",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+          "published": "2026-12-06T01:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "000-2026-actor-auto-bay-brian",
+      "score": 23.5,
+      "already_proposed": false,
+      "headline": "Game of the Month: Grand Theft Auto 6 (November 2026)",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 23.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.37,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "theft grand auto november stephen",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Game of the Month: Grand Theft Auto 6 (November 2026)",
+          "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
+          "published": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+          "published": "2026-12-06T11:39:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "papers-sunday",
+      "score": 30.7,
+      "already_proposed": true,
+      "headline": "The Sunday Papers",
+      "topics": [],
+      "age_hours": 4.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 498,
+        "top_views": 2851,
+        "top_title": "아내의 옷이 매일 사라졌다… 일요일에 도착한 이혼서류 #살아보니 #drama #시니어드라마 #오늘의사연 #쇼츠 #가족드라마 #가족갈등 #막장드라마 #부부갈등 #ai드라마"
+      },
+      "youtube_query": "papers sunday",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The Sunday Papers",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+          "published": "2026-12-06T10:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
