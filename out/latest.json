@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:18:09.827390+00:00",
+  "generated_at": "2026-12-07T16:50:55.315115+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,24 +10,30 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "adds-breaks-concurrent-event-fortnite-fps",
-      "score": 56.4,
+      "story_id": "asked-bethesda-build-cancer-chance-development",
+      "score": 41.8,
       "already_proposed": false,
-      "headline": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
-      "topics": [],
-      "age_hours": 13.8,
+      "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "topics": [
+        "xbox",
+        "feel_good"
+      ],
+      "age_hours": 18.6,
       "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.22,
-        "yt_demand": 1.0,
+        "coverage": 0.83,
+        "velocity": 0.6,
+        "it_gap": 0.56,
+        "yt_demand": 0.1,
         "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 0.9,
+        "topic": 0.67,
+        "freshness": 0.63,
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon",
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "PC Gamer",
         "Push Square"
       ],
       "coverage_it": [
@@ -35,115 +41,238 @@
       ],
       "youtube": {
         "video_count": 10,
-        "median_views": 1234252,
-        "top_views": 3717251,
-        "top_title": "🔴 FORTNITE NEW INFINITE SEASON!"
+        "median_views": 979,
+        "top_views": 1796,
+        "top_title": "【エルダースクロールズ6】「プレイできないまま死ぬのが怖い」難病のファンをベセスダが招待！100分先行プレイ #Shorts #TES6"
       },
-      "youtube_query": "infinite fortnite season player live",
+      "youtube_query": "bethesda elder scrolls sentinel fan",
       "related": [
         {
-          "headline": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+          "headline": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
           "shared_terms": [
-            "adds",
-            "mode"
+            "version"
           ]
         },
         {
-          "headline": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
+          "headline": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
           "shared_terms": [
-            "breaks"
+            "launch"
           ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
-          "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
-          "published": "2026-12-06T00:30:00+00:00"
         },
         {
-          "source": "Polygon",
-          "title": "All new sprites in Fortnite Infinite Season 1",
-          "url": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
-          "published": "2026-12-06T02:11:21+00:00"
-        },
-        {
-          "source": "Everyeye",
-          "title": "Fortnite Infinite: tutti i nuovi Spiritelli e le loro varianti",
-          "url": "https://www.everyeye.it/notizie/fortnite-infinite-spiritelli-varianti-915407.html",
-          "published": "2026-12-06T09:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "altro-boon-interviene-kombat-mortal-prossimo",
-      "score": 34.9,
-      "already_proposed": false,
-      "headline": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 8.2,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.19,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [
-        "Multiplayer"
-      ],
-      "youtube": {
-        "video_count": 6,
-        "median_views": 3708,
-        "top_views": 35277,
-        "top_title": "Mortal Kombat could be getting REBOOTED again..."
-      },
-      "youtube_query": "boon mortal reboot kombat rumors",
-      "related": [
-        {
-          "headline": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
+          "headline": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
           "shared_terms": [
-            "rumor"
+            "enough"
           ]
         }
       ],
       "articles": [
         {
           "source": "IGN",
-          "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-          "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
-          "published": "2026-12-06T06:06:25+00:00"
+          "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+          "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+          "published": "2026-12-06T22:14:21+00:00"
         },
         {
-          "source": "Multiplayer",
-          "title": "Il prossimo Mortal Kombat sarà un altro reboot? Ed Boon interviene e smentisce i rumor",
-          "url": "https://multiplayer.it/notizie/il-prossimo-mortal-kombat-sara-un-altro-reboot-ed-boon-interviene-e-smentisce-i-rumor.html",
-          "published": "2026-12-06T11:03:44+00:00"
+          "source": "PC Gamer",
+          "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+          "published": "2026-12-06T23:17:36+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Bethesda invita un fan malato a provare Elder Scrolls 6 Sentinel",
+          "url": "https://www.everyeye.it/notizie/bethesda-invita-fan-malato-provare-elder-scrolls-6-sentinel-915505.html",
+          "published": "2026-12-07T07:30:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+          "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+          "published": "2026-12-07T11:24:50+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "'A Dream Come True': Bethesda Gives Terminally Ill Fan a Chance to Play The Elder Scrolls 6: Sentinel",
+          "url": "https://www.pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel",
+          "published": "2026-12-07T15:00:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Bethesda Invites Man With Cancer To Play Elder Scrolls 6 After Fearing He Wouldn’t Live Long Enough To Play It",
+          "url": "https://www.gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it/",
+          "published": "2026-12-07T15:33:48+00:00"
         }
       ]
     },
     {
-      "story_id": "america-clear-ever-gta-key-message",
-      "score": 31.2,
+      "story_id": "adding-adds-aggiornamento-contender-content-due",
+      "score": 37.8,
       "already_proposed": false,
-      "headline": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "headline": "Game of the Year Contender Star Wars: Galactic Racer Adds Free PS5 Content Today",
       "topics": [
-        "aaa"
+        "playstation"
       ],
-      "age_hours": 2.1,
+      "age_hours": 6.8,
       "signals": {
-        "coverage": 0.17,
+        "coverage": 0.67,
         "velocity": 1.0,
-        "it_gap": 0.17,
+        "it_gap": 0.22,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Push Square",
+        "Rock Paper Shotgun",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Multiplayer",
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 20,
+        "top_views": 20,
+        "top_title": "Star Wars: Galactic Racer PS5 Speed Legends Update Trailer - Out Now #Shorts"
+      },
+      "youtube_query": "racer galactic star wars adds",
+      "related": [
+        {
+          "headline": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+          "shared_terms": [
+            "scenarios"
+          ]
+        },
+        {
+          "headline": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
+          "shared_terms": [
+            "multiplayer"
+          ]
+        },
+        {
+          "headline": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
+          "shared_terms": [
+            "today"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Game of the Year Contender Star Wars: Galactic Racer Adds Free PS5 Content Today",
+          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-contender-star-wars-galactic-racer-adds-free-ps5-content-today",
+          "published": "2026-12-07T10:00:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
+          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+          "published": "2026-12-07T10:08:30+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies",
+          "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
+          "published": "2026-12-07T10:27:36+00:00"
+        },
+        {
+          "source": "SpazioGames",
+          "title": "Due rivali storici si sfidano in Star Wars Galactic Racer",
+          "url": "https://www.spaziogames.it/notizie/star-wars-galactic-racer-due-rivali-tornano-in-pista",
+          "published": "2026-12-07T11:11:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Star Wars: Galactic Racer riceve l'aggiornamento \"Leggende della velocità\" con due piloti storici",
+          "url": "https://multiplayer.it/notizie/star-wars-galactic-racer-riceve-laggiornamento-leggende-della-velocita-con-due-piloti-storici.html",
+          "published": "2026-12-07T13:26:04+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
+          "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
+          "published": "2026-12-07T16:30:23+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bit-character-classic-content-dlc-emblem",
+      "score": 37.1,
+      "already_proposed": false,
+      "headline": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 12.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 165,
+        "top_views": 1275,
+        "top_title": "Nintendo News: Fire Emblem Fortune's Weave DLC Wave 2 Update! Free Character + Release Date"
+      },
+      "youtube_query": "weave expansion emblem fire fortune",
+      "related": [
+        {
+          "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+          "shared_terms": [
+            "version"
+          ]
+        },
+        {
+          "headline": "Superman actor David Corenswet Doesn't Know Whether He'll Play the Character after Man of Tomorrow",
+          "shared_terms": [
+            "character"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
+          "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
+          "published": "2026-12-07T04:00:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+          "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+          "published": "2026-12-07T11:22:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-awards-expect-reporter-shares-xbox",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Reporter Shares What To Expect From Xbox At The Game Awards 2026",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 5.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
@@ -151,7 +280,8 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer"
+        "IGN",
+        "Pure Xbox"
       ],
       "coverage_it": [],
       "youtube": {
@@ -160,33 +290,354 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "message key understanding ever clear",
+      "youtube_query": "expect awards 2026 shares reporter",
       "related": [],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-          "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-          "published": "2026-12-06T12:14:50+00:00"
+          "source": "Pure Xbox",
+          "title": "Reporter Shares What To Expect From Xbox At The Game Awards 2026",
+          "url": "https://www.purexbox.com/news/2026/12/reporter-shares-what-to-expect-from-xbox-at-the-game-awards-2026",
+          "published": "2026-12-07T11:15:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "What to Expect From The Game Awards 2026",
+          "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
+          "published": "2026-12-07T12:05:04+00:00"
         }
       ]
     },
     {
-      "story_id": "feature-pleasures-proustian-remakes-video",
-      "score": 31.2,
+      "story_id": "atlus-internally-officially-persona-remakes-reviewing",
+      "score": 36.4,
       "already_proposed": false,
-      "headline": "Feature: The Proustian Pleasures Of Video Game Remakes",
+      "headline": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus",
       "topics": [
         "aaa"
       ],
-      "age_hours": 0.3,
+      "age_hours": 3.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "atlus remakes persona officially reviewing",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus",
+          "url": "https://www.pushsquare.com/news/2026/12/we-are-reviewing-it-internally-persona-1-and-2-remakes-officially-being-weighed-up-by-atlus",
+          "published": "2026-12-07T13:30:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
+          "url": "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/",
+          "published": "2026-12-07T15:13:24+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alongside-chapter-creator-franchise-halo-helping",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 13.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.94,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "halo franchise creator open methodical",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+          "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+          "published": "2026-12-07T03:51:13+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Halo Co-Creator Is Open To Working Alongside Franchise's New Studio On Next Game",
+          "url": "https://www.purexbox.com/news/2026/12/halo-co-creator-is-open-to-working-alongside-franchises-new-studio-on-next-game",
+          "published": "2026-12-07T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "fan-fantasy-fiction-final-leak-media",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Final Fantasy 17 'Leak' Takes Social Media by Storm, But It Sounds Like Fan Fiction",
+      "topics": [
+        "aaa",
+        "feel_good",
+        "storie"
+      ],
+      "age_hours": 0.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sounds fiction leak social storm",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Final Fantasy 17 'Leak' Takes Social Media by Storm, But It Sounds Like Fan Fiction",
+          "url": "https://www.pushsquare.com/news/2026/12/final-fantasy-17-leak-takes-social-media-by-storm-but-it-sounds-like-fan-fiction",
+          "published": "2026-12-07T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "belle-bunch-bundle-christmas-discounts-edizioni",
+      "score": 34.1,
+      "already_proposed": false,
+      "headline": "Nintendo Switch: le 5 edizioni speciali più belle mai realizzate",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 6.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
         "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "nintendo switch bundle belle edizioni",
+      "related": [
+        {
+          "headline": "Feature: 40+ PS5 Games to Buy in PS Store's End of Year Discounts Sale (North America/Europe)",
+          "shared_terms": [
+            "discounts"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Everyeye",
+          "title": "Nintendo Switch: le 5 edizioni speciali più belle mai realizzate",
+          "url": "https://www.everyeye.it/notizie/nintendo-switch-5-edizioni-speciali-belle-realizzate-911796.html",
+          "published": "2026-12-07T10:30:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
+          "published": "2026-12-07T14:30:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
+          "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
+          "published": "2026-12-07T15:01:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "boon-boss-confirms-different-directions-four",
+      "score": 34.1,
+      "already_proposed": false,
+      "headline": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 5.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "kombat mortal boon netherrealm strade",
+      "related": [
+        {
+          "headline": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+          "shared_terms": [
+            "different"
+          ]
+        },
+        {
+          "headline": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away",
+          "shared_terms": [
+            "confirms",
+            "reboot"
+          ]
+        },
+        {
+          "headline": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+          "shared_terms": [
+            "boss"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+          "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+          "published": "2026-12-07T11:23:30+00:00"
+        },
+        {
+          "source": "SpazioGames",
+          "title": "Ed Boon svela nuove strade per il futuro di Mortal Kombat",
+          "url": "https://www.spaziogames.it/notizie/mortal-kombat-ed-boon-apre-a-piu-strade-per-la-saga",
+          "published": "2026-12-07T11:37:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
+          "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
+          "published": "2026-12-07T11:56:13+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "archive-body-development-donates-france-gta",
+      "score": 34.0,
+      "already_proposed": false,
+      "headline": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+      "topics": [
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 7.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GamesIndustry"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 48,
+        "top_views": 48,
+        "top_title": "GTA VI just joined Victor Hugo's library #gta6 #gtavi #shorts"
+      },
+      "youtube_query": "body france donates library national",
+      "related": [],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+          "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+          "published": "2026-12-07T09:28:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-beasts-cassette-cast-chill-march",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 7.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -200,33 +651,40 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "proustian remakes feature pleasures video",
+      "youtube_query": "sequel 2027 switch venturing chill",
       "related": [],
       "articles": [
         {
           "source": "Nintendo Life",
-          "title": "Feature: The Proustian Pleasures Of Video Game Remakes",
-          "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
-          "published": "2026-12-06T14:00:00+00:00"
+          "title": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
+          "published": "2026-12-07T09:30:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
+          "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
+          "published": "2026-12-07T12:30:00+00:00"
         }
       ]
     },
     {
-      "story_id": "obsession-ps5-rpg",
-      "score": 31.2,
+      "story_id": "content-ps5-rayman-remake-supporting-ubisoft",
+      "score": 33.5,
       "already_proposed": false,
-      "headline": "This Is Your Next Free PS5 RPG Obsession",
+      "headline": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
       "topics": [
-        "playstation"
+        "playstation",
+        "aaa"
       ],
-      "age_hours": 0.3,
+      "age_hours": 4.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -240,33 +698,41 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "obsession rpg ps5",
-      "related": [],
+      "youtube_query": "remake supporting ubisoft rayman content",
+      "related": [
+        {
+          "headline": "It’s OK Ubisoft, You Don’t Have To Make Beyond Good And Evil 2 Any More, I Lift The Curse",
+          "shared_terms": [
+            "ubisoft"
+          ]
+        }
+      ],
       "articles": [
         {
           "source": "Push Square",
-          "title": "This Is Your Next Free PS5 RPG Obsession",
-          "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
-          "published": "2026-12-06T14:00:00+00:00"
+          "title": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
+          "url": "https://www.pushsquare.com/news/2026/12/ubisoft-even-supporting-its-rayman-ps5-remake-with-new-content",
+          "published": "2026-12-07T12:15:00+00:00"
         }
       ]
     },
     {
-      "story_id": "kick-month-reduced-xbox",
-      "score": 31.2,
+      "story_id": "cheap-launch-path-remastered-series-title",
+      "score": 33.5,
       "already_proposed": false,
-      "headline": "30+ Xbox Games Are Reduced By 90-95% To Kick Off The New Month",
+      "headline": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
       "topics": [
-        "xbox"
+        "xbox",
+        "aaa"
       ],
-      "age_hours": 0.3,
+      "age_hours": 1.3,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -280,328 +746,58 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "kick reduced month xbox",
-      "related": [],
+      "youtube_query": "upgrade ultra title cheap launch",
+      "related": [
+        {
+          "headline": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+          "shared_terms": [
+            "remastered"
+          ]
+        },
+        {
+          "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+          "shared_terms": [
+            "launch"
+          ]
+        },
+        {
+          "headline": "Path of Exile 2 Finally Goes Free-to-Play This Week, But There's No 1.0 Pre-Load for New PS5 Players",
+          "shared_terms": [
+            "path"
+          ]
+        }
+      ],
       "articles": [
         {
           "source": "Pure Xbox",
-          "title": "30+ Xbox Games Are Reduced By 90-95% To Kick Off The New Month",
-          "url": "https://www.purexbox.com/news/2026/12/30plus-xbox-games-are-reduced-by-90-95percent-to-kick-off-the-new-month",
-          "published": "2026-12-06T14:00:00+00:00"
+          "title": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-series-xs-launch-title-gets-remastered-with-ultra-cheap-upgrade-path",
+          "published": "2026-12-07T15:30:00+00:00"
         }
       ]
     },
     {
-      "story_id": "corporate-expand-jojamart-players-route-soulless",
-      "score": 29.3,
+      "story_id": "matchmaking-mysteriously-portal-shut-valve",
+      "score": 33.5,
       "already_proposed": false,
-      "headline": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-      "topics": [],
-      "age_hours": 11.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 16,
-        "top_views": 16,
-        "top_title": "Stardew Valley’s JojaMart Route Could Get a Major Upgrade"
-      },
-      "youtube_query": "theorizing expand soulless valley jojamart",
-      "related": [
-        {
-          "headline": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
-          "shared_terms": [
-            "players"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
-          "published": "2026-12-06T02:39:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "daddy-detective-hero-hudson-overwatch-stylish",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-      "topics": [],
-      "age_hours": 9.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "hudson hero yet daddy overwatch",
-      "related": [],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-          "url": "https://www.polygon.com/overwatch-hudson-preview/",
-          "published": "2026-12-06T04:30:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2027-dlc-february-hire-invincible-mouse",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
-      "topics": [],
-      "age_hours": 8.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "unveils invincible february trio mouse",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Mouse: P.I. For Hire Unveils 'The Invincible Trio' DLC, Out February 2027",
-          "url": "https://www.nintendolife.com/news/2026/12/mouse-p-i-for-hire-unveils-the-invincible-trio-dlc-out-february-2027",
-          "published": "2026-12-06T05:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "among-babysitter-calvin-comic-funniest-history",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-      "topics": [],
-      "age_hours": 5.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "babysitter funniest among history quote",
-      "related": [
-        {
-          "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-          "shared_terms": [
-            "calvin",
-            "hobbes"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-          "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
-          "published": "2026-12-06T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "calvin-capture-christmas-classic-comics-hobbes",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-      "topics": [],
-      "age_hours": 4.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "capture comics magic classic christmas",
-      "related": [
-        {
-          "headline": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-          "shared_terms": [
-            "calvin",
-            "hobbes"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-          "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
-          "published": "2026-12-06T10:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "codebreaking-databases-delving-evocative-fascinating-inkle",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
-      "topics": [],
-      "age_hours": 2.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "databases fascinating codebreaking puzzler inkle",
-      "related": [],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
-          "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-          "published": "2026-12-06T12:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "dragon-monsters-quest-reviews-round-withered",
-      "score": 28.6,
-      "already_proposed": false,
-      "headline": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
-      "topics": [],
-      "age_hours": 12.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 0.96,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "round withered monsters quest reviews",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
-          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
-          "published": "2026-12-06T01:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "000-2026-actor-auto-bay-brian",
-      "score": 23.5,
-      "already_proposed": false,
-      "headline": "Game of the Month: Grand Theft Auto 6 (November 2026)",
+      "headline": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
       "topics": [
-        "aaa"
+        "steam",
+        "industria"
       ],
-      "age_hours": 23.3,
+      "age_hours": 1.3,
       "signals": {
-        "coverage": 0.33,
-        "velocity": 0.5,
-        "it_gap": 0.33,
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.37,
+        "topic": 0.67,
+        "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "PC Gamer",
-        "Push Square"
+        "Kotaku"
       ],
       "coverage_it": [],
       "youtube": {
@@ -610,58 +806,55 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "theft grand auto november stephen",
+      "youtube_query": "shut valve matchmaking mysteriously portal",
       "related": [],
       "articles": [
         {
-          "source": "Push Square",
-          "title": "Game of the Month: Grand Theft Auto 6 (November 2026)",
-          "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
-          "published": "2026-12-05T15:00:00+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-          "published": "2026-12-06T11:39:09+00:00"
+          "source": "Kotaku",
+          "title": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
+          "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
+          "published": "2026-12-07T15:30:56+00:00"
         }
       ]
     },
     {
-      "story_id": "papers-sunday",
-      "score": 30.7,
-      "already_proposed": true,
-      "headline": "The Sunday Papers",
-      "topics": [],
-      "age_hours": 4.3,
+      "story_id": "gta-hidden-missions-paranormal-secret",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "All Paranormal, Hidden and Secret missions in GTA 6",
+      "topics": [
+        "aaa",
+        "easter_egg"
+      ],
+      "age_hours": 0.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.07,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.0,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Rock Paper Shotgun"
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 498,
-        "top_views": 2851,
-        "top_title": "아내의 옷이 매일 사라졌다… 일요일에 도착한 이혼서류 #살아보니 #drama #시니어드라마 #오늘의사연 #쇼츠 #가족드라마 #가족갈등 #막장드라마 #부부갈등 #ai드라마"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "papers sunday",
+      "youtube_query": "paranormal missions secret hidden gta",
       "related": [],
       "articles": [
         {
-          "source": "Rock Paper Shotgun",
-          "title": "The Sunday Papers",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-          "published": "2026-12-06T10:00:00+00:00"
+          "source": "VGC",
+          "title": "All Paranormal, Hidden and Secret missions in GTA 6",
+          "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+          "published": "2026-12-07T16:00:06+00:00"
         }
       ]
     }
