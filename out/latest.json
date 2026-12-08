@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:50:55.315115+00:00",
+  "generated_at": "2026-12-08T16:32:33.998532+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,115 +10,147 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "asked-bethesda-build-cancer-chance-development",
-      "score": 41.8,
+      "story_id": "announced-astounded-awards-capcom-copies-despite",
+      "score": 46.4,
       "already_proposed": false,
-      "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "headline": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
       "topics": [
-        "xbox",
-        "feel_good"
+        "aaa"
       ],
-      "age_hours": 18.6,
+      "age_hours": 13.6,
       "signals": {
-        "coverage": 0.83,
-        "velocity": 0.6,
-        "it_gap": 0.56,
-        "yt_demand": 0.1,
+        "coverage": 0.67,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.01,
         "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.63,
+        "topic": 0.33,
+        "freshness": 0.91,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
-        "GameSpot",
-        "IGN",
+        "Nintendo Life",
         "PC Gamer",
         "Push Square"
       ],
-      "coverage_it": [
-        "Everyeye"
-      ],
+      "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 979,
-        "top_views": 1796,
-        "top_title": "【エルダースクロールズ6】「プレイできないまま死ぬのが怖い」難病のファンをベセスダが招待！100分先行プレイ #Shorts #TES6"
+        "video_count": 5,
+        "median_views": 16,
+        "top_views": 706,
+        "top_title": "Onimusha Hits 2 Million Sales"
       },
-      "youtube_query": "bethesda elder scrolls sentinel fan",
+      "youtube_query": "sword onimusha million sales slices",
       "related": [
         {
-          "headline": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
+          "headline": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
           "shared_terms": [
-            "version"
+            "past"
           ]
         },
         {
-          "headline": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
+          "headline": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
           "shared_terms": [
-            "launch"
-          ]
-        },
-        {
-          "headline": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
-          "shared_terms": [
-            "enough"
+            "announced"
           ]
         }
       ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
-          "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-          "published": "2026-12-06T22:14:21+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-          "published": "2026-12-06T23:17:36+00:00"
-        },
-        {
-          "source": "Everyeye",
-          "title": "Bethesda invita un fan malato a provare Elder Scrolls 6 Sentinel",
-          "url": "https://www.everyeye.it/notizie/bethesda-invita-fan-malato-provare-elder-scrolls-6-sentinel-915505.html",
-          "published": "2026-12-07T07:30:00+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
-          "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
-          "published": "2026-12-07T11:24:50+00:00"
+          "source": "Nintendo Life",
+          "title": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
+          "url": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
+          "published": "2026-12-08T02:55:00+00:00"
         },
         {
           "source": "Push Square",
-          "title": "'A Dream Come True': Bethesda Gives Terminally Ill Fan a Chance to Play The Elder Scrolls 6: Sentinel",
-          "url": "https://www.pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel",
-          "published": "2026-12-07T15:00:00+00:00"
+          "title": "The Outstanding Onimusha: Way of the Sword Surpasses 2 Million Sales Milestone",
+          "url": "https://www.pushsquare.com/news/2026/12/the-outstanding-onimusha-way-of-the-sword-surpasses-2-million-sales-milestone",
+          "published": "2026-12-08T03:30:00+00:00"
         },
         {
-          "source": "GameSpot",
-          "title": "Bethesda Invites Man With Cancer To Play Elder Scrolls 6 After Fearing He Wouldn’t Live Long Enough To Play It",
-          "url": "https://www.gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it/",
-          "published": "2026-12-07T15:33:48+00:00"
+          "source": "Eurogamer",
+          "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
+          "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+          "published": "2026-12-08T09:51:30+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+          "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+          "published": "2026-12-08T16:05:05+00:00"
         }
       ]
     },
     {
-      "story_id": "adding-adds-aggiornamento-contender-content-due",
-      "score": 37.8,
+      "story_id": "autosave-breaking-brings-bugs-critical-fixes",
+      "score": 43.3,
       "already_proposed": false,
-      "headline": "Game of the Year Contender Star Wars: Galactic Racer Adds Free PS5 Content Today",
+      "headline": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
       "topics": [
-        "playstation"
+        "aaa"
       ],
-      "age_hours": 6.8,
+      "age_hours": 4.6,
       "signals": {
-        "coverage": 0.67,
+        "coverage": 0.5,
         "velocity": 1.0,
-        "it_gap": 0.22,
-        "yt_demand": 0.01,
+        "it_gap": 0.5,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 391,
+        "top_views": 22828,
+        "top_title": "GTA 6 tem novo update, resolveram todos os problemas?"
+      },
+      "youtube_query": "fixes mission gta autosave bugs",
+      "related": [],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+          "published": "2026-12-08T11:55:01+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+          "published": "2026-12-08T12:21:30+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
+          "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+          "published": "2026-12-08T13:09:57+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cat-clip-debunks-fan-hedgehog-official",
+      "score": 41.3,
+      "already_proposed": false,
+      "headline": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 2.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.19,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
@@ -126,243 +158,228 @@
       },
       "coverage_en": [
         "Kotaku",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
-      ],
-      "coverage_it": [
-        "Multiplayer",
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 20,
-        "top_views": 20,
-        "top_title": "Star Wars: Galactic Racer PS5 Speed Legends Update Trailer - Out Now #Shorts"
-      },
-      "youtube_query": "racer galactic star wars adds",
-      "related": [
-        {
-          "headline": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-          "shared_terms": [
-            "scenarios"
-          ]
-        },
-        {
-          "headline": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
-          "shared_terms": [
-            "multiplayer"
-          ]
-        },
-        {
-          "headline": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
-          "shared_terms": [
-            "today"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Game of the Year Contender Star Wars: Galactic Racer Adds Free PS5 Content Today",
-          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-contender-star-wars-galactic-racer-adds-free-ps5-content-today",
-          "published": "2026-12-07T10:00:00+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
-          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
-          "published": "2026-12-07T10:08:30+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies",
-          "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
-          "published": "2026-12-07T10:27:36+00:00"
-        },
-        {
-          "source": "SpazioGames",
-          "title": "Due rivali storici si sfidano in Star Wars Galactic Racer",
-          "url": "https://www.spaziogames.it/notizie/star-wars-galactic-racer-due-rivali-tornano-in-pista",
-          "published": "2026-12-07T11:11:00+00:00"
-        },
-        {
-          "source": "Multiplayer",
-          "title": "Star Wars: Galactic Racer riceve l'aggiornamento \"Leggende della velocità\" con due piloti storici",
-          "url": "https://multiplayer.it/notizie/star-wars-galactic-racer-riceve-laggiornamento-leggende-della-velocita-con-due-piloti-storici.html",
-          "published": "2026-12-07T13:26:04+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
-          "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
-          "published": "2026-12-07T16:30:23+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "bit-character-classic-content-dlc-emblem",
-      "score": 37.1,
-      "already_proposed": false,
-      "headline": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 12.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.04,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.95,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
         "Nintendo Life"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 10,
-        "median_views": 165,
-        "top_views": 1275,
-        "top_title": "Nintendo News: Fire Emblem Fortune's Weave DLC Wave 2 Update! Free Character + Release Date"
+        "median_views": 3646,
+        "top_views": 34249,
+        "top_title": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 Movie)"
       },
-      "youtube_query": "weave expansion emblem fire fortune",
+      "youtube_query": "tomorrow hedgehog sonic trailer released",
       "related": [
         {
-          "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+          "headline": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
           "shared_terms": [
-            "version"
-          ]
-        },
-        {
-          "headline": "Superman actor David Corenswet Doesn't Know Whether He'll Play the Character after Man of Tomorrow",
-          "shared_terms": [
-            "character"
+            "official"
           ]
         }
       ],
       "articles": [
         {
           "source": "Nintendo Life",
-          "title": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week",
-          "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
-          "published": "2026-12-07T04:00:00+00:00"
+          "title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
+          "published": "2026-12-08T14:30:00+00:00"
         },
         {
-          "source": "Eurogamer",
-          "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
-          "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-          "published": "2026-12-07T11:22:20+00:00"
+          "source": "Kotaku",
+          "title": "Sonic The Hedgehog 4 Gets A Trailer Tomorrow, But Its Teaser Debunks A Fan Theory About Big The Cat",
+          "url": "https://kotaku.com/sonic-the-hedgehog-4-trailer-agent-stone-nick-offerman-teaser-2001006168",
+          "published": "2026-12-08T14:41:27+00:00"
         }
       ]
     },
     {
-      "story_id": "2026-awards-expect-reporter-shares-xbox",
-      "score": 36.4,
+      "story_id": "arm-beyond-collective-company-content-enix",
+      "score": 41.0,
       "already_proposed": false,
-      "headline": "Reporter Shares What To Expect From Xbox At The Game Awards 2026",
+      "headline": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
       "topics": [
-        "xbox"
+        "aaa",
+        "indie",
+        "feel_good"
       ],
-      "age_hours": 5.6,
+      "age_hours": 5.1,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN",
-        "Pure Xbox"
+        "GamesIndustry",
+        "Rock Paper Shotgun"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
+        "video_count": 1,
         "median_views": 0,
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "expect awards 2026 shares reporter",
-      "related": [],
-      "articles": [
+      "youtube_query": "collective square enix originating japan",
+      "related": [
         {
-          "source": "Pure Xbox",
-          "title": "Reporter Shares What To Expect From Xbox At The Game Awards 2026",
-          "url": "https://www.purexbox.com/news/2026/12/reporter-shares-what-to-expect-from-xbox-at-the-game-awards-2026",
-          "published": "2026-12-07T11:15:00+00:00"
+          "headline": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+          "shared_terms": [
+            "returns"
+          ]
         },
         {
-          "source": "IGN",
-          "title": "What to Expect From The Game Awards 2026",
-          "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-          "published": "2026-12-07T12:05:04+00:00"
+          "headline": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+          "shared_terms": [
+            "helped"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+          "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+          "published": "2026-12-08T11:26:30+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
+          "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
+          "published": "2026-12-08T14:19:40+00:00"
         }
       ]
     },
     {
-      "story_id": "atlus-internally-officially-persona-remakes-reviewing",
-      "score": 36.4,
+      "story_id": "2077-adds-ananta-console-cyberpunk-exclusive",
+      "score": 39.3,
       "already_proposed": false,
-      "headline": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus",
+      "headline": "Cyberpunk 2077 PS5 Update 2.51 Out Now, Adds More Console Mods",
       "topics": [
-        "aaa"
+        "playstation",
+        "xbox"
       ],
-      "age_hours": 3.3,
+      "age_hours": 4.5,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.0,
+        "yt_demand": 0.02,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon",
+        "Pure Xbox",
         "Push Square"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 4,
+        "median_views": 56,
+        "top_views": 218,
+        "top_title": "Cyberpunk 2077 Just Added Console Mods! #cyberpunk2077 #cyberpunk #gaming"
       },
-      "youtube_query": "atlus remakes persona officially reviewing",
+      "youtube_query": "mods console 2077 cyberpunk adds",
       "related": [],
       "articles": [
         {
           "source": "Push Square",
-          "title": "'We Are Reviewing It Internally': Persona 1 and 2 Remakes Officially Being Weighed Up by Atlus",
-          "url": "https://www.pushsquare.com/news/2026/12/we-are-reviewing-it-internally-persona-1-and-2-remakes-officially-being-weighed-up-by-atlus",
-          "published": "2026-12-07T13:30:00+00:00"
+          "title": "Cyberpunk 2077 PS5 Update 2.51 Out Now, Adds More Console Mods",
+          "url": "https://www.pushsquare.com/news/2026/12/cyberpunk-2077-ps5-update-2-51-out-now-adds-more-console-mods",
+          "published": "2026-12-08T12:00:00+00:00"
         },
         {
-          "source": "Polygon",
-          "title": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
-          "url": "https://www.polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg/",
-          "published": "2026-12-07T15:13:24+00:00"
+          "source": "Push Square",
+          "title": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
+          "url": "https://www.pushsquare.com/news/2026/12/ananta-will-be-a-ps5-console-exclusive-for-at-least-6-months",
+          "published": "2026-12-08T13:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Cyberpunk 2077's Latest Update Adds 70+ Mods And Two Specific Xbox Fixes",
+          "url": "https://www.purexbox.com/news/2026/12/cyberpunk-2077s-latest-update-adds-70plus-mods-and-two-specific-xbox-fixes",
+          "published": "2026-12-08T15:45:00+00:00"
         }
       ]
     },
     {
-      "story_id": "alongside-chapter-creator-franchise-halo-helping",
-      "score": 36.0,
+      "story_id": "001-003-aggiorna-blocchi-bug-corregge",
+      "score": 39.2,
       "already_proposed": false,
-      "headline": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "headline": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+      "topics": [
+        "playstation",
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 5.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 48,
+        "top_views": 1071,
+        "top_title": "GTA6新パッチ1.003.001配信！車複製バグは塞がれた？公式13件を検証"
+      },
+      "youtube_query": "003 001 patch gta ps5",
+      "related": [
+        {
+          "headline": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+          "shared_terms": [
+            "official"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+          "published": "2026-12-08T10:45:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "GTA 6 si aggiorna su PS5 e Xbox: la patch 1.003.001 corregge bug, problemi di salvataggio e blocchi nella progressione",
+          "url": "https://multiplayer.it/notizie/gta-6-si-aggiorna-su-ps5-e-xbox-la-patch-1003001-corregge-bug-problemi-di-salvataggio-e-blocchi-nella-progressione.html",
+          "published": "2026-12-08T12:25:15+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes",
+          "url": "https://www.ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
+          "published": "2026-12-08T12:46:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blizzard-buggy-deleted-everyone-keybindings-latest",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
       "topics": [
         "xbox"
       ],
-      "age_hours": 13.0,
+      "age_hours": 4.8,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
@@ -370,12 +387,12 @@
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
-        "freshness": 0.94,
+        "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
         "IGN",
-        "Pure Xbox"
+        "PC Gamer"
       ],
       "coverage_it": [],
       "youtube": {
@@ -384,34 +401,151 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "halo franchise creator open methodical",
-      "related": [],
+      "youtube_query": "midnight everyone wow players blizzard",
+      "related": [
+        {
+          "headline": "New PS Portal Update Out Now, Adds a Range of Family Settings",
+          "shared_terms": [
+            "settings"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
-          "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
-          "published": "2026-12-07T03:51:13+00:00"
+          "source": "PC Gamer",
+          "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+          "published": "2026-12-08T11:41:53+00:00"
         },
         {
-          "source": "Pure Xbox",
-          "title": "Halo Co-Creator Is Open To Working Alongside Franchise's New Studio On Next Game",
-          "url": "https://www.purexbox.com/news/2026/12/halo-co-creator-is-open-to-working-alongside-franchises-new-studio-on-next-game",
-          "published": "2026-12-07T12:00:00+00:00"
+          "source": "IGN",
+          "title": "Blizzard Is Rolling Back Everyone's WoW UI After a Buggy Midnight Patch Wiped Some Players' Settings",
+          "url": "https://www.ign.com/articles/blizzard-is-rolling-back-everyones-wow-ui-after-a-buggy-midnight-patch-wiped-some-players-settings",
+          "published": "2026-12-08T15:42:16+00:00"
         }
       ]
     },
     {
-      "story_id": "fan-fantasy-fiction-final-leak-media",
+      "story_id": "battle-blizzard-days-development-following-isometric",
       "score": 35.7,
       "already_proposed": false,
-      "headline": "Final Fantasy 17 'Leak' Takes Social Media by Storm, But It Sounds Like Fan Fiction",
+      "headline": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
       "topics": [
-        "aaa",
+        "xbox",
         "feel_good",
-        "storie"
+        "industria"
       ],
-      "age_hours": 0.8,
+      "age_hours": 10.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "royale veteran raised following isometric",
+      "related": [
+        {
+          "headline": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+          "shared_terms": [
+            "development"
+          ]
+        },
+        {
+          "headline": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+          "shared_terms": [
+            "shut"
+          ]
+        },
+        {
+          "headline": "Warframe And Overwatch Hilariously End Up In A Battle Of Rival Detectives",
+          "shared_terms": [
+            "battle"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+          "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+          "published": "2026-12-08T06:29:47+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "access-blizzard-cco-clearly-early-making",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+      "topics": [
+        "xbox",
+        "steam",
+        "indie"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "clearly shuts marketing access cco",
+      "related": [
+        {
+          "headline": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+          "shared_terms": [
+            "access"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+          "published": "2026-12-08T14:35:39+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "access-early-hasn-left-live-ps5",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+      "topics": [
+        "playstation",
+        "steam",
+        "industria"
+      ],
+      "age_hours": 0.5,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -432,305 +566,45 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "sounds fiction leak social storm",
-      "related": [],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Final Fantasy 17 'Leak' Takes Social Media by Storm, But It Sounds Like Fan Fiction",
-          "url": "https://www.pushsquare.com/news/2026/12/final-fantasy-17-leak-takes-social-media-by-storm-but-it-sounds-like-fan-fiction",
-          "published": "2026-12-07T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "belle-bunch-bundle-christmas-discounts-edizioni",
-      "score": 34.1,
-      "already_proposed": false,
-      "headline": "Nintendo Switch: le 5 edizioni speciali più belle mai realizzate",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 6.3,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.22,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GameSpot",
-        "Nintendo Life"
-      ],
-      "coverage_it": [
-        "Everyeye"
-      ],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "nintendo switch bundle belle edizioni",
+      "youtube_query": "service hasn access left live",
       "related": [
         {
-          "headline": "Feature: 40+ PS5 Games to Buy in PS Store's End of Year Discounts Sale (North America/Europe)",
+          "headline": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
           "shared_terms": [
-            "discounts"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Everyeye",
-          "title": "Nintendo Switch: le 5 edizioni speciali più belle mai realizzate",
-          "url": "https://www.everyeye.it/notizie/nintendo-switch-5-edizioni-speciali-belle-realizzate-911796.html",
-          "published": "2026-12-07T10:30:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Nintendo Discounts Another Switch 2 Bundle Just In Time For Christmas (US)",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us",
-          "published": "2026-12-07T14:30:00+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
-          "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-          "published": "2026-12-07T15:01:10+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "boon-boss-confirms-different-directions-four",
-      "score": 34.1,
-      "already_proposed": false,
-      "headline": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 5.5,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.22,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "GameSpot"
-      ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "kombat mortal boon netherrealm strade",
-      "related": [
-        {
-          "headline": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-          "shared_terms": [
-            "different"
+            "access"
           ]
         },
         {
-          "headline": "Henry Cavill's Highlander Reboot Officially Confirms a Release Window, But It's Far away",
+          "headline": "This Left 4 Dead Spiritual Successor Might Be Back For More Blood",
           "shared_terms": [
-            "confirms",
-            "reboot"
-          ]
-        },
-        {
-          "headline": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
-          "shared_terms": [
-            "boss"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-          "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
-          "published": "2026-12-07T11:23:30+00:00"
-        },
-        {
-          "source": "SpazioGames",
-          "title": "Ed Boon svela nuove strade per il futuro di Mortal Kombat",
-          "url": "https://www.spaziogames.it/notizie/mortal-kombat-ed-boon-apre-a-piu-strade-per-la-saga",
-          "published": "2026-12-07T11:37:00+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
-          "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
-          "published": "2026-12-07T11:56:13+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "archive-body-development-donates-france-gta",
-      "score": 34.0,
-      "already_proposed": false,
-      "headline": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
-      "topics": [
-        "aaa",
-        "storie"
-      ],
-      "age_hours": 7.4,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.02,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GamesIndustry"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 48,
-        "top_views": 48,
-        "top_title": "GTA VI just joined Victor Hugo's library #gta6 #gtavi #shorts"
-      },
-      "youtube_query": "body france donates library national",
-      "related": [],
-      "articles": [
-        {
-          "source": "GamesIndustry",
-          "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
-          "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
-          "published": "2026-12-07T09:28:20+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2027-beasts-cassette-cast-chill-march",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
-      "topics": [
-        "nintendo",
-        "aaa"
-      ],
-      "age_hours": 7.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "sequel 2027 switch venturing chill",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
-          "url": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
-          "published": "2026-12-07T09:30:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
-          "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
-          "published": "2026-12-07T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "content-ps5-rayman-remake-supporting-ubisoft",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
-      "topics": [
-        "playstation",
-        "aaa"
-      ],
-      "age_hours": 4.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "remake supporting ubisoft rayman content",
-      "related": [
-        {
-          "headline": "It’s OK Ubisoft, You Don’t Have To Make Beyond Good And Evil 2 Any More, I Lift The Curse",
-          "shared_terms": [
-            "ubisoft"
+            "left"
           ]
         }
       ],
       "articles": [
         {
           "source": "Push Square",
-          "title": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
-          "url": "https://www.pushsquare.com/news/2026/12/ubisoft-even-supporting-its-rayman-ps5-remake-with-new-content",
-          "published": "2026-12-07T12:15:00+00:00"
+          "title": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+          "url": "https://www.pushsquare.com/news/2026/12/another-ps5-live-service-game-is-shutting-down-and-it-hasnt-even-left-early-access",
+          "published": "2026-12-08T16:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "cheap-launch-path-remastered-series-title",
-      "score": 33.5,
+      "story_id": "adds-december-gta-notes-patch-revealed",
+      "score": 34.2,
       "already_proposed": false,
-      "headline": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
+      "headline": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
       "topics": [
         "xbox",
         "aaa"
       ],
-      "age_hours": 1.3,
+      "age_hours": 5.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.0,
+        "yt_demand": 0.03,
         "yt_room": 0.0,
         "topic": 0.67,
         "freshness": 1.0,
@@ -741,55 +615,36 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 2,
+        "median_views": 80,
+        "top_views": 80,
+        "top_title": "GTA 6 Xbox 8 Aralık güncellemesi: yama notları ve boyut #Shorts"
       },
-      "youtube_query": "upgrade ultra title cheap launch",
-      "related": [
-        {
-          "headline": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-          "shared_terms": [
-            "remastered"
-          ]
-        },
-        {
-          "headline": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
-          "shared_terms": [
-            "launch"
-          ]
-        },
-        {
-          "headline": "Path of Exile 2 Finally Goes Free-to-Play This Week, But There's No 1.0 Pre-Load for New PS5 Players",
-          "shared_terms": [
-            "path"
-          ]
-        }
-      ],
+      "youtube_query": "revealed notes december adds patch",
+      "related": [],
       "articles": [
         {
           "source": "Pure Xbox",
-          "title": "Xbox Series X|S Launch Title Gets Remastered With Ultra-Cheap Upgrade Path",
-          "url": "https://www.purexbox.com/news/2026/12/xbox-series-xs-launch-title-gets-remastered-with-ultra-cheap-upgrade-path",
-          "published": "2026-12-07T15:30:00+00:00"
+          "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+          "published": "2026-12-08T10:47:00+00:00"
         }
       ]
     },
     {
-      "story_id": "matchmaking-mysteriously-portal-shut-valve",
-      "score": 33.5,
+      "story_id": "annuncio-appare-appears-beta-blood-closed",
+      "score": 34.0,
       "already_proposed": false,
-      "headline": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
+      "headline": "La closed beta di Back 4 Blood 2 appare su Steam: presto l'annuncio del nuovo sparatutto zombi cooperativo?",
       "topics": [
-        "steam",
-        "industria"
+        "pc_gaming",
+        "steam"
       ],
-      "age_hours": 1.3,
+      "age_hours": 8.5,
       "signals": {
-        "coverage": 0.17,
+        "coverage": 0.33,
         "velocity": 1.0,
-        "it_gap": 0.17,
+        "it_gap": 0.11,
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
@@ -797,7 +652,78 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Kotaku"
+        "Eurogamer",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Everyeye",
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "beta blood closed appare test",
+      "related": [
+        {
+          "headline": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+          "shared_terms": [
+            "presumably"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Multiplayer",
+          "title": "La closed beta di Back 4 Blood 2 appare su Steam: presto l'annuncio del nuovo sparatutto zombi cooperativo?",
+          "url": "https://multiplayer.it/notizie/la-closed-beta-di-back-4-blood-2-appare-su-steam-presto-lannuncio-del-nuovo-sparatutto-zombi-cooperativo.html",
+          "published": "2026-12-08T08:04:14+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+          "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+          "published": "2026-12-08T11:11:20+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Back 4 Blood 2 Seemingly Real, Beta Test for PC Spotted",
+          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted",
+          "published": "2026-12-08T11:30:00+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Il Closed Beta Test di Back 4 Blood 2 appare su SteamDB",
+          "url": "https://www.everyeye.it/notizie/closed-beta-test-back-4-blood-2-appare-steamdb-915761.html",
+          "published": "2026-12-08T14:24:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "comet-gentrifier-growler-gta-location-pfister",
+      "score": 33.9,
+      "already_proposed": false,
+      "headline": "How to get the Pfister Growler in GTA 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 17.8,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 0.67,
+        "it_gap": 0.5,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.68,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "Polygon",
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
@@ -806,32 +732,44 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "shut valve matchmaking mysteriously portal",
+      "youtube_query": "pfister gta growler gentrifier comet",
       "related": [],
       "articles": [
         {
-          "source": "Kotaku",
-          "title": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
-          "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
-          "published": "2026-12-07T15:30:56+00:00"
+          "source": "PC Gamer",
+          "title": "How to get the Pfister Growler in GTA 6",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+          "published": "2026-12-07T22:47:19+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "GTA 6: Pfister Growler vehicle location",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
+          "published": "2026-12-08T14:34:22+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "How to get the Pfister Gentrifier Comet in GTA 6",
+          "url": "https://www.polygon.com/gta-6-pfister-gentrifier-comet-location-how-to-get-easter-egg-grand-theft-auto/",
+          "published": "2026-12-08T15:35:17+00:00"
         }
       ]
     },
     {
-      "story_id": "gta-hidden-missions-paranormal-secret",
-      "score": 33.5,
+      "story_id": "easter-eggs-gta-references-scarface",
+      "score": 33.8,
       "already_proposed": false,
-      "headline": "All Paranormal, Hidden and Secret missions in GTA 6",
+      "headline": "GTA 6: All Scarface easter eggs and references",
       "topics": [
         "aaa",
         "easter_egg"
       ],
-      "age_hours": 0.8,
+      "age_hours": 3.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.0,
+        "yt_demand": 0.01,
         "yt_room": 0.0,
         "topic": 0.67,
         "freshness": 1.0,
@@ -842,19 +780,86 @@
       ],
       "coverage_it": [],
       "youtube": {
+        "video_count": 8,
+        "median_views": 14,
+        "top_views": 23705,
+        "top_title": "30 Rahasia & Easter Egg GTA 6 yang Jarang Orang Tahu (Part 4)"
+      },
+      "youtube_query": "scarface eggs references easter gta",
+      "related": [
+        {
+          "headline": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
+          "shared_terms": [
+            "easter"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "GTA 6: All Scarface easter eggs and references",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+          "published": "2026-12-08T12:53:39+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announces-blizzard-bonfire-cco-closure-developer",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 7.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GamesIndustry"
+      ],
+      "coverage_it": [],
+      "youtube": {
         "video_count": 0,
         "median_views": 0,
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "paranormal missions secret hidden gta",
-      "related": [],
+      "youtube_query": "runs closure former developer cco",
+      "related": [
+        {
+          "headline": "Fable Developer Elaborates On How Long It'll Take To Complete The Game",
+          "shared_terms": [
+            "developer"
+          ]
+        },
+        {
+          "headline": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+          "shared_terms": [
+            "bonfire"
+          ]
+        },
+        {
+          "headline": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
+          "shared_terms": [
+            "former"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "VGC",
-          "title": "All Paranormal, Hidden and Secret missions in GTA 6",
-          "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-          "published": "2026-12-07T16:00:06+00:00"
+          "source": "GamesIndustry",
+          "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+          "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+          "published": "2026-12-08T09:09:00+00:00"
         }
       ]
     }

@@ -1,0 +1,867 @@
+{
+  "generated_at": "2026-12-08T16:32:33.998532+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "announced-astounded-awards-capcom-copies-despite",
+      "score": 46.4,
+      "already_proposed": false,
+      "headline": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.6,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.91,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Nintendo Life",
+        "PC Gamer",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 16,
+        "top_views": 706,
+        "top_title": "Onimusha Hits 2 Million Sales"
+      },
+      "youtube_query": "sword onimusha million sales slices",
+      "related": [
+        {
+          "headline": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
+          "shared_terms": [
+            "past"
+          ]
+        },
+        {
+          "headline": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+          "shared_terms": [
+            "announced"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
+          "url": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
+          "published": "2026-12-08T02:55:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "The Outstanding Onimusha: Way of the Sword Surpasses 2 Million Sales Milestone",
+          "url": "https://www.pushsquare.com/news/2026/12/the-outstanding-onimusha-way-of-the-sword-surpasses-2-million-sales-milestone",
+          "published": "2026-12-08T03:30:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
+          "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+          "published": "2026-12-08T09:51:30+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+          "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+          "published": "2026-12-08T16:05:05+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "autosave-breaking-brings-bugs-critical-fixes",
+      "score": 43.3,
+      "already_proposed": false,
+      "headline": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 4.6,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 391,
+        "top_views": 22828,
+        "top_title": "GTA 6 tem novo update, resolveram todos os problemas?"
+      },
+      "youtube_query": "fixes mission gta autosave bugs",
+      "related": [],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "GTA 6 has a new update which fixes more autosave issues and other mission bugs",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+          "published": "2026-12-08T11:55:01+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+          "published": "2026-12-08T12:21:30+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
+          "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+          "published": "2026-12-08T13:09:57+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cat-clip-debunks-fan-hedgehog-official",
+      "score": 41.3,
+      "already_proposed": false,
+      "headline": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 2.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.19,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 3646,
+        "top_views": 34249,
+        "top_title": "Sonic the Hedgehog 4 | Trailer Tomorrow (2027 Movie)"
+      },
+      "youtube_query": "tomorrow hedgehog sonic trailer released",
+      "related": [
+        {
+          "headline": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+          "shared_terms": [
+            "official"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
+          "published": "2026-12-08T14:30:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Sonic The Hedgehog 4 Gets A Trailer Tomorrow, But Its Teaser Debunks A Fan Theory About Big The Cat",
+          "url": "https://kotaku.com/sonic-the-hedgehog-4-trailer-agent-stone-nick-offerman-teaser-2001006168",
+          "published": "2026-12-08T14:41:27+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "arm-beyond-collective-company-content-enix",
+      "score": 41.0,
+      "already_proposed": false,
+      "headline": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+      "topics": [
+        "aaa",
+        "indie",
+        "feel_good"
+      ],
+      "age_hours": 5.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GamesIndustry",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "collective square enix originating japan",
+      "related": [
+        {
+          "headline": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+          "shared_terms": [
+            "returns"
+          ]
+        },
+        {
+          "headline": "How Unreal Engine helped this narrative designer build a strong portfolio piece",
+          "shared_terms": [
+            "helped"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+          "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+          "published": "2026-12-08T11:26:30+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
+          "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
+          "published": "2026-12-08T14:19:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2077-adds-ananta-console-cyberpunk-exclusive",
+      "score": 39.3,
+      "already_proposed": false,
+      "headline": "Cyberpunk 2077 PS5 Update 2.51 Out Now, Adds More Console Mods",
+      "topics": [
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 4.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 56,
+        "top_views": 218,
+        "top_title": "Cyberpunk 2077 Just Added Console Mods! #cyberpunk2077 #cyberpunk #gaming"
+      },
+      "youtube_query": "mods console 2077 cyberpunk adds",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Cyberpunk 2077 PS5 Update 2.51 Out Now, Adds More Console Mods",
+          "url": "https://www.pushsquare.com/news/2026/12/cyberpunk-2077-ps5-update-2-51-out-now-adds-more-console-mods",
+          "published": "2026-12-08T12:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
+          "url": "https://www.pushsquare.com/news/2026/12/ananta-will-be-a-ps5-console-exclusive-for-at-least-6-months",
+          "published": "2026-12-08T13:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Cyberpunk 2077's Latest Update Adds 70+ Mods And Two Specific Xbox Fixes",
+          "url": "https://www.purexbox.com/news/2026/12/cyberpunk-2077s-latest-update-adds-70plus-mods-and-two-specific-xbox-fixes",
+          "published": "2026-12-08T15:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "001-003-aggiorna-blocchi-bug-corregge",
+      "score": 39.2,
+      "already_proposed": false,
+      "headline": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+      "topics": [
+        "playstation",
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 5.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 48,
+        "top_views": 1071,
+        "top_title": "GTA6新パッチ1.003.001配信！車複製バグは塞がれた？公式13件を検証"
+      },
+      "youtube_query": "003 001 patch gta ps5",
+      "related": [
+        {
+          "headline": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+          "shared_terms": [
+            "official"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+          "published": "2026-12-08T10:45:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "GTA 6 si aggiorna su PS5 e Xbox: la patch 1.003.001 corregge bug, problemi di salvataggio e blocchi nella progressione",
+          "url": "https://multiplayer.it/notizie/gta-6-si-aggiorna-su-ps5-e-xbox-la-patch-1003001-corregge-bug-problemi-di-salvataggio-e-blocchi-nella-progressione.html",
+          "published": "2026-12-08T12:25:15+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "GTA 6 Update 1.003.001, Rockstar Releases Official Patch Notes",
+          "url": "https://www.ign.com/articles/gta-6-latest-patch-released-addresses-autosave-issues-and-critical-mission-progression-bugs",
+          "published": "2026-12-08T12:46:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blizzard-buggy-deleted-everyone-keybindings-latest",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 4.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "midnight everyone wow players blizzard",
+      "related": [
+        {
+          "headline": "New PS Portal Update Out Now, Adds a Range of Family Settings",
+          "shared_terms": [
+            "settings"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+          "published": "2026-12-08T11:41:53+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Blizzard Is Rolling Back Everyone's WoW UI After a Buggy Midnight Patch Wiped Some Players' Settings",
+          "url": "https://www.ign.com/articles/blizzard-is-rolling-back-everyones-wow-ui-after-a-buggy-midnight-patch-wiped-some-players-settings",
+          "published": "2026-12-08T15:42:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "battle-blizzard-days-development-following-isometric",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+      "topics": [
+        "xbox",
+        "feel_good",
+        "industria"
+      ],
+      "age_hours": 10.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "royale veteran raised following isometric",
+      "related": [
+        {
+          "headline": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+          "shared_terms": [
+            "development"
+          ]
+        },
+        {
+          "headline": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+          "shared_terms": [
+            "shut"
+          ]
+        },
+        {
+          "headline": "Warframe And Overwatch Hilariously End Up In A Battle Of Rival Detectives",
+          "shared_terms": [
+            "battle"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+          "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+          "published": "2026-12-08T06:29:47+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "access-blizzard-cco-clearly-early-making",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+      "topics": [
+        "xbox",
+        "steam",
+        "indie"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "clearly shuts marketing access cco",
+      "related": [
+        {
+          "headline": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+          "shared_terms": [
+            "access"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+          "published": "2026-12-08T14:35:39+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "access-early-hasn-left-live-ps5",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+      "topics": [
+        "playstation",
+        "steam",
+        "industria"
+      ],
+      "age_hours": 0.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "service hasn access left live",
+      "related": [
+        {
+          "headline": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+          "shared_terms": [
+            "access"
+          ]
+        },
+        {
+          "headline": "This Left 4 Dead Spiritual Successor Might Be Back For More Blood",
+          "shared_terms": [
+            "left"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
+          "url": "https://www.pushsquare.com/news/2026/12/another-ps5-live-service-game-is-shutting-down-and-it-hasnt-even-left-early-access",
+          "published": "2026-12-08T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "adds-december-gta-notes-patch-revealed",
+      "score": 34.2,
+      "already_proposed": false,
+      "headline": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 5.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 80,
+        "top_views": 80,
+        "top_title": "GTA 6 Xbox 8 Aralık güncellemesi: yama notları ve boyut #Shorts"
+      },
+      "youtube_query": "revealed notes december adds patch",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed",
+          "published": "2026-12-08T10:47:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "annuncio-appare-appears-beta-blood-closed",
+      "score": 34.0,
+      "already_proposed": false,
+      "headline": "La closed beta di Back 4 Blood 2 appare su Steam: presto l'annuncio del nuovo sparatutto zombi cooperativo?",
+      "topics": [
+        "pc_gaming",
+        "steam"
+      ],
+      "age_hours": 8.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Everyeye",
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "beta blood closed appare test",
+      "related": [
+        {
+          "headline": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+          "shared_terms": [
+            "presumably"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Multiplayer",
+          "title": "La closed beta di Back 4 Blood 2 appare su Steam: presto l'annuncio del nuovo sparatutto zombi cooperativo?",
+          "url": "https://multiplayer.it/notizie/la-closed-beta-di-back-4-blood-2-appare-su-steam-presto-lannuncio-del-nuovo-sparatutto-zombi-cooperativo.html",
+          "published": "2026-12-08T08:04:14+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+          "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+          "published": "2026-12-08T11:11:20+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Back 4 Blood 2 Seemingly Real, Beta Test for PC Spotted",
+          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-seemingly-real-beta-test-for-pc-spotted",
+          "published": "2026-12-08T11:30:00+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Il Closed Beta Test di Back 4 Blood 2 appare su SteamDB",
+          "url": "https://www.everyeye.it/notizie/closed-beta-test-back-4-blood-2-appare-steamdb-915761.html",
+          "published": "2026-12-08T14:24:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "comet-gentrifier-growler-gta-location-pfister",
+      "score": 33.9,
+      "already_proposed": false,
+      "headline": "How to get the Pfister Growler in GTA 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 17.8,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 0.67,
+        "it_gap": 0.5,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.68,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "Polygon",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "pfister gta growler gentrifier comet",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "How to get the Pfister Growler in GTA 6",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+          "published": "2026-12-07T22:47:19+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "GTA 6: Pfister Growler vehicle location",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
+          "published": "2026-12-08T14:34:22+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "How to get the Pfister Gentrifier Comet in GTA 6",
+          "url": "https://www.polygon.com/gta-6-pfister-gentrifier-comet-location-how-to-get-easter-egg-grand-theft-auto/",
+          "published": "2026-12-08T15:35:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "easter-eggs-gta-references-scarface",
+      "score": 33.8,
+      "already_proposed": false,
+      "headline": "GTA 6: All Scarface easter eggs and references",
+      "topics": [
+        "aaa",
+        "easter_egg"
+      ],
+      "age_hours": 3.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 8,
+        "median_views": 14,
+        "top_views": 23705,
+        "top_title": "30 Rahasia & Easter Egg GTA 6 yang Jarang Orang Tahu (Part 4)"
+      },
+      "youtube_query": "scarface eggs references easter gta",
+      "related": [
+        {
+          "headline": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
+          "shared_terms": [
+            "easter"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "GTA 6: All Scarface easter eggs and references",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+          "published": "2026-12-08T12:53:39+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announces-blizzard-bonfire-cco-closure-developer",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 7.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GamesIndustry"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "runs closure former developer cco",
+      "related": [
+        {
+          "headline": "Fable Developer Elaborates On How Long It'll Take To Complete The Game",
+          "shared_terms": [
+            "developer"
+          ]
+        },
+        {
+          "headline": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+          "shared_terms": [
+            "bonfire"
+          ]
+        },
+        {
+          "headline": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
+          "shared_terms": [
+            "former"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+          "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+          "published": "2026-12-08T09:09:00+00:00"
+        }
+      ]
+    }
+  ]
+}
