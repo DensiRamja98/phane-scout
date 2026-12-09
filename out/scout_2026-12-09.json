@@ -1,0 +1,902 @@
+{
+  "generated_at": "2026-12-09T18:48:55.574430+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "90s-announced-consoles-development-finally-heck",
+      "score": 52.3,
+      "already_proposed": false,
+      "headline": "An official Twin Peaks video game is in development for PC and consoles",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 1.5,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 1.0,
+        "it_gap": 0.83,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "PC Gamer",
+        "Polygon",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 5,
+        "top_views": 5,
+        "top_title": "Twin Peaks: The Game Is REAL — You're Cooper in the Black Lodge"
+      },
+      "youtube_query": "twin peaks official video consoles",
+      "related": [
+        {
+          "headline": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+          "shared_terms": [
+            "development"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "An official Twin Peaks video game is in development for PC and consoles",
+          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+          "published": "2026-12-09T17:18:01+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Twin Peaks Is Finally Getting an Official Video Game",
+          "url": "https://www.polygon.com/twin-peaks-game-announced/",
+          "published": "2026-12-09T17:19:02+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Twin Peaks Is Getting an Official Game, and It Looks Like a Long Lost PS1 Tie-In",
+          "url": "https://www.pushsquare.com/news/2026/12/twin-peaks-is-getting-an-official-game-and-it-looks-like-a-long-lost-ps1-tie-in",
+          "published": "2026-12-09T17:45:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
+          "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+          "published": "2026-12-09T17:56:40+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
+          "published": "2026-12-09T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cut-deadline-discs-issues-order-ordering",
+      "score": 44.4,
+      "already_proposed": false,
+      "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 9.3,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.11,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GamesIndustry",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1135,
+        "top_views": 27348,
+        "top_title": "AT THIS POINT I'M STARTING TO DESPISE PLAYSTATION #PHYSICALMEDIA"
+      },
+      "youtube_query": "playstation discs sony year ordering",
+      "related": [
+        {
+          "headline": "Rumour: Sony Sets Final Deadline for Physical PS5 Game Production",
+          "shared_terms": [
+            "deadline"
+          ]
+        },
+        {
+          "headline": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+          "shared_terms": [
+            "reportedly"
+          ]
+        },
+        {
+          "headline": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+          "shared_terms": [
+            "winner"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+          "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+          "published": "2026-12-09T09:31:00+00:00"
+        },
+        {
+          "source": "GamesIndustry",
+          "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+          "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+          "published": "2026-12-09T14:20:20+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
+          "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+          "published": "2026-12-09T16:31:51+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2024-adds-along-astro-bot-catalog",
+      "score": 42.5,
+      "already_proposed": false,
+      "headline": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 2.2,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 106,
+        "top_views": 1719,
+        "top_title": "PlayStation Plus PS4 & PS5 | Décembre 2026 : Les JEUX du PS Plus Extra & Premium !"
+      },
+      "youtube_query": "december plus catalog bot astro",
+      "related": [
+        {
+          "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+          "shared_terms": [
+            "winner"
+          ]
+        },
+        {
+          "headline": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
+          "shared_terms": [
+            "effect",
+            "mass"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+          "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
+          "published": "2026-12-09T16:37:25+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "PlayStation Plus Officially Adds 2024's Game of the Year in December",
+          "url": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
+          "published": "2026-12-09T16:49:50+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Astro Bot Joins PS Plus Catalog Along With Mass Effect: Legendary Edition and More in December",
+          "url": "https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
+          "published": "2026-12-09T17:42:49+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "adoption-cats-fallout-feline-hidden-object",
+      "score": 38.7,
+      "already_proposed": false,
+      "headline": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+      "topics": [
+        "steam",
+        "easter_egg"
+      ],
+      "age_hours": 2.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "wasteland cats fallout feline promoting",
+      "related": [
+        {
+          "headline": "Sony Puts 128GB of Storage into New Japanese PS Portal",
+          "shared_terms": [
+            "puts"
+          ]
+        },
+        {
+          "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+          "shared_terms": [
+            "hidden",
+            "object",
+            "spin"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+          "url": "https://www.gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout/",
+          "published": "2026-12-09T16:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "A Wasteland Full of Cats Is an Official Fallout Hidden-Object Game Promoting the Adoption and Rescue of Cats — and It's Out Now on Steam",
+          "url": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
+          "published": "2026-12-09T16:00:08+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "accessories-dazzling-decorations-dlc-guide-item",
+      "score": 38.7,
+      "already_proposed": false,
+      "headline": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 8.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.09,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 799,
+        "top_views": 5278,
+        "top_title": "🎥DAZZLING DECORATIONS IS HERE!| pokopia"
+      },
+      "youtube_query": "pokopia pokémon guide dazzling decorations",
+      "related": [
+        {
+          "headline": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+          "shared_terms": [
+            "start"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
+          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
+          "published": "2026-12-09T10:14:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
+          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
+          "published": "2026-12-09T10:15:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "How to get accessories in Pokémon Pokopia",
+          "url": "https://www.polygon.com/pokemon-pokopia-acessory-how-to-get-dazzling-decorations/",
+          "published": "2026-12-09T16:25:35+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "batman-batwoman-different-dust-early-having",
+      "score": 37.5,
+      "already_proposed": false,
+      "headline": "Injustice 3 May Have Leaked Early, And It Looks Very Different",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 5.4,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 161,
+        "top_views": 161,
+        "top_title": "Injustice 3 Leak: Why Is a Dead Batwoman Back?"
+      },
+      "youtube_query": "leaked injustice different superman batwoman",
+      "related": [
+        {
+          "headline": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+          "shared_terms": [
+            "screens"
+          ]
+        },
+        {
+          "headline": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+          "shared_terms": [
+            "seemingly"
+          ]
+        },
+        {
+          "headline": "Spirited Away’s No Face Is Having The Time Of His Life Shredding Down Some Freshly Powdered Slopes",
+          "shared_terms": [
+            "having"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Injustice 3 May Have Leaked Early, And It Looks Very Different",
+          "url": "https://www.gamespot.com/articles/injustice-3-may-have-leaked-early-and-it-looks-very-different/",
+          "published": "2026-12-09T13:22:13+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
+          "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+          "published": "2026-12-09T13:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ahead-appear-art-awards-injustice-key",
+      "score": 37.3,
+      "already_proposed": false,
+      "headline": "Injustice 3 Key Art Leaks Ahead Of Likely Reveal At The Game Awards",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 7.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 7,
+        "median_views": 120,
+        "top_views": 273,
+        "top_title": "Injustice 3 Just Leaked a Day Before The Game Awards"
+      },
+      "youtube_query": "art injustice reveal awards leaks",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Injustice 3 Key Art Leaks Ahead Of Likely Reveal At The Game Awards",
+          "url": "https://kotaku.com/injustice-3-key-art-leaks-ahead-of-likely-reveal-at-the-game-awards-2001006598",
+          "published": "2026-12-09T11:00:55+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
+          "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+          "published": "2026-12-09T12:54:55+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "55bn-arabia-arts-closing-deal-electronic",
+      "score": 36.6,
+      "already_proposed": false,
+      "headline": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 5.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Game Developer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Saudi Fund Reportedly Nearing Deal to Move EA (Electronic Arts) Into Savvy Games"
+      },
+      "youtube_query": "merge savvy fund group saudi",
+      "related": [
+        {
+          "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+          "shared_terms": [
+            "reportedly"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+          "url": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+          "published": "2026-12-09T13:15:30+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+          "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+          "published": "2026-12-09T18:41:15+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "class-december-including-launching-mail-republic",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Seven New Xbox Games Are Launching Today, Including A 'First Class' Mail Room Simulator (December 9)",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 7.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "today xbox class launching mail",
+      "related": [
+        {
+          "headline": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
+          "shared_terms": [
+            "simulator"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Seven New Xbox Games Are Launching Today, Including A 'First Class' Mail Room Simulator (December 9)",
+          "url": "https://www.purexbox.com/news/2026/12/seven-new-xbox-games-are-launching-today-including-a-first-class-mail-room-simulator-december-9",
+          "published": "2026-12-09T11:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Riders Republic for Xbox Is $2.99 Today Only",
+          "url": "https://www.ign.com/articles/riders-republic-for-xbox-is-299-today-only",
+          "published": "2026-12-09T14:18:31+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "becomes-delisting-goose-latest-surprise-untitled",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
+      "topics": [
+        "xbox",
+        "feel_good",
+        "industria"
+      ],
+      "age_hours": 3.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "becomes goose untitled surprise delisting",
+      "related": [
+        {
+          "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+          "shared_terms": [
+            "surprise"
+          ]
+        },
+        {
+          "headline": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
+          "shared_terms": [
+            "delisting"
+          ]
+        },
+        {
+          "headline": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
+          "shared_terms": [
+            "goose",
+            "untitled"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/untitled-goose-game-becomes-the-latest-surprise-delisting-on-xbox",
+          "published": "2026-12-09T15:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "billion-bitcoin-collectibles-gamestop-half-investment",
+      "score": 34.6,
+      "already_proposed": false,
+      "headline": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+      "topics": [],
+      "age_hours": 9.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 26,
+        "top_views": 26,
+        "top_title": "GameStop Isn't a Game Store Anymore"
+      },
+      "youtube_query": "gamestop half collectibles retail sales",
+      "related": [],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+          "url": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
+          "published": "2026-12-09T09:49:11+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss",
+          "url": "https://kotaku.com/gamestop-bitcoin-crypto-collapse-ryan-cohen-losses-financial-report-2001006614",
+          "published": "2026-12-09T11:30:46+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "against-alleged-antitrust-decade-half-lawsuit",
+      "score": 33.6,
+      "already_proposed": false,
+      "headline": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "topics": [
+        "steam",
+        "industria"
+      ],
+      "age_hours": 6.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 2,
+        "top_views": 2,
+        "top_title": "How Amazon Keeps Your Prices High | The Amazon Files"
+      },
+      "youtube_query": "monopoly antitrust alleged lawsuit against",
+      "related": [
+        {
+          "headline": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
+          "shared_terms": [
+            "decade"
+          ]
+        },
+        {
+          "headline": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+          "shared_terms": [
+            "against",
+            "lawsuit",
+            "trial"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+          "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+          "published": "2026-12-09T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cat-celebration-fallout-hidden-larger-object",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+      "topics": [
+        "easter_egg",
+        "feel_good"
+      ],
+      "age_hours": 2.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "celebration cat themed larger pets",
+      "related": [
+        {
+          "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
+          "shared_terms": [
+            "surprise"
+          ]
+        },
+        {
+          "headline": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+          "shared_terms": [
+            "hidden",
+            "object",
+            "spin"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+          "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+          "published": "2026-12-09T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "700-against-court-documents-finally-jury",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+      "topics": [
+        "steam",
+        "industria"
+      ],
+      "age_hours": 2.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "jury court 700 documents against",
+      "related": [
+        {
+          "headline": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+          "shared_terms": [
+            "documents"
+          ]
+        },
+        {
+          "headline": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+          "shared_terms": [
+            "against",
+            "lawsuit",
+            "trial"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+          "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+          "published": "2026-12-09T16:37:02+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "dave-delisting-diver-dlc-godzilla-ps5",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
+      "topics": [
+        "playstation",
+        "industria"
+      ],
+      "age_hours": 1.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "diver godzilla dave delisting dlc",
+      "related": [
+        {
+          "headline": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+          "shared_terms": [
+            "dave"
+          ]
+        },
+        {
+          "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
+          "shared_terms": [
+            "delisting"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
+          "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
+          "published": "2026-12-09T17:15:00+00:00"
+        }
+      ]
+    }
+  ]
+}
