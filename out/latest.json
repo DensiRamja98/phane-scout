@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:48:55.574430+00:00",
+  "generated_at": "2026-12-10T20:44:42.665238+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,231 +10,428 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "90s-announced-consoles-development-finally-heck",
-      "score": 52.3,
+      "story_id": "2026-ahead-appears-arriver-awards-beam",
+      "score": 76.8,
       "already_proposed": false,
-      "headline": "An official Twin Peaks video game is in development for PC and consoles",
+      "headline": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
       "topics": [
-        "nintendo"
+        "xbox",
+        "aaa",
+        "storie"
       ],
-      "age_hours": 1.5,
+      "age_hours": 11.7,
       "signals": {
-        "coverage": 0.83,
+        "coverage": 1.0,
         "velocity": 1.0,
-        "it_gap": 0.83,
-        "yt_demand": 0.01,
+        "it_gap": 0.67,
+        "yt_demand": 0.87,
         "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life",
-        "PC Gamer",
-        "Polygon",
-        "Push Square",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 5,
-        "top_views": 5,
-        "top_title": "Twin Peaks: The Game Is REAL — You're Cooper in the Black Lodge"
-      },
-      "youtube_query": "twin peaks official video consoles",
-      "related": [
-        {
-          "headline": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
-          "shared_terms": [
-            "development"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "An official Twin Peaks video game is in development for PC and consoles",
-          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
-          "published": "2026-12-09T17:18:01+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "Twin Peaks Is Finally Getting an Official Video Game",
-          "url": "https://www.polygon.com/twin-peaks-game-announced/",
-          "published": "2026-12-09T17:19:02+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Twin Peaks Is Getting an Official Game, and It Looks Like a Long Lost PS1 Tie-In",
-          "url": "https://www.pushsquare.com/news/2026/12/twin-peaks-is-getting-an-official-game-and-it-looks-like-a-long-lost-ps1-tie-in",
-          "published": "2026-12-09T17:45:00+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-          "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-          "published": "2026-12-09T17:56:40+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
-          "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-          "published": "2026-12-09T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "cut-deadline-discs-issues-order-ordering",
-      "score": 44.4,
-      "already_proposed": false,
-      "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-      "topics": [
-        "playstation"
-      ],
-      "age_hours": 9.3,
-      "signals": {
-        "coverage": 0.5,
-        "velocity": 1.0,
-        "it_gap": 0.5,
-        "yt_demand": 0.11,
-        "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
-        "GamesIndustry",
+        "IGN",
+        "Pure Xbox",
+        "Push Square",
+        "Rock Paper Shotgun",
         "VGC"
       ],
-      "coverage_it": [],
+      "coverage_it": [
+        "Everyeye"
+      ],
       "youtube": {
         "video_count": 10,
-        "median_views": 1135,
-        "top_views": 27348,
-        "top_title": "AT THIS POINT I'M STARTING TO DESPISE PLAYSTATION #PHYSICALMEDIA"
+        "median_views": 75136,
+        "top_views": 424659,
+        "top_title": "Star Wars: Knights of the Old Republic Remake Leak"
       },
-      "youtube_query": "playstation discs sony year ordering",
+      "youtube_query": "wars star remake trailer republic",
       "related": [
         {
-          "headline": "Rumour: Sony Sets Final Deadline for Physical PS5 Game Production",
+          "headline": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
           "shared_terms": [
-            "deadline"
+            "revealed"
           ]
         },
         {
-          "headline": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+          "headline": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026",
           "shared_terms": [
-            "reportedly"
-          ]
-        },
-        {
-          "headline": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
-          "shared_terms": [
-            "winner"
+            "leak"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-          "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-          "published": "2026-12-09T09:31:00+00:00"
+          "source": "Pure Xbox",
+          "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass",
+          "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-and-its-coming-to-xbox-game-pass",
+          "published": "2026-12-10T09:05:00+00:00"
         },
         {
-          "source": "GamesIndustry",
-          "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-          "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-          "published": "2026-12-09T14:20:20+00:00"
+          "source": "IGN",
+          "title": "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026",
+          "url": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+          "published": "2026-12-10T09:33:49+00:00"
         },
         {
           "source": "VGC",
-          "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
-          "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-          "published": "2026-12-09T16:31:51+00:00"
+          "title": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+          "published": "2026-12-10T10:14:17+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
+          "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+          "published": "2026-12-10T10:17:10+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+          "url": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+          "published": "2026-12-10T11:04:20+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Clamoroso leak per Star Wars Knights of the Old Republic Remake, arriverà su Game Pass al lancio?",
+          "url": "https://www.everyeye.it/notizie/clamoroso-leak-star-wars-knights-of-the-old-republic-remake-arrivera-game-pass-lancio-916121.html",
+          "published": "2026-12-10T12:16:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Star Wars: Knights of the Old Republic Remake Trailer Leaks Multiplatform Launch",
+          "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-trailer-leaks-multiplatform-launch",
+          "published": "2026-12-10T13:15:00+00:00"
         }
       ]
     },
     {
-      "story_id": "2024-adds-along-astro-bot-catalog",
-      "score": 42.5,
+      "story_id": "action-adding-adds-alongside-control-cosmetics",
+      "score": 55.8,
       "already_proposed": false,
-      "headline": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+      "headline": "Control Resonant's 1.5 Update Finally Adds A Photo Mode, Here's All The Details",
       "topics": [
-        "playstation"
+        "playstation",
+        "steam"
+      ],
+      "age_hours": 7.7,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 1.0,
+        "it_gap": 0.83,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "IGN",
+        "PC Gamer",
+        "Pure Xbox",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 318,
+        "top_views": 198457,
+        "top_title": "CONTROL Resonant — Update 1.5 Trailer"
+      },
+      "youtube_query": "photo resonant mode control update",
+      "related": [
+        {
+          "headline": "Sonic The Hedgehog 4 Movie Trailer Features Amy, Time Travel & References Galore",
+          "shared_terms": [
+            "details"
+          ]
+        },
+        {
+          "headline": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+          "shared_terms": [
+            "level"
+          ]
+        },
+        {
+          "headline": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
+          "shared_terms": [
+            "support"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Control Resonant's 1.5 Update Finally Adds A Photo Mode, Here's All The Details",
+          "url": "https://www.purexbox.com/news/2026/12/control-resonants-1-5-update-finally-adds-a-photo-mode-heres-all-the-details",
+          "published": "2026-12-10T13:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update",
+          "url": "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+          "published": "2026-12-10T13:08:05+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+          "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+          "published": "2026-12-10T15:18:20+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
+          "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+          "published": "2026-12-10T15:18:20+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+          "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+          "published": "2026-12-10T17:31:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "128-399-avoid-canceling-cancelled-cloning",
+      "score": 48.1,
+      "already_proposed": false,
+      "headline": "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns",
+      "topics": [
+        "steam",
+        "indie",
+        "storie"
+      ],
+      "age_hours": 9.7,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.08,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 8,
+        "median_views": 580,
+        "top_views": 18942,
+        "top_title": "The Best Selling Game on Steam Is About Out Drinking a Demon Girl"
+      },
+      "youtube_query": "goddess drunken reflux demo sells",
+      "related": [
+        {
+          "headline": "Guide: Stage Tour All Songs List - Full Tracklist, Every Confirmed Artist",
+          "shared_terms": [
+            "list"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns",
+          "url": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806",
+          "published": "2026-12-10T11:00:10+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+          "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+          "published": "2026-12-10T13:00:25+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Canceling Demo to Prevent AI Cloning",
+          "url": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux",
+          "published": "2026-12-10T17:49:04+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "achievements-adds-bioshock-collectibles-collection-drops",
+      "score": 43.9,
+      "already_proposed": false,
+      "headline": "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
+      "topics": [
+        "nintendo",
+        "feel_good"
       ],
       "age_hours": 2.2,
       "signals": {
         "coverage": 0.5,
         "velocity": 1.0,
         "it_gap": 0.5,
-        "yt_demand": 0.03,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
         "GameSpot",
         "IGN",
-        "Polygon"
+        "Nintendo Life"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 106,
-        "top_views": 1719,
-        "top_title": "PlayStation Plus PS4 & PS5 | Décembre 2026 : Les JEUX du PS Plus Extra & Premium !"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "december plus catalog bot astro",
+      "youtube_query": "bioshock collectibles collection legacy update",
       "related": [
         {
-          "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+          "headline": "Control Resonant Enhanced on Base PS5 in Today's QSSR Patch",
           "shared_terms": [
-            "winner"
+            "enhanced"
           ]
         },
         {
-          "headline": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
+          "headline": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions",
           "shared_terms": [
-            "effect",
-            "mass"
+            "trilogy"
           ]
         }
       ],
       "articles": [
         {
-          "source": "GameSpot",
-          "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
-          "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
-          "published": "2026-12-09T16:37:25+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "PlayStation Plus Officially Adds 2024's Game of the Year in December",
-          "url": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
-          "published": "2026-12-09T16:49:50+00:00"
-        },
-        {
           "source": "IGN",
-          "title": "Astro Bot Joins PS Plus Catalog Along With Mass Effect: Legendary Edition and More in December",
-          "url": "https://www.ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins",
-          "published": "2026-12-09T17:42:49+00:00"
+          "title": "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
+          "url": "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
+          "published": "2026-12-10T18:33:19+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+          "url": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
+          "published": "2026-12-10T19:05:50+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+          "published": "2026-12-10T20:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "adoption-cats-fallout-feline-hidden-object",
+      "story_id": "familiar-great-hollering-hooting-kotor-leaked",
+      "score": 42.1,
+      "already_proposed": false,
+      "headline": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+      "topics": [
+        "xbox",
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 9.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 185,
+        "top_views": 4074,
+        "top_title": "I've Waited 5 Years for This! | KOTOR Remake Trailer Reaction"
+      },
+      "youtube_query": "leaked kotor remake trailer voices",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+          "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+          "published": "2026-12-10T11:42:33+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "KOTOR Remake Resurfaces In Leaked Trailer, Looks Great, And Is Reportedly Coming To Game Pass",
+          "url": "https://www.gamespot.com/articles/kotor-remake-resurfaces-in-leaked-trailer-looks-great-and-is-reportedly-coming-to-game-pass/",
+          "published": "2026-12-10T16:13:25+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "007-adds-alongside-campaign-challenge-cos",
+      "score": 40.9,
+      "already_proposed": false,
+      "headline": "You Only Live Once in 007 First Light's Free PS5 DLC, Out Today",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 7.2,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.18,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 3063,
+        "top_views": 287801,
+        "top_title": "007 First Light - You Only Live Once Free DLC"
+      },
+      "youtube_query": "once dlc 007 light live",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "You Only Live Once in 007 First Light's Free PS5 DLC, Out Today",
+          "url": "https://www.pushsquare.com/news/2026/12/you-only-live-once-in-007-first-lights-free-ps5-dlc-out-today",
+          "published": "2026-12-10T13:30:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
+          "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
+          "published": "2026-12-10T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "350k-chapter-converted-don-finish-gta",
       "score": 38.7,
       "already_proposed": false,
-      "headline": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+      "headline": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
       "topics": [
-        "steam",
-        "easter_egg"
+        "playstation",
+        "aaa"
       ],
-      "age_hours": 2.8,
+      "age_hours": 1.7,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
@@ -242,6 +439,161 @@
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "players gta converted 350k upgrade",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6 Converted 350k PS4 Players to Upgrade to PS5, Up 70% Year-Over-Year",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-converted-350k-ps4-players-to-upgrade-to-ps5-up-70percent-year-over-year",
+          "published": "2026-12-10T19:00:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+          "url": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
+          "published": "2026-12-10T19:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "cancelled-conker-extended-founder-gameplay-hour",
+      "score": 38.2,
+      "already_proposed": false,
+      "headline": "Rare co-founder Tim Stamper has shared an hour of gameplay from the cancelled Twelve Tales: Conker 64",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 9.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 470,
+        "top_views": 470,
+        "top_title": "Lost Conker 64 Played for an Hour | Last Night in Gaming"
+      },
+      "youtube_query": "conker cancelled gameplay tales hour",
+      "related": [
+        {
+          "headline": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
+          "shared_terms": [
+            "founder"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Rare co-founder Tim Stamper has shared an hour of gameplay from the cancelled Twelve Tales: Conker 64",
+          "url": "https://www.videogameschronicle.com/news/rare-co-founder-tim-stamper-has-shared-an-hour-of-gameplay-from-the-cancelled-twelve-tales-conker-64/",
+          "published": "2026-12-10T11:45:33+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "New Video Reveals Extended Gameplay For Cancelled Conker Game",
+          "url": "https://www.nintendolife.com/news/2026/12/new-video-reveals-extended-gameplay-for-cancelled-conker-game",
+          "published": "2026-12-10T13:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "448-500m-assassin-control-controls-creed",
+      "score": 37.9,
+      "already_proposed": false,
+      "headline": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 11.2,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 348,
+        "top_views": 348,
+        "top_title": "유비소프트는 어쩌다 이렇게 됐을까!? 한때 사랑했던 게임 회사에 유저들이 등을 돌린 이유"
+      },
+      "youtube_query": "rainbow cry assassin six creed",
+      "related": [
+        {
+          "headline": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+          "shared_terms": [
+            "vantage"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+          "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+          "published": "2026-12-10T09:33:50+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+          "url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+          "published": "2026-12-10T13:02:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "boss-ceo-company-embracer-fans-lead",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Embracer Boss On Lord Of The Rings: “We Have To Prove” To Fans That We Are Good Stewards",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 5.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -256,604 +608,193 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "wasteland cats fallout feline promoting",
+      "youtube_query": "lord embracer rings prove stewards",
       "related": [
         {
-          "headline": "Sony Puts 128GB of Storage into New Japanese PS Portal",
+          "headline": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft",
           "shared_terms": [
-            "puts"
+            "company"
           ]
         },
         {
-          "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+          "headline": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang",
           "shared_terms": [
-            "hidden",
-            "object",
-            "spin"
+            "boss"
           ]
         }
       ],
       "articles": [
         {
           "source": "GameSpot",
-          "title": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
-          "url": "https://www.gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout/",
-          "published": "2026-12-09T16:00:00+00:00"
+          "title": "Embracer Boss On Lord Of The Rings: “We Have To Prove” To Fans That We Are Good Stewards",
+          "url": "https://www.gamespot.com/articles/embracer-boss-on-lord-of-the-rings-we-have-to-prove-to-fans-that-we-are-good-stewards/",
+          "published": "2026-12-10T15:42:19+00:00"
         },
         {
           "source": "IGN",
-          "title": "A Wasteland Full of Cats Is an Official Fallout Hidden-Object Game Promoting the Adoption and Rescue of Cats — and It's Out Now on Steam",
-          "url": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
-          "published": "2026-12-09T16:00:08+00:00"
+          "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
+          "url": "https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
+          "published": "2026-12-10T19:32:03+00:00"
         }
       ]
     },
     {
-      "story_id": "accessories-dazzling-decorations-dlc-guide-item",
-      "score": 38.7,
+      "story_id": "autumn-find-forza-horizon-hunt-location",
+      "score": 36.1,
       "already_proposed": false,
-      "headline": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 8.6,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.09,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life",
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 799,
-        "top_views": 5278,
-        "top_title": "🎥DAZZLING DECORATIONS IS HERE!| pokopia"
-      },
-      "youtube_query": "pokopia pokémon guide dazzling decorations",
-      "related": [
-        {
-          "headline": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-          "shared_terms": [
-            "start"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Guide: How To Start The Dazzling Decorations DLC In Pokémon Pokopia",
-          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin",
-          "published": "2026-12-09T10:14:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Guide: How To Get The Item-Search Upgrade In Pokémon Pokopia",
-          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-item-search-upgrade-feature-unlock",
-          "published": "2026-12-09T10:15:00+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "How to get accessories in Pokémon Pokopia",
-          "url": "https://www.polygon.com/pokemon-pokopia-acessory-how-to-get-dazzling-decorations/",
-          "published": "2026-12-09T16:25:35+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "batman-batwoman-different-dust-early-having",
-      "score": 37.5,
-      "already_proposed": false,
-      "headline": "Injustice 3 May Have Leaked Early, And It Looks Very Different",
-      "topics": [
-        "storie"
-      ],
-      "age_hours": 5.4,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.04,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GameSpot",
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 161,
-        "top_views": 161,
-        "top_title": "Injustice 3 Leak: Why Is a Dead Batwoman Back?"
-      },
-      "youtube_query": "leaked injustice different superman batwoman",
-      "related": [
-        {
-          "headline": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-          "shared_terms": [
-            "screens"
-          ]
-        },
-        {
-          "headline": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
-          "shared_terms": [
-            "seemingly"
-          ]
-        },
-        {
-          "headline": "Spirited Away’s No Face Is Having The Time Of His Life Shredding Down Some Freshly Powdered Slopes",
-          "shared_terms": [
-            "having"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "GameSpot",
-          "title": "Injustice 3 May Have Leaked Early, And It Looks Very Different",
-          "url": "https://www.gamespot.com/articles/injustice-3-may-have-leaked-early-and-it-looks-very-different/",
-          "published": "2026-12-09T13:22:13+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
-          "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
-          "published": "2026-12-09T13:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "ahead-appear-art-awards-injustice-key",
-      "score": 37.3,
-      "already_proposed": false,
-      "headline": "Injustice 3 Key Art Leaks Ahead Of Likely Reveal At The Game Awards",
-      "topics": [
-        "storie"
-      ],
-      "age_hours": 7.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.03,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 7,
-        "median_views": 120,
-        "top_views": 273,
-        "top_title": "Injustice 3 Just Leaked a Day Before The Game Awards"
-      },
-      "youtube_query": "art injustice reveal awards leaks",
-      "related": [],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Injustice 3 Key Art Leaks Ahead Of Likely Reveal At The Game Awards",
-          "url": "https://kotaku.com/injustice-3-key-art-leaks-ahead-of-likely-reveal-at-the-game-awards-2001006598",
-          "published": "2026-12-09T11:00:55+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
-          "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
-          "published": "2026-12-09T12:54:55+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "55bn-arabia-arts-closing-deal-electronic",
-      "score": 36.6,
-      "already_proposed": false,
-      "headline": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 5.6,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "Game Developer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 4,
-        "top_views": 4,
-        "top_title": "Saudi Fund Reportedly Nearing Deal to Move EA (Electronic Arts) Into Savvy Games"
-      },
-      "youtube_query": "merge savvy fund group saudi",
-      "related": [
-        {
-          "headline": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-          "shared_terms": [
-            "reportedly"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
-          "url": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
-          "published": "2026-12-09T13:15:30+00:00"
-        },
-        {
-          "source": "Game Developer",
-          "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
-          "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
-          "published": "2026-12-09T18:41:15+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "class-december-including-launching-mail-republic",
-      "score": 36.4,
-      "already_proposed": false,
-      "headline": "Seven New Xbox Games Are Launching Today, Including A 'First Class' Mail Room Simulator (December 9)",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 7.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN",
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "today xbox class launching mail",
-      "related": [
-        {
-          "headline": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
-          "shared_terms": [
-            "simulator"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "Seven New Xbox Games Are Launching Today, Including A 'First Class' Mail Room Simulator (December 9)",
-          "url": "https://www.purexbox.com/news/2026/12/seven-new-xbox-games-are-launching-today-including-a-first-class-mail-room-simulator-december-9",
-          "published": "2026-12-09T11:00:00+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Riders Republic for Xbox Is $2.99 Today Only",
-          "url": "https://www.ign.com/articles/riders-republic-for-xbox-is-299-today-only",
-          "published": "2026-12-09T14:18:31+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "becomes-delisting-goose-latest-surprise-untitled",
-      "score": 35.7,
-      "already_proposed": false,
-      "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
-      "topics": [
-        "xbox",
-        "feel_good",
-        "industria"
-      ],
-      "age_hours": 3.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "becomes goose untitled surprise delisting",
-      "related": [
-        {
-          "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-          "shared_terms": [
-            "surprise"
-          ]
-        },
-        {
-          "headline": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
-          "shared_terms": [
-            "delisting"
-          ]
-        },
-        {
-          "headline": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
-          "shared_terms": [
-            "goose",
-            "untitled"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
-          "url": "https://www.purexbox.com/news/2026/12/untitled-goose-game-becomes-the-latest-surprise-delisting-on-xbox",
-          "published": "2026-12-09T15:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "billion-bitcoin-collectibles-gamestop-half-investment",
-      "score": 34.6,
-      "already_proposed": false,
-      "headline": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+      "headline": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
       "topics": [],
-      "age_hours": 9.0,
+      "age_hours": 6.2,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.02,
+        "yt_demand": 0.08,
         "yt_room": 0.0,
         "topic": 0.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "GameSpot",
+        "PC Gamer",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 594,
+        "top_views": 3533,
+        "top_title": "FH6 Treasure Hunt Takashiro Region Complete Guide & Chest Location (Autumn Season)"
+      },
+      "youtube_query": "horizon forza treasure find takashiro",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
+          "url": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
+          "published": "2026-12-10T14:33:25+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Where to find the Horizon Stadium in Forza Horizon 6",
+          "url": "https://www.polygon.com/forza-horizon-6-fh6-horizon-stadium-location/",
+          "published": "2026-12-10T16:32:05+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Autumn Takashiro region treasure hunt location in Forza Horizon 6",
+          "url": "https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/",
+          "published": "2026-12-10T17:10:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "fallen-fanbase-finds-french-gta-home",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 10.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "finds love unlikely fallen fanbase",
+      "related": [
+        {
+          "headline": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
+          "shared_terms": [
+            "french"
+          ]
+        },
+        {
+          "headline": "GTA 6 Has Taken Over This Retirement Home: ‘I Didn’t Think That Playing This Virtual Game Would Make Me Forget My Movements Of Sadness’",
+          "shared_terms": [
+            "home",
+            "retirement"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
+          "url": "https://www.ign.com/articles/gta-6-82-year-old-player-retirement-home",
+          "published": "2026-12-10T10:40:03+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bailout-billion-despite-dollar-half-layoffs",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Ubisoft Takes Another Half-Billion-Dollar Bailout From Tencent, Despite Mass Layoffs",
+      "topics": [
+        "aaa",
+        "industria"
+      ],
+      "age_hours": 9.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
         "Kotaku"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 2,
-        "median_views": 26,
-        "top_views": 26,
-        "top_title": "GameStop Isn't a Game Store Anymore"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "gamestop half collectibles retail sales",
+      "youtube_query": "despite dollar layoffs billion bailout",
       "related": [],
       "articles": [
         {
-          "source": "GameSpot",
-          "title": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
-          "url": "https://www.gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales/",
-          "published": "2026-12-09T09:49:11+00:00"
-        },
-        {
           "source": "Kotaku",
-          "title": "GameStop Sells Off Its Half-Billion Investment In Bitcoin For A Massive 20 Percent Loss",
-          "url": "https://kotaku.com/gamestop-bitcoin-crypto-collapse-ryan-cohen-losses-financial-report-2001006614",
-          "published": "2026-12-09T11:30:46+00:00"
+          "title": "Ubisoft Takes Another Half-Billion-Dollar Bailout From Tencent, Despite Mass Layoffs",
+          "url": "https://kotaku.com/ubisoft-debt-bailout-tencent-vantage-studio-assassins-creed-far-cry-2001007015",
+          "published": "2026-12-10T10:52:36+00:00"
         }
       ]
     },
     {
-      "story_id": "against-alleged-antitrust-decade-half-lawsuit",
-      "score": 33.6,
-      "already_proposed": false,
-      "headline": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-      "topics": [
-        "steam",
-        "industria"
-      ],
-      "age_hours": 6.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 2,
-        "top_views": 2,
-        "top_title": "How Amazon Keeps Your Prices High | The Amazon Files"
-      },
-      "youtube_query": "monopoly antitrust alleged lawsuit against",
-      "related": [
-        {
-          "headline": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-          "shared_terms": [
-            "decade"
-          ]
-        },
-        {
-          "headline": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-          "shared_terms": [
-            "against",
-            "lawsuit",
-            "trial"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-          "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-          "published": "2026-12-09T12:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "cat-celebration-fallout-hidden-larger-object",
+      "story_id": "000-350-ampere-analysis-following-gta",
       "score": 33.5,
       "already_proposed": false,
-      "headline": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-      "topics": [
-        "easter_egg",
-        "feel_good"
-      ],
-      "age_hours": 2.8,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "celebration cat themed larger pets",
-      "related": [
-        {
-          "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
-          "shared_terms": [
-            "surprise"
-          ]
-        },
-        {
-          "headline": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
-          "shared_terms": [
-            "hidden",
-            "object",
-            "spin"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-          "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-          "published": "2026-12-09T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "700-against-court-documents-finally-jury",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-      "topics": [
-        "steam",
-        "industria"
-      ],
-      "age_hours": 2.2,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "jury court 700 documents against",
-      "related": [
-        {
-          "headline": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
-          "shared_terms": [
-            "documents"
-          ]
-        },
-        {
-          "headline": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-          "shared_terms": [
-            "against",
-            "lawsuit",
-            "trial"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-          "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
-          "published": "2026-12-09T16:37:02+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "dave-delisting-diver-dlc-godzilla-ps5",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
+      "headline": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
       "topics": [
         "playstation",
-        "industria"
+        "aaa"
       ],
-      "age_hours": 1.6,
+      "age_hours": 6.7,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -865,7 +806,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Push Square"
+        "GamesIndustry"
       ],
       "coverage_it": [],
       "youtube": {
@@ -874,27 +815,75 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "diver godzilla dave delisting dlc",
+      "youtube_query": "350 analysis ampere owners weeks",
       "related": [
         {
-          "headline": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+          "headline": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions",
           "shared_terms": [
-            "dave"
-          ]
-        },
-        {
-          "headline": "Untitled Goose Game Becomes The Latest Surprise Delisting On Xbox",
-          "shared_terms": [
-            "delisting"
+            "upgraded"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Push Square",
-          "title": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
-          "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
-          "published": "2026-12-09T17:15:00+00:00"
+          "source": "GamesIndustry",
+          "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+          "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+          "published": "2026-12-10T14:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bds-beloved-boycott-indie-pulled-support",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
+      "topics": [
+        "xbox",
+        "indie"
+      ],
+      "age_hours": 6.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "boycott bds pulled beloved support",
+      "related": [
+        {
+          "headline": "Beloved Indie Dev Makes Deal With The Video Game Devil To Keep The Lights On",
+          "shared_terms": [
+            "beloved"
+          ]
+        },
+        {
+          "headline": "Control Resonant's 1.5 Update Finally Adds A Photo Mode, Here's All The Details",
+          "shared_terms": [
+            "support"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
+          "url": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036",
+          "published": "2026-12-10T14:31:00+00:00"
         }
       ]
     }
