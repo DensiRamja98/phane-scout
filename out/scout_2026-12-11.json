@@ -1,0 +1,1205 @@
+{
+  "generated_at": "2026-12-11T21:52:03.682821+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "2028-arctic-awards-bioshock-brief-bunker",
+      "score": 74.2,
+      "already_proposed": false,
+      "headline": "'BioShock Memento Mori' And Original BioShock Remake Coming To Xbox",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 20.6,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.56,
+        "it_gap": 1.0,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.52,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "PC Gamer",
+        "Pure Xbox",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 273640,
+        "top_views": 1842986,
+        "top_title": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026"
+      },
+      "youtube_query": "bioshock memento mori original remake",
+      "related": [
+        {
+          "headline": "Sorry Everyone, All You're Getting Is Another Persona 6 Teaser and a Glimpse of the Protagonist",
+          "shared_terms": [
+            "brief"
+          ]
+        },
+        {
+          "headline": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
+          "shared_terms": [
+            "wait"
+          ]
+        },
+        {
+          "headline": "10+ New Xbox Games Are Launching Today, Plus A Free DLC Drop For Silksong (December 11)",
+          "shared_terms": [
+            "plus"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "'BioShock Memento Mori' And Original BioShock Remake Coming To Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/bioshock-memento-mori-and-original-bioshock-remake-coming-to-xbox",
+          "published": "2026-12-11T01:15:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "2K's troubled new BioShock game, Memento Mori, rears its head at The Game Awards, shows a brief teaser trailer",
+          "url": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal",
+          "published": "2026-12-11T01:21:20+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "The original BioShock is getting a remake, but you're going to have to wait until 2028 to dive back into Rapture",
+          "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
+          "published": "2026-12-11T01:23:20+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
+          "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+          "published": "2026-12-11T01:37:23+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
+          "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+          "published": "2026-12-11T15:25:10+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "‘This Is an Exploration of Morality and Mortality’ – BioShock Memento Mori Will Once Again Dig Into BioShock’s Most Fundamental Themes",
+          "url": "https://www.ign.com/articles/this-is-an-exploration-of-morality-and-mortality-bioshock-memento-mori-will-once-again-dig-into-bioshocks-most-fundamental-themes",
+          "published": "2026-12-11T16:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "‘We Saw All the Rumours’ – BioShock Memento Mori's Trailer Deliberately Wants to Confuse You",
+          "url": "https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
+          "published": "2026-12-11T16:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "BioShock Remake Devs Consulted With Original Creator Ken Levine",
+          "url": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
+          "published": "2026-12-11T16:37:25+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
+          "url": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
+          "published": "2026-12-11T18:25:36+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-auto-awards-dominates-eight-fine",
+      "score": 68.8,
+      "already_proposed": false,
+      "headline": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 17.6,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.6,
+        "it_gap": 0.83,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.69,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Game Developer",
+        "GamesIndustry",
+        "Kotaku",
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 675848,
+        "top_views": 14904330,
+        "top_title": "THE GAME AWARDS 2026: Official 4K60 Livestream (TODAY - 7:30p ET/4:30p PT/12:30a GMT)"
+      },
+      "youtube_query": "grand theft auto 2026 awards",
+      "related": [
+        {
+          "headline": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
+          "shared_terms": [
+            "nine"
+          ]
+        },
+        {
+          "headline": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
+          "shared_terms": [
+            "nominations"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+          "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+          "published": "2026-12-11T04:15:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+          "published": "2026-12-11T04:34:23+00:00"
+        },
+        {
+          "source": "GamesIndustry",
+          "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+          "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+          "published": "2026-12-11T08:44:00+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+          "url": "https://www.gamedeveloper.com/console/untitled",
+          "published": "2026-12-11T16:52:12+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+          "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
+          "published": "2026-12-11T21:45:51+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-announced-announcements-award-awards-biggest",
+      "score": 67.3,
+      "already_proposed": false,
+      "headline": "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
+      "topics": [
+        "nintendo",
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 26.1,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.12,
+        "it_gap": 1.0,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.22,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "Kotaku",
+        "Nintendo Life",
+        "Pure Xbox",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1809353,
+        "top_views": 14904330,
+        "top_title": "THE GAME AWARDS 2026: Official 4K60 Livestream (TODAY - 7:30p ET/4:30p PT/12:30a GMT)"
+      },
+      "youtube_query": "2026 awards winners live reveals",
+      "related": [
+        {
+          "headline": "The Witcher 3 just won its first Game Award in a decade",
+          "shared_terms": [
+            "award"
+          ]
+        },
+        {
+          "headline": "One of the best Tales games ever is getting a remake 20 years later",
+          "shared_terms": [
+            "watch"
+          ]
+        },
+        {
+          "headline": "Roundup: All The Xbox Announcements From The Game Awards 2026 Showcase",
+          "shared_terms": [
+            "announcements",
+            "round",
+            "showcase"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
+          "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
+          "published": "2026-12-10T19:45:50+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Live: Watch The Game Awards 2026 Showcase Here",
+          "url": "https://www.purexbox.com/news/2026/12/live-watch-the-game-awards-2026-showcase-here",
+          "published": "2026-12-10T22:30:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "The Game Awards 2026: All The Biggest Announcements And Games",
+          "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
+          "published": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Here's everything announced at The Game Awards 2026",
+          "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
+          "published": "2026-12-11T01:22:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Here's The Full List Of Award Winners From The Game Awards 2026",
+          "url": "https://www.purexbox.com/news/2026/12/heres-the-full-list-of-award-winners-from-the-game-awards-2026",
+          "published": "2026-12-11T04:11:00+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
+          "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+          "published": "2026-12-11T04:11:14+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Guide: All The Game Awards 2026 Winners",
+          "url": "https://www.pushsquare.com/guides/all-the-game-awards-2026-winners",
+          "published": "2026-12-11T04:15:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+          "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+          "published": "2026-12-11T09:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "classic-confirms-day-deals-dev-difference",
+      "score": 62.8,
+      "already_proposed": false,
+      "headline": "Star Wars: Knights of the Old Republic Remake Returns as a Multiplatform Game in New Trailer",
+      "topics": [
+        "nintendo",
+        "playstation",
+        "xbox",
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 18.8,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.33,
+        "it_gap": 0.56,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.62,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN",
+        "Nintendo Life",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 507529,
+        "top_views": 1476776,
+        "top_title": "Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)"
+      },
+      "youtube_query": "knights wars star remake republic",
+      "related": [
+        {
+          "headline": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+          "shared_terms": [
+            "confirms"
+          ]
+        },
+        {
+          "headline": "How the BioShock Remake Aims To Improve a Classic – ‘If We Weren’t Cataloging the Biggest Criticisms and Trying To Address Them, We Would Be Making a Mistake’",
+          "shared_terms": [
+            "classic"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Star Wars: Knights of the Old Republic Remake Returns as a Multiplatform Game in New Trailer",
+          "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-returns-as-a-multiplatform-game-in-new-trailer",
+          "published": "2026-12-11T03:05:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic",
+          "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",
+          "published": "2026-12-11T04:02:08+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5",
+          "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+          "published": "2026-12-11T04:02:53+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
+          "published": "2026-12-11T04:05:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
+          "url": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
+          "published": "2026-12-11T14:08:35+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet",
+          "url": "https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
+          "published": "2026-12-11T16:33:41+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Niente Game Pass per Star Wars: Knights of the Old Republic Remake?",
+          "url": "https://multiplayer.it/notizie/niente-game-pass-per-star-wars-knights-of-the-old-republic-remake.html",
+          "published": "2026-12-11T19:19:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-aiming-announced-announces-armored-bigger",
+      "score": 60.1,
+      "already_proposed": false,
+      "headline": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+      "topics": [],
+      "age_hours": 18.3,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.4,
+        "it_gap": 0.83,
+        "yt_demand": 0.88,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.65,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 77794,
+        "top_views": 739305,
+        "top_title": "ARMORED CORE PRISONER'S VIGIL　アナウンスメントトレーラー【The Game Awards 2026】"
+      },
+      "youtube_query": "core armored vigil prisoner fromsoftware",
+      "related": [
+        {
+          "headline": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
+          "shared_terms": [
+            "bigger"
+          ]
+        },
+        {
+          "headline": "Clair Obscur: Expedition 33 tour finale will be the ‘largest ever video game concert’",
+          "shared_terms": [
+            "largest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+          "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+          "published": "2026-12-11T03:31:20+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
+          "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
+          "published": "2026-12-11T03:36:13+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "New Armored Core Announced, And It’s Coming Sooner Than You Think",
+          "url": "https://www.gamespot.com/articles/new-armored-core-announced-and-its-coming-sooner-than-you-think/",
+          "published": "2026-12-11T03:36:48+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Armored Core: Prisoner’s Vigil – Everything FromSoftware Told Us About Its Biggest Mech Game Yet, Including New Lore, Weapons, and Co-Op Multiplayer",
+          "url": "https://www.ign.com/articles/armored-core-prisoners-vigil-fromsoftware-interview-lore-co-op-weapons",
+          "published": "2026-12-11T14:00:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+          "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+          "published": "2026-12-11T17:09:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-awards-boycott-call-calls-cancel",
+      "score": 57.0,
+      "already_proposed": false,
+      "headline": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+      "topics": [
+        "xbox",
+        "industria"
+      ],
+      "age_hours": 19.1,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.4,
+        "it_gap": 0.83,
+        "yt_demand": 0.59,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.6,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Kotaku",
+        "PC Gamer",
+        "Pure Xbox",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 35204,
+        "top_views": 143812,
+        "top_title": "Big Walk Wins Games For Impact at The Game Awards 2026"
+      },
+      "youtube_query": "walk boycott cancel pass xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+          "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+          "published": "2026-12-11T02:44:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "'Cancel Your Game Pass, Boycott Xbox Games' - Big Walk Developer Speaks Out At TGA 2026",
+          "url": "https://www.purexbox.com/news/2026/12/cancel-your-game-pass-boycott-xbox-games-big-walk-developer-speaks-out-at-tga-2026",
+          "published": "2026-12-11T02:51:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Microsoft Responds To Big Walk Dev’s Call To Cancel Game Pass And Boycott Xbox: ‘We Take Human Rights Seriously’",
+          "url": "https://kotaku.com/microsoft-responds-to-big-walk-devs-call-to-cancel-game-pass-and-boycott-xbox-we-take-human-rights-seriously-2001007531",
+          "published": "2026-12-11T07:11:17+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+          "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+          "published": "2026-12-11T10:26:50+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
+          "url": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+          "published": "2026-12-11T10:37:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-520-amiibo-card-collector-console",
+      "score": 54.5,
+      "already_proposed": false,
+      "headline": "The Duskbloods And 'Limited Edition' Switch 2 Console Launch March 2027",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 19.9,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.67,
+        "it_gap": 1.0,
+        "yt_demand": 0.23,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.56,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "Kotaku",
+        "Nintendo Life",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 5458,
+        "top_views": 22696,
+        "top_title": "Limited Edition Duskbloods Nintendo Switch 2  #gaming #fromsoftware #nintendo"
+      },
+      "youtube_query": "duskbloods edition switch limited console",
+      "related": [
+        {
+          "headline": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
+          "shared_terms": [
+            "march"
+          ]
+        },
+        {
+          "headline": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+          "shared_terms": [
+            "cool"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "The Duskbloods And 'Limited Edition' Switch 2 Console Launch March 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-and-limited-edition-switch-2-console-launch-march-2027",
+          "published": "2026-12-11T02:00:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "The Duskbloods Will Be A Game Key Card, But At Least The Special Edition Switch 2 Looks Cool",
+          "url": "https://kotaku.com/the-duskbloods-will-be-a-game-key-card-but-at-least-the-special-edition-switch-2-looks-cool-2001007493",
+          "published": "2026-12-11T07:30:13+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+          "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+          "published": "2026-12-11T09:39:20+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo",
+          "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+          "published": "2026-12-11T11:53:42+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "The Duskbloods: Here’s What Comes in Each Edition",
+          "url": "https://www.ign.com/articles/the-duskbloods-switch-2-where-to-buy",
+          "published": "2026-12-11T15:42:31+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "The Duskbloods Is Getting A Switch 2 Console, And It Looks Incredible",
+          "url": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
+          "published": "2026-12-11T16:21:07+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-activision-april-cancellation-cancelled-confirms",
+      "score": 52.9,
+      "already_proposed": false,
+      "headline": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+      "topics": [
+        "nintendo",
+        "xbox",
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 19.3,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.33,
+        "it_gap": 1.0,
+        "yt_demand": 0.18,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.59,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Nintendo Life",
+        "PC Gamer",
+        "Pure Xbox",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 3289,
+        "top_views": 1229905,
+        "top_title": "The Simpsons: Hit & Run | Announce Trailer"
+      },
+      "youtube_query": "simpsons run hit remaster activision",
+      "related": [
+        {
+          "headline": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+          "shared_terms": [
+            "cancellation"
+          ]
+        },
+        {
+          "headline": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
+          "shared_terms": [
+            "racing"
+          ]
+        },
+        {
+          "headline": "Star Wars: Knights of the Old Republic Remake Returns as a Multiplatform Game in New Trailer",
+          "shared_terms": [
+            "confirms"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+          "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+          "published": "2026-12-11T02:32:12+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+          "published": "2026-12-11T02:35:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "The Simpsons: Hit & Run Gets Remastered In 2027, And It's An Xbox First-Party Game",
+          "url": "https://www.purexbox.com/news/2026/12/the-simpsons-hit-and-run-gets-remastered-in-2027-and-its-an-xbox-first-party-game",
+          "published": "2026-12-11T02:36:00+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots",
+          "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+          "published": "2026-12-11T04:32:17+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+          "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+          "published": "2026-12-11T08:34:40+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "The Simpsons: Hit & Run Remaster Schedules Next Info Drop for April",
+          "url": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
+          "published": "2026-12-11T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "boxes-cake-delibird-dex-event-gift",
+      "score": 47.2,
+      "already_proposed": false,
+      "headline": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
+      "topics": [
+        "pokemon",
+        "feel_good"
+      ],
+      "age_hours": 10.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.34,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 11294,
+        "top_views": 80844,
+        "top_title": "【ぽこポケ】デリバードイベント完全解説！最効率の夢島・限定家具の隠しギミック・パーティの開き方・超有能なデリバードの能力・生息地まとめ【デリバードのギフトあつめ/ぽこあポケモン】"
+      },
+      "youtube_query": "event pokopia pokémon delibird gift",
+      "related": [
+        {
+          "headline": "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
+          "shared_terms": [
+            "guide"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
+          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+          "published": "2026-12-11T11:45:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Event Habitat Dex and Pokédex list in Pokémon Pokopia",
+          "url": "https://www.polygon.com/pokemon-pokopia-event-habitat-dex-pokedex-list-requirements-unlock/",
+          "published": "2026-12-11T18:37:05+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ask-available-awards-bangin-bioware-build",
+      "score": 45.8,
+      "already_proposed": false,
+      "headline": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+      "topics": [
+        "feel_good",
+        "industria"
+      ],
+      "age_hours": 19.7,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.67,
+        "it_gap": 0.83,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.57,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "Kotaku",
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 3,
+        "top_views": 389,
+        "top_title": "EXODUS Gameplay Demo | The Next Mass Effect?"
+      },
+      "youtube_query": "mass effect exodus demo fill",
+      "related": [
+        {
+          "headline": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+          "shared_terms": [
+            "closure"
+          ]
+        },
+        {
+          "headline": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+          "shared_terms": [
+            "testament"
+          ]
+        },
+        {
+          "headline": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+          "shared_terms": [
+            "cancellation"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+          "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+          "published": "2026-12-11T02:08:30+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Wow, A “Save Mass Effect” At The Game Awards",
+          "url": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
+          "published": "2026-12-11T05:18:58+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+          "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+          "published": "2026-12-11T09:00:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Mass Effect Trilogy Director Shouts Out Fan Movement At TGAs: ‘A Powerful Testament To How Roleplaying Games Can Build A Deep And Lasting Connection’",
+          "url": "https://kotaku.com/mass-effect-save-campaign-game-awards-casey-hudson-tgas-2001007870",
+          "published": "2026-12-11T16:34:34+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
+          "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+          "published": "2026-12-11T17:25:30+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Exodus might not be the Mass Effect successor I'm looking for",
+          "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+          "published": "2026-12-11T18:23:25+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ace-announced-announces-attorney-brand-capcom",
+      "score": 38.0,
+      "already_proposed": false,
+      "headline": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
+      "topics": [
+        "nintendo",
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 18.6,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.25,
+        "it_gap": 0.67,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.63,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "Nintendo Life",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 188,
+        "top_views": 188,
+        "top_title": "PHOENIX WRIGHT IS BACK! 😱 Ace Attorney Next Chapter Stuns Game Awards! #shorts"
+      },
+      "youtube_query": "ace attorney chapter brand entire",
+      "related": [
+        {
+          "headline": "'BioShock Memento Mori' And Original BioShock Remake Coming To Xbox",
+          "shared_terms": [
+            "wait"
+          ]
+        },
+        {
+          "headline": "The Witcher 3 just won its first Game Award in a decade",
+          "shared_terms": [
+            "decade"
+          ]
+        },
+        {
+          "headline": "A new Phoenix Wright game is in development, Capcom has confirmed",
+          "shared_terms": [
+            "phoenix",
+            "wright"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
+          "url": "https://www.pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade",
+          "published": "2026-12-11T03:15:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Phoenix Wright Is Back! Capcom Announces Ace Attorney: Next Chapter For Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/phoenix-wright-is-back-capcom-announces-ace-attorney-next-chapter-for-switch-2",
+          "published": "2026-12-11T04:10:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Ace Attorney: Next Chapter Announced, But You Still May Have To Wait A While",
+          "url": "https://www.gamespot.com/articles/ace-attorney-next-chapter-announced-but-you-still-may-have-to-wait-a-while/",
+          "published": "2026-12-11T04:17:04+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Fanatical’s Winter Sale has started, including big discounts on the entire Ace Attorney series",
+          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/",
+          "published": "2026-12-11T15:26:08+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "awards-biggest-gta-podcast-results-show",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Podcast: Was that the best Game Awards yet?",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 7.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "yet awards podcast results technically",
+      "related": [
+        {
+          "headline": "Another The Game Awards, Another Half-Life 3 No-Show — but the Most Determined Fans Refuse to Give Up Hope",
+          "shared_terms": [
+            "show"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Podcast: Was that the best Game Awards yet?",
+          "url": "https://www.videogameschronicle.com/blog/podcast/podcast-was-that-the-best-game-awards-yet/",
+          "published": "2026-12-11T14:09:30+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+          "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+          "published": "2026-12-11T15:09:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "000-250-charts-concurrent-day-dlc",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sorrow sea silksong charts sends",
+      "related": [
+        {
+          "headline": "Here's the Path of Exile 2 release time for your region",
+          "shared_terms": [
+            "concurrent"
+          ]
+        },
+        {
+          "headline": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
+          "shared_terms": [
+            "started"
+          ]
+        },
+        {
+          "headline": "Gears Of War: E-Day Gets Another Update On Xbox & PC, Full Patch Notes Revealed",
+          "shared_terms": [
+            "patch"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+          "published": "2026-12-11T20:56:18+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "How To Get Started In Silksong’s Sea Of Sorrow DLC",
+          "url": "https://kotaku.com/how-to-get-started-in-silksongs-sea-of-sorrow-dlc-2001007912",
+          "published": "2026-12-11T21:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "aggiornamento-alto-disponibile-dlc-gratuito-hollow",
+      "score": 35.3,
+      "already_proposed": false,
+      "headline": "Sea of Sorrow è disponibile: l'aggiornamento gratuito di Silksong porta Hornet in alto mare",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 6.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 214,
+        "top_views": 214,
+        "top_title": "Silksong, oggi esce Sea of Sorrow: Hornet prende il mare"
+      },
+      "youtube_query": "sorrow sea silksong porta hornet",
+      "related": [
+        {
+          "headline": "Final Fantasy Tactics Writer Matsuno Explains How Class Struggle Sits At The Heart Of Cygames’ New Free-To-Play RPG, Lost Order",
+          "shared_terms": [
+            "gratuito"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Multiplayer",
+          "title": "Sea of Sorrow è disponibile: l'aggiornamento gratuito di Silksong porta Hornet in alto mare",
+          "url": "https://multiplayer.it/notizie/sea-of-sorrow-e-disponibile-laggiornamento-gratuito-di-silksong-porta-hornet-in-alto-mare.html",
+          "published": "2026-12-11T15:33:35+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "How to start Sea of Sorrow in Silksong",
+          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
+          "published": "2026-12-11T15:49:12+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "First Hollow Knight: Silksong DLC Sea of Sorrow Out Now on PS5",
+          "url": "https://www.pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5",
+          "published": "2026-12-11T16:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "christmas-coal-deadlock-gifts-giving-list",
+      "score": 33.6,
+      "already_proposed": false,
+      "headline": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+      "topics": [
+        "steam",
+        "feel_good"
+      ],
+      "age_hours": 9.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 1,
+        "top_views": 1,
+        "top_title": "Valve gives toxic players coal for Deadlock’s Christmas update"
+      },
+      "youtube_query": "giving coal deadlock santa nice",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+          "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+          "published": "2026-12-11T12:31:23+00:00"
+        }
+      ]
+    }
+  ]
+}
