@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:35:49.799716+00:00",
+  "generated_at": "2026-12-13T19:50:29.314857+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,206 +10,19 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "2003-2026-announcement-auto-awards-city",
-      "score": 62.2,
+      "story_id": "accounts-behind-breach-character-compromises-connected",
+      "score": 37.1,
       "already_proposed": false,
-      "headline": "Grand Theft Auto VI dominates the 2026 Game Awards",
+      "headline": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
       "topics": [
-        "playstation",
-        "aaa"
+        "industria"
       ],
-      "age_hours": 27.7,
-      "signals": {
-        "coverage": 0.83,
-        "velocity": 0.33,
-        "it_gap": 0.83,
-        "yt_demand": 1.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.13,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Game Developer",
-        "IGN",
-        "Kotaku",
-        "PC Gamer",
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 2796487,
-        "top_views": 17003309,
-        "top_title": "THE GAME AWARDS 2026: Official 4K60 Livestream (The Weeknd, The Witcher 4, Lady Gaga + More)"
-      },
-      "youtube_query": "2026 awards grand theft auto",
-      "related": [
-        {
-          "headline": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
-          "shared_terms": [
-            "city"
-          ]
-        },
-        {
-          "headline": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
-          "shared_terms": [
-            "poll"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Game Developer",
-          "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
-          "url": "https://www.gamedeveloper.com/console/untitled",
-          "published": "2026-12-11T16:52:12+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
-          "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
-          "published": "2026-12-11T18:30:00+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
-          "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
-          "published": "2026-12-11T21:45:51+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "The Internet Reacts To The Game Awards 2026",
-          "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
-          "published": "2026-12-11T22:00:54+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "IGN Community Awards 2026",
-          "url": "https://www.ign.com/articles/ign-community-awards-2026",
-          "published": "2026-12-12T16:00:00+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Grand Theft Auto: Vice City review (2003)",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-          "published": "2026-12-12T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "14th-20th-december-guide-hyped-plus",
-      "score": 57.1,
-      "already_proposed": false,
-      "headline": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
-      "topics": [
-        "playstation"
-      ],
-      "age_hours": 8.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.52,
-        "yt_room": 1.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 27019,
-        "top_views": 27019,
-        "top_title": "14-20 Aralık 2026 Burç Yorumları | Şans, Bereket ve Büyük Fırsatlar!"
-      },
-      "youtube_query": "plus december 14th 20th hyped",
-      "related": [
-        {
-          "headline": "Grand Theft Auto VI dominates the 2026 Game Awards",
-          "shared_terms": [
-            "poll"
-          ]
-        },
-        {
-          "headline": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
-          "shared_terms": [
-            "guide"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
-          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
-          "published": "2026-12-12T12:00:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
-          "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
-          "published": "2026-12-12T17:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "december-xbox",
-      "score": 41.2,
-      "already_proposed": false,
-      "headline": "These 20+ Games Are Coming To Xbox Next Week (December 14-18)",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 7.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.39,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 15322,
-        "top_views": 25442,
-        "top_title": "Sony Just Sealed PlayStation’s Fate"
-      },
-      "youtube_query": "december xbox",
-      "related": [],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "These 20+ Games Are Coming To Xbox Next Week (December 14-18)",
-          "url": "https://www.purexbox.com/news/2026/12/these-20plus-games-are-coming-to-xbox-next-week-december-14-18",
-          "published": "2026-12-12T13:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2077-adds-contributed-credits-cyberpunk-documentation",
-      "score": 37.6,
-      "already_proposed": false,
-      "headline": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-      "topics": [
-        "feel_good"
-      ],
-      "age_hours": 2.5,
+      "age_hours": 6.3,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.05,
+        "yt_demand": 0.03,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
@@ -217,166 +30,62 @@
       },
       "coverage_en": [
         "Eurogamer",
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 224,
-        "top_views": 224,
-        "top_title": "Cyberpunk 2077 patch 2.51 puts 18 modders in the credits"
-      },
-      "youtube_query": "credits modders 2077 cyberpunk documentation",
-      "related": [
-        {
-          "headline": "How to start Sea of Sorrow in Silksong",
-          "shared_terms": [
-            "patch"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-          "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-          "published": "2026-12-12T18:06:18+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-          "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-          "published": "2026-12-12T18:59:20+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "archetype-bioware-candle-closure-death-developers",
-      "score": 36.4,
-      "already_proposed": false,
-      "headline": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-      "topics": [
-        "industria"
-      ],
-      "age_hours": 8.2,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer",
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "opportunity sad bioware exodus developers",
-      "related": [
-        {
-          "headline": "The Game Awards showcased an industry taking no risks | Opinion",
-          "shared_terms": [
-            "industry"
-          ]
-        },
-        {
-          "headline": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-          "shared_terms": [
-            "love"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-          "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
-          "published": "2026-12-12T12:22:48+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
-          "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
-          "published": "2026-12-12T18:00:30+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "dog-esce-esclusiva-fan-gta-insider",
-      "score": 34.6,
-      "already_proposed": false,
-      "headline": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-      "topics": [
-        "playstation",
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 4.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
         "Polygon"
       ],
-      "coverage_it": [
-        "Everyeye"
-      ],
+      "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 10,
+        "median_views": 77,
+        "top_views": 949,
+        "top_title": "EVE Online breach: your gamer name now has a real name #Shorts"
       },
-      "youtube_query": "dog naughty veteran skating rassicura",
-      "related": [],
-      "articles": [
+      "youtube_query": "names breach online eve data",
+      "related": [
         {
-          "source": "Polygon",
-          "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-          "url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
-          "published": "2026-12-12T16:00:17+00:00"
+          "headline": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+          "shared_terms": [
+            "character",
+            "players"
+          ]
         },
         {
-          "source": "Everyeye",
-          "title": "Quando esce Intergalactic, la nuova esclusiva PS5 di Naughty Dog? Noto insider rassicura i fan",
-          "url": "https://www.everyeye.it/notizie/quando-esce-intergalactic-esclusiva-ps5-naughty-dog-noto-insider-rassicura-fan-916543.html",
-          "published": "2026-12-12T18:51:00+00:00"
+          "headline": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+          "shared_terms": [
+            "player"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+          "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+          "published": "2026-12-13T13:32:00+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Eve Online Data Breach Compromises Real Names Connected To Player Accounts",
+          "url": "https://www.polygon.com/eve-online-2026-data-breach/",
+          "published": "2026-12-13T15:09:36+00:00"
         }
       ]
     },
     {
-      "story_id": "according-confidence-employees-falling-internal-leadership",
-      "score": 33.5,
+      "story_id": "day-gaga-lady-million-racks-reveal",
+      "score": 34.3,
       "already_proposed": false,
-      "headline": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "headline": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
       "topics": [
-        "xbox",
-        "storie"
+        "steam"
       ],
-      "age_hours": 8.9,
+      "age_hours": 8.3,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.0,
+        "yt_demand": 0.12,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -385,179 +94,71 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 1,
+        "median_views": 1472,
+        "top_views": 1472,
+        "top_title": "THE WITCHER 4 RACKS UP 1 MILLION WISHLISTS IN LESS THAN A DAY AFTER LADY GAGA REVEAL, NytStone"
       },
-      "youtube_query": "leaked leadership confidence survey according",
-      "related": [
-        {
-          "headline": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-          "shared_terms": [
-            "falling"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-          "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-          "published": "2026-12-12T11:44:40+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "burglary-card-gta-high-pok-mon-sounds",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
-      "topics": [
-        "pokemon",
-        "aaa"
-      ],
-      "age_hours": 5.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "stakes sounds straight high card",
+      "youtube_query": "reveal racks million wishlists day",
       "related": [],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
-          "url": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
-          "published": "2026-12-12T15:31:17+00:00"
+          "source": "Eurogamer",
+          "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+          "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+          "published": "2026-12-13T11:29:50+00:00"
         }
       ]
     },
     {
-      "story_id": "bds-donates-goose-house-movement-pulls",
-      "score": 31.9,
+      "story_id": "clues-code-explained-fire-gliding-gta",
+      "score": 33.6,
       "already_proposed": false,
-      "headline": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 3.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.03,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 4,
-        "median_views": 83,
-        "top_views": 621,
-        "top_title": "Untitled Goose Game PULLED From Xbox — Revenue Donated!"
-      },
-      "youtube_query": "revenue store house untitled bds",
-      "related": [
-        {
-          "headline": "Mass Effect Trilogy Director Shouts Out Fan Movement At TGAs: ‘A Powerful Testament To How Roleplaying Games Can Build A Deep And Lasting Connection’",
-          "shared_terms": [
-            "movement"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-          "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
-          "published": "2026-12-12T17:17:19+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "gta-love-nothing",
-      "score": 31.7,
-      "already_proposed": false,
-      "headline": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+      "headline": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
       "topics": [
         "aaa"
       ],
-      "age_hours": 6.1,
+      "age_hours": 0.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.02,
+        "yt_demand": 0.09,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 1,
-        "median_views": 31,
-        "top_views": 31,
-        "top_title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That"
+        "median_views": 864,
+        "top_views": 864,
+        "top_title": "Hidden Secrets Found On GTA 6 Part 14 — Gliding Man Mystery"
       },
-      "youtube_query": "love nothing gta",
-      "related": [
-        {
-          "headline": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
-          "shared_terms": [
-            "nothing"
-          ]
-        },
-        {
-          "headline": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-          "shared_terms": [
-            "love"
-          ]
-        }
-      ],
+      "youtube_query": "code shed clues gliding tower",
+      "related": [],
       "articles": [
         {
-          "source": "IGN",
-          "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-          "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-          "published": "2026-12-12T14:30:00+00:00"
+          "source": "VGC",
+          "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+          "published": "2026-12-13T19:03:45+00:00"
         }
       ]
     },
     {
-      "story_id": "ending-filmed-leaving-multiple-narrative-room",
-      "score": 31.5,
+      "story_id": "007-cat-dlc-doja-hit-huge",
+      "score": 31.6,
       "already_proposed": false,
-      "headline": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+      "headline": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
       "topics": [
-        "aaa"
+        "playstation"
       ],
-      "age_hours": 4.1,
+      "age_hours": 5.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -569,42 +170,148 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon"
+        "Push Square"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 12,
-        "top_views": 12,
-        "top_title": "Wolverine's ending was filmed multiple ways, and that's a big clue. 🐺"
+        "video_count": 2,
+        "median_views": 21,
+        "top_views": 21,
+        "top_title": "007 First Light's NEW 00 Mission ft. Doja Cat – Crown of Aleph Trailer | Game Awards 2026"
       },
-      "youtube_query": "leaving wolverine ways filmed ending",
+      "youtube_query": "mission doja light cat dlc",
       "related": [
         {
-          "headline": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+          "headline": "Doomsday Stars Visit Kai Cenat’s Avengers Marathon, Told To ‘Shut The Fuck Up’",
           "shared_terms": [
-            "multiple"
+            "stars"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
-          "url": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
-          "published": "2026-12-12T16:31:17+00:00"
+          "source": "Push Square",
+          "title": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
+          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
+          "published": "2026-12-13T14:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "2027-confirmed-far-january-pass-six",
+      "story_id": "driver-gta-happen-lucia-not-quest",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 7.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 7,
+        "top_views": 7,
+        "top_title": "Grand Theft Auto VI  | Just A Silly Little Fox In Vice City ~ pt.10"
+      },
+      "youtube_query": "without side lucia happen driver",
+      "related": [
+        {
+          "headline": "Feature: Catching Jabu Jabu's Saliva, Shipping Link & Malon - My Ocarina Of Time Photo Quest",
+          "shared_terms": [
+            "quest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+          "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+          "published": "2026-12-13T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "breach-characters-community-compromised-data-eve",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Six Games Are Confirmed For Xbox Game Pass In January 2027 So Far",
+      "headline": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+      "topics": [
+        "industria"
+      ],
+      "age_hours": 7.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "someone networks compromised yours identities",
+      "related": [
+        {
+          "headline": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
+          "shared_terms": [
+            "characters"
+          ]
+        },
+        {
+          "headline": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+          "shared_terms": [
+            "player"
+          ]
+        },
+        {
+          "headline": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+          "shared_terms": [
+            "work"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+          "published": "2026-12-13T12:24:13+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "around-corner-expect-showcase-xbox",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Xbox's Next Showcase Is Just Around The Corner, And Here's What We Expect",
       "topics": [
         "xbox"
       ],
-      "age_hours": 6.1,
+      "age_hours": 5.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -625,167 +332,398 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "2027 xbox six january confirmed",
-      "related": [
-        {
-          "headline": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
-          "shared_terms": [
-            "january"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "Six Games Are Confirmed For Xbox Game Pass In January 2027 So Far",
-          "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far",
-          "published": "2026-12-12T14:30:00+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Talking Point: What Do You Think We'll See From Xbox In 2027?",
-          "url": "https://www.purexbox.com/features/talking-point-what-do-you-think-well-see-from-xbox-in-2027",
-          "published": "2026-12-12T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "catching-day-departure-falling-head-knives",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 4.9,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "departure labs knives catching undead",
-      "related": [
-        {
-          "headline": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
-          "shared_terms": [
-            "head"
-          ]
-        },
-        {
-          "headline": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-          "shared_terms": [
-            "falling"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-          "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
-          "published": "2026-12-12T15:41:46+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "anthology-capcom-craving-drop-evil-fragments",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 4.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "anthology craving fragments lore drop",
-      "related": [
-        {
-          "headline": "The Simpsons: Hit & Run Remaster Schedules Next Info Drop for April",
-          "shared_terms": [
-            "drop"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-          "published": "2026-12-12T16:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "8bitdo-arcade-controller-near-option-people",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 4.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "near option controller people arcade",
+      "youtube_query": "corner around expect showcase xbox",
       "related": [],
       "articles": [
         {
-          "source": "Nintendo Life",
-          "title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
-          "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
-          "published": "2026-12-12T16:00:00+00:00"
+          "source": "Pure Xbox",
+          "title": "Xbox's Next Showcase Is Just Around The Corner, And Here's What We Expect",
+          "url": "https://www.purexbox.com/news/2026/12/xboxs-next-showcase-is-just-around-the-corner-and-heres-what-we-expect",
+          "published": "2026-12-13T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "archived-community-dead-doom-dramatic-github",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 5.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "popular page archived gzdoom split",
+      "related": [
+        {
+          "headline": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+          "shared_terms": [
+            "year"
+          ]
+        },
+        {
+          "headline": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+          "shared_terms": [
+            "doom"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+          "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+          "published": "2026-12-13T14:15:48+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blade-close-defying-eye-fans-fate",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Stellar Blade Fans Will Want to Keep a Close Eye on Vindictus: Defying Fate",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 5.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "blade fate eye close stellar",
+      "related": [
+        {
+          "headline": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+          "shared_terms": [
+            "fans"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Stellar Blade Fans Will Want to Keep a Close Eye on Vindictus: Defying Fate",
+          "url": "https://www.pushsquare.com/news/2026/12/stellar-blade-fans-will-want-to-keep-a-close-eye-on-vindictus-defying-fate",
+          "published": "2026-12-13T14:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alien-archive-cryo-definitely-later-leaning",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 4.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "cryo month leaning alien map",
+      "related": [
+        {
+          "headline": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+          "shared_terms": [
+            "march"
+          ]
+        },
+        {
+          "headline": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+          "shared_terms": [
+            "year"
+          ]
+        },
+        {
+          "headline": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+          "shared_terms": [
+            "weird"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+          "published": "2026-12-13T15:50:27+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ancestors-series-upgrade-xbox",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Here's What The New Ancestors Upgrade Looks Like On Xbox Series X|S",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 3.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "upgrade ancestors series xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Here's What The New Ancestors Upgrade Looks Like On Xbox Series X|S",
+          "url": "https://www.purexbox.com/news/2026/12/heres-what-the-new-ancestors-upgrade-looks-like-on-xbox-series-xs",
+          "published": "2026-12-13T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "album-charts-deserving-gta-original-praise",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "studded praise charts score album",
+      "related": [
+        {
+          "headline": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+          "shared_terms": [
+            "original"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+          "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+          "published": "2026-12-13T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "compass-great-having-mod-modder-navigating",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "qol having mod trouble navigating",
+      "related": [
+        {
+          "headline": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+          "shared_terms": [
+            "modder"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+          "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+          "published": "2026-12-13T18:41:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "animated-ever-hbo-later-max-movies",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 0.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "years hbo sci max movies",
+      "related": [
+        {
+          "headline": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+          "shared_terms": [
+            "later"
+          ]
+        },
+        {
+          "headline": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+          "shared_terms": [
+            "ever"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
+          "url": "https://www.polygon.com/the-iron-giant-streaming-hbo-max-december-2026/",
+          "published": "2026-12-13T19:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "papers-sunday",
+      "score": 32.4,
+      "already_proposed": true,
+      "headline": "The Sunday Papers",
+      "topics": [],
+      "age_hours": 9.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.13,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1788,
+        "top_views": 145180,
+        "top_title": "AT SUNDAY BRUNCH, DAD DROPPED PAPERS ON MY PLATE TO CUT ME OFF. MY SISTER LIVESTREAMED MY FACE"
+      },
+      "youtube_query": "sunday papers",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The Sunday Papers",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-840",
+          "published": "2026-12-13T10:00:00+00:00"
         }
       ]
     }
