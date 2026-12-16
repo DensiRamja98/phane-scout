@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:17:55.924216+00:00",
+  "generated_at": "2026-12-16T01:00:39.148867+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,517 +10,26 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "abyssal-dlc-fixed-groll-hit-hollow",
-      "score": 61.9,
+      "story_id": "auto-avenged-band-bands-budget-cohost",
+      "score": 53.1,
       "already_proposed": false,
-      "headline": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
+      "headline": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
       "topics": [
-        "nintendo"
+        "aaa"
       ],
-      "age_hours": 9.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 1.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 275607,
-        "top_views": 598274,
-        "top_title": "This Sea of Sorrow Combo Is Crazy"
-      },
-      "youtube_query": "sorrow sea knight hollow silksong",
-      "related": [
-        {
-          "headline": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-          "shared_terms": [
-            "worth"
-          ]
-        },
-        {
-          "headline": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
-          "shared_terms": [
-            "poop"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
-          "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
-          "published": "2026-12-14T12:30:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Mini Review: Hollow Knight: Silksong - Sea Of Sorrow (Switch 2) - DLC Worth Plundering",
-          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hollow-knight-silksong-sea-of-sorrow",
-          "published": "2026-12-14T14:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "200gb-250gb-bigger-confirmed-download-fantasy",
-      "score": 60.4,
-      "already_proposed": false,
-      "headline": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
-      "topics": [
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 8.1,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.35,
-        "yt_room": 1.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GameSpot",
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 12442,
-        "top_views": 12442,
-        "top_title": "Final Fantasy 7 Revelation Download Even BIGGER Than GTA 6 - Kinda Funny Games Daily 12.14.26"
-      },
-      "youtube_query": "bigger revelation fantasy final news",
-      "related": [],
-      "articles": [
-        {
-          "source": "GameSpot",
-          "title": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
-          "url": "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/",
-          "published": "2026-12-14T14:11:42+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
-          "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
-          "published": "2026-12-14T16:24:32+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "alcuni-biggest-cambier-cco-changing-chief",
-      "score": 57.6,
-      "already_proposed": false,
-      "headline": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-      "topics": [
-        "xbox",
-        "aaa",
-        "storie"
-      ],
-      "age_hours": 12.1,
-      "signals": {
-        "coverage": 0.67,
-        "velocity": 1.0,
-        "it_gap": 0.44,
-        "yt_demand": 0.43,
-        "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.99,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "GameSpot",
-        "Kotaku",
-        "PC Gamer"
-      ],
-      "coverage_it": [
-        "Multiplayer"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 18461,
-        "top_views": 93665,
-        "top_title": "I'm gutted Disney did this to the KOTOR Remake..."
-      },
-      "youtube_query": "knights republic remake wars star",
-      "related": [
-        {
-          "headline": "Mass Effect Veteran Says BioWare Closure Was “Awful,” Hopes The Franchise Can Be Sold",
-          "shared_terms": [
-            "hopes"
-          ]
-        },
-        {
-          "headline": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
-          "shared_terms": [
-            "genai"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-          "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-          "published": "2026-12-14T10:11:50+00:00"
-        },
-        {
-          "source": "Multiplayer",
-          "title": "Star Wars: Knights of the Old Republic Remake cambierà alcuni elementi della storia",
-          "url": "https://multiplayer.it/notizie/star-wars-knights-of-the-old-republic-remake-cambiera-alcuni-elementi-della-storia.html",
-          "published": "2026-12-14T15:07:19+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "How The Knights Of The Old Republic Remake Is Staying True To The Original, But Changing",
-          "url": "https://www.gamespot.com/articles/how-the-knights-of-the-old-republic-remake-is-staying-true-to-the-original-but-changing/",
-          "published": "2026-12-14T16:20:02+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Star Wars: Knights Of The Old Republic Dev On GenAI: ‘We Love Droids, But We Don’t Use AI’",
-          "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523",
-          "published": "2026-12-14T17:00:56+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
-          "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-          "published": "2026-12-14T18:42:09+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "aim-appears-ban-copycat-crack-effort",
-      "score": 52.5,
-      "already_proposed": false,
-      "headline": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 7.3,
+      "age_hours": 10.0,
       "signals": {
         "coverage": 0.83,
         "velocity": 1.0,
         "it_gap": 0.83,
-        "yt_demand": 0.02,
+        "yt_demand": 0.04,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer",
         "Game Developer",
-        "GameSpot",
-        "GamesIndustry",
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 4,
-        "median_views": 24,
-        "top_views": 32,
-        "top_title": "Nintendo Is Done Being Nice About eShop Slop | Rivid"
-      },
-      "youtube_query": "nintendo low eshop guidelines effort",
-      "related": [],
-      "articles": [
-        {
-          "source": "Game Developer",
-          "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
-          "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
-          "published": "2026-12-14T14:57:15+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Nintendo Publishes New Guidelines To Crack Down On Low-Effort 'eSlop'",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop",
-          "published": "2026-12-14T17:00:00+00:00"
-        },
-        {
-          "source": "GamesIndustry",
-          "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
-          "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-          "published": "2026-12-14T18:13:10+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
-          "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
-          "published": "2026-12-14T18:31:00+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "Nintendo To Copycat Games On The eShop: GTFO",
-          "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
-          "published": "2026-12-14T18:56:46+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "air-break-crappy-flying-found-gta",
-      "score": 49.3,
-      "already_proposed": false,
-      "headline": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 6.4,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.5,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GameSpot",
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 25418,
-        "top_views": 413658,
-        "top_title": "You Can Use MANURE to Rob ANY Store in GTA 6 With NO COPS"
-      },
-      "youtube_query": "found players gta rob stores",
-      "related": [],
-      "articles": [
-        {
-          "source": "GameSpot",
-          "title": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
-          "url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
-          "published": "2026-12-14T15:50:59+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "GTA 6 Players Have Already Found a Way To Break the Game's Physics and Go Flying Into the Air",
-          "url": "https://www.ign.com/articles/gta-6-exploit-flying-physics-broken",
-          "published": "2026-12-14T15:53:10+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "bit-campaign-evolved-feels-firefight-gratis",
-      "score": 42.8,
-      "already_proposed": false,
-      "headline": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 12.6,
-      "signals": {
-        "coverage": 0.5,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.19,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.97,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "Pure Xbox",
-        "VGC"
-      ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 3720,
-        "top_views": 107846,
-        "top_title": "HALO REMAKE FINALLY FIXED - Halo Studios Massive Update - Firefight, Achievements, Theater Mode!"
-      },
-      "youtube_query": "halo campaign evolved firefight update",
-      "related": [
-        {
-          "headline": "Talking Point: Microsoft's Recent Marketing Strategy Hints At The End Of 'Day One' Releases On Xbox Game Pass",
-          "shared_terms": [
-            "recent"
-          ]
-        },
-        {
-          "headline": "Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face",
-          "shared_terms": [
-            "feels"
-          ]
-        },
-        {
-          "headline": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
-          "shared_terms": [
-            "history"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-          "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-          "published": "2026-12-14T09:43:10+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Halo Campaign Evolved is getting a free co-op PvE Firefight update this week",
-          "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/",
-          "published": "2026-12-14T11:17:49+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Halo: Campaign Evolved Gets Free Firefight Winter Update This Week, Full Patch Notes Revealed",
-          "url": "https://www.purexbox.com/news/2026/12/halo-campaign-evolved-gets-free-firefight-winter-update-this-week-full-patch-notes-revealed",
-          "published": "2026-12-14T14:30:00+00:00"
-        },
-        {
-          "source": "SpazioGames",
-          "title": "Halo: Campaign Evolved, torna gratis una storica modalità",
-          "url": "https://www.spaziogames.it/notizie/halo-campaign-evolved-aggiunge-sparatoria-gratis-il-15-dicembre",
-          "published": "2026-12-14T15:20:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "captures-edged-gameplay-guitar-hero-not",
-      "score": 41.7,
-      "already_proposed": false,
-      "headline": "Review: Stage Tour (PS5) - Rough-Edged Guitar Hero Revival Still Knows How to Rock",
-      "topics": [
-        "nintendo",
-        "playstation"
-      ],
-      "age_hours": 6.3,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.12,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 1368,
-        "top_views": 4213,
-        "top_title": "Stage Tour is... kinda bad #stagetour"
-      },
-      "youtube_query": "guitar hero tour stage rock",
-      "related": [
-        {
-          "headline": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
-          "shared_terms": [
-            "rough"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Review: Stage Tour (PS5) - Rough-Edged Guitar Hero Revival Still Knows How to Rock",
-          "url": "https://www.pushsquare.com/reviews/ps5/stage-tour",
-          "published": "2026-12-14T16:00:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Review: Stage Tour (Switch 2) - Captures Guitar Hero's Gameplay, But Not Its Soul",
-          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/stage-tour",
-          "published": "2026-12-14T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "achievement-bans-earning-gta-incorrectly-player",
-      "score": 41.5,
-      "already_proposed": false,
-      "headline": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
-      "topics": [
-        "xbox",
-        "aaa"
-      ],
-      "age_hours": 12.3,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.11,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.99,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 1288,
-        "top_views": 8887,
-        "top_title": "GTA 6 Players Got SUSPENDED on Xbox | GTA Online & The Witcher 4"
-      },
-      "youtube_query": "earning achievement xbox gta suspended",
-      "related": [],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
-          "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
-          "published": "2026-12-14T10:02:14+00:00"
-        },
-        {
-          "source": "Pure Xbox",
-          "title": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
-          "url": "https://www.purexbox.com/news/2026/12/xbox-is-reversing-player-bans-for-earning-a-gta-6-achievement",
-          "published": "2026-12-14T11:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "100-answers-aurelia-cdpr-dance-director",
-      "score": 40.8,
-      "already_proposed": false,
-      "headline": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
-      "topics": [
-        "easter_egg",
-        "feel_good"
-      ],
-      "age_hours": 23.3,
-      "signals": {
-        "coverage": 0.67,
-        "velocity": 0.8,
-        "it_gap": 0.67,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.37,
-        "weak_format": false
-      },
-      "coverage_en": [
         "IGN",
         "Kotaku",
         "PC Gamer",
@@ -528,134 +37,239 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 8,
+        "median_views": 155,
+        "top_views": 1644,
+        "top_title": "Kerry King BANNED Avenged Sevenfold From GTA 6?!"
       },
-      "youtube_query": "lady gaga witcher secret inclusion",
+      "youtube_query": "grand theft auto vetoed station",
       "related": [
         {
-          "headline": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+          "headline": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
           "shared_terms": [
-            "people"
+            "reveals"
           ]
         }
       ],
       "articles": [
         {
           "source": "PC Gamer",
-          "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
-          "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
-          "published": "2026-12-13T22:58:21+00:00"
+          "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+          "published": "2026-12-15T15:00:46+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+          "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+          "published": "2026-12-15T15:11:02+00:00"
         },
         {
           "source": "VGC",
-          "title": "‘Fewer than 100 people knew’: The Witcher 4 director on keeping Lady Gaga secret",
-          "url": "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
-          "published": "2026-12-14T15:45:11+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Lady Gaga on Playing Aurelia in The Witcher 4 – 'I Really Want to Respect and Honor The Witcher Fans'",
-          "url": "https://www.ign.com/articles/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want-to-respect-and-honor-the-witcher-fans",
-          "published": "2026-12-14T17:00:00+00:00"
+          "title": "Grand Theft Auto 6 complete walkthrough hub",
+          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+          "published": "2026-12-15T15:30:06+00:00"
         },
         {
           "source": "Kotaku",
-          "title": "Lady Gaga Dishes On Being In The Witcher 4: ‘For Me It’s Like A Dance’",
-          "url": "https://kotaku.com/lady-gaga-talks-about-inspiration-for-eating-someones-head-in-the-witcher-4-for-me-its-like-a-dance-2001008560",
-          "published": "2026-12-14T19:30:20+00:00"
+          "title": "In Grand Theft Auto 6, Being A Gross Little Freak Is More Effective Than Being Violent",
+          "url": "https://kotaku.com/grand-theft-auto-6-hunting-deer-manure-poop-bank-robbery-heist-2001009360",
+          "published": "2026-12-15T16:32:07+00:00"
         },
         {
-          "source": "PC Gamer",
-          "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
-          "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-          "published": "2026-12-14T20:38:16+00:00"
+          "source": "VGC",
+          "title": "GTA 6: How to whistle in Grand Theft Auto 6",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto/",
+          "published": "2026-12-15T17:24:05+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
+          "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
+          "published": "2026-12-15T19:42:01+00:00"
         }
       ]
     },
     {
-      "story_id": "2027-announce-cauldron-dev-divinity-dropped",
+      "story_id": "250gb-40gb-corps-esque-expensive-fantasy",
       "score": 40.5,
       "already_proposed": false,
-      "headline": "Divinity Dev Promises A Big Gameplay Reveal And “So Many New Ideas”",
-      "topics": [],
-      "age_hours": 7.2,
+      "headline": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 13.9,
       "signals": {
-        "coverage": 0.5,
+        "coverage": 0.33,
         "velocity": 1.0,
-        "it_gap": 0.5,
-        "yt_demand": 0.04,
+        "it_gap": 0.33,
+        "yt_demand": 0.11,
         "yt_room": 0.0,
-        "topic": 0.0,
+        "topic": 0.67,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1111,
+        "top_views": 30274,
+        "top_title": "真硬碟殺手！《Final Fantasy VII 啟示》PC版需求容量曝光！_電玩宅速配20261214"
+      },
+      "youtube_query": "revelation ssd 250gb space fantasy",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+          "published": "2026-12-15T11:07:40+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+          "url": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+          "published": "2026-12-15T17:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "aboard-beyond-boss-brought-division-evil",
+      "score": 38.8,
+      "already_proposed": false,
+      "headline": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 8.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.09,
+        "yt_room": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "GameSpot",
-        "IGN",
-        "PC Gamer"
+        "Rock Paper Shotgun",
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 4,
-        "median_views": 185,
-        "top_views": 195,
-        "top_title": "Divinity’s First Gameplay Reveal Has a Date"
+        "video_count": 2,
+        "median_views": 840,
+        "top_views": 840,
+        "top_title": "Total War Boss Runs Rayman"
       },
-      "youtube_query": "reveal divinity gameplay dev larian",
+      "youtube_query": "total rayman persia prince war",
       "related": [
         {
-          "headline": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+          "headline": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
           "shared_terms": [
-            "huge"
+            "boss"
           ]
         },
         {
-          "headline": "Divinity si mostrerà con 90 minuti di gameplay al PAX East 2027 e Larian promette più libertà di Baldur's Gate 3",
+          "headline": "Xbox’s Experimental AI Division Unveils Its First Big Project…A Faster Xbox PC App",
           "shared_terms": [
-            "east"
-          ]
-        },
-        {
-          "headline": "Larian’s First Divinity Community Update Teases 2027 Plans, Features Lizard Cum",
-          "shared_terms": [
-            "lizard"
+            "division"
           ]
         }
       ],
       "articles": [
         {
-          "source": "GameSpot",
-          "title": "Divinity Dev Promises A Big Gameplay Reveal And “So Many New Ideas”",
-          "url": "https://www.gamespot.com/articles/after-ai-controversy-divinity-dev-promises-a-big-gameplay-reveal-and-so-many-new-ideas/",
-          "published": "2026-12-14T15:07:39+00:00"
+          "source": "VGC",
+          "title": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
+          "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+          "published": "2026-12-15T16:45:21+00:00"
         },
         {
-          "source": "PC Gamer",
-          "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
-          "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
-          "published": "2026-12-14T15:52:12+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "Larian Just Dropped a Short Film to Let Us Know We're Getting a Huge Divinity Gameplay Reveal Early 2027",
-          "url": "https://www.ign.com/articles/divinity-gameplay-reveal-confirmed-april-2027-larian",
-          "published": "2026-12-14T16:17:08+00:00"
+          "source": "Rock Paper Shotgun",
+          "title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
+          "url": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
+          "published": "2026-12-15T18:07:40+00:00"
         }
       ]
     },
     {
-      "story_id": "2027-canceled-curated-days-discovery-due",
-      "score": 38.7,
+      "story_id": "30fps-alcuna-andr-avr-base-dawn",
+      "score": 38.3,
       "already_proposed": false,
-      "headline": "New games showcase Discovery Games Week to take place in February 2027",
+      "headline": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro",
       "topics": [
-        "steam",
-        "storie"
+        "playstation"
       ],
-      "age_hours": 5.3,
+      "age_hours": 12.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.18,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.97,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 3113,
+        "top_views": 18137,
+        "top_title": "Nintendo Direct Announced, Metroid Ravenous Details Coming! - Kinda Funny Games Daily 12.15.26"
+      },
+      "youtube_query": "until dawn pro ps5 30fps",
+      "related": [
+        {
+          "headline": "The Witcher 4 Dev Discusses Moving On From Geralt",
+          "shared_terms": [
+            "doesn"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro",
+          "published": "2026-12-15T12:30:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Until Dawn 2 non avrà alcuna modalità grafica e andrà a 30 fps anche su PS5 Pro",
+          "url": "https://multiplayer.it/notizie/until-dawn-2-non-avra-alcuna-modalita-grafica-e-andra-a-30-fps-anche-su-ps5-pro.html",
+          "published": "2026-12-15T14:42:05+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
+          "url": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
+          "published": "2026-12-15T16:23:52+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "baffling-despite-detective-duo-illogical-layton",
+      "score": 38.2,
+      "already_proposed": false,
+      "headline": "Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
+      "topics": [
+        "nintendo",
+        "steam"
+      ],
+      "age_hours": 13.0,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
@@ -663,12 +277,12 @@
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
-        "freshness": 1.0,
+        "freshness": 0.94,
         "weak_format": false
       },
       "coverage_en": [
-        "GamesIndustry",
-        "Kotaku"
+        "Nintendo Life",
+        "Polygon"
       ],
       "coverage_it": [],
       "youtube": {
@@ -677,93 +291,50 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "february discovery 2027 showcase place",
+      "youtube_query": "professor layton steam world solid",
       "related": [
         {
-          "headline": "Commander Shepard Voice Actor Mark Meer Never Finished the Mass Effect Trilogy Because All His Save Files Are at BioWare",
+          "headline": "Still 'No Plans' for Second Cyberpunk 2077 Expansion Despite The Witcher 3's Revival",
           "shared_terms": [
-            "left"
+            "despite"
+          ]
+        },
+        {
+          "headline": "Ugh, Gerwig’s The Magician’s Nephew Is Gonna Mess Me The Heck Up, Huh?",
+          "shared_terms": [
+            "mess"
           ]
         }
       ],
       "articles": [
         {
-          "source": "GamesIndustry",
-          "title": "New games showcase Discovery Games Week to take place in February 2027",
-          "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-          "published": "2026-12-14T17:00:00+00:00"
+          "source": "Nintendo Life",
+          "title": "Review: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
+          "published": "2026-12-15T12:00:00+00:00"
         },
         {
-          "source": "Kotaku",
-          "title": "‘Human-Curated’ Discovery Days Event Wants To Fill The Void Left By The February 2027 Steam Next Fest Canceled Due To AI",
-          "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620",
-          "published": "2026-12-14T21:15:52+00:00"
+          "source": "Polygon",
+          "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+          "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+          "published": "2026-12-15T21:03:57+00:00"
         }
       ]
     },
     {
-      "story_id": "battle-developer-grid-nfts-nway-pivoting",
-      "score": 37.2,
+      "story_id": "avengers-considerable-doctor-doom-doomsday-hammered",
+      "score": 37.9,
       "already_proposed": false,
-      "headline": "Power Rangers: Battle for the Grid developer nWay is shutting down",
-      "topics": [
-        "industria"
-      ],
-      "age_hours": 5.8,
+      "headline": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’",
+      "topics": [],
+      "age_hours": 10.3,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.03,
+        "yt_demand": 0.15,
         "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Game Developer",
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 4,
-        "median_views": 98,
-        "top_views": 5876,
-        "top_title": "The Truth Revealed About Power Rangers: Legacy Wars and Battle For The Grid Shutting Down"
-      },
-      "youtube_query": "shutting nway grid rangers battle",
-      "related": [],
-      "articles": [
-        {
-          "source": "Game Developer",
-          "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
-          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
-          "published": "2026-12-14T16:31:00+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-          "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-          "published": "2026-12-14T16:42:23+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2027-cracking-eshop-move-nintendo-officially",
-      "score": 37.2,
-      "already_proposed": false,
-      "headline": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 4.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.03,
-        "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.0,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -773,91 +344,132 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 93,
-        "top_views": 93,
-        "top_title": "Nintendo le declara la guerra a los juegos basura de la eShop de Switch 2"
+        "video_count": 10,
+        "median_views": 2175,
+        "top_views": 12833,
+        "top_title": "AVENGERS DOOMSDAY IS GETTING RIPPED APART BY CRITICS! 😬"
       },
-      "youtube_query": "slop eshop nintendo move war",
+      "youtube_query": "avengers doomsday movie margin mcu",
       "related": [],
       "articles": [
         {
           "source": "Kotaku",
-          "title": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
-          "url": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
-          "published": "2026-12-14T17:30:30+00:00"
+          "title": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’",
+          "url": "https://kotaku.com/avengers-doomsday-early-review-social-media-impressions-2001009318",
+          "published": "2026-12-15T14:42:34+00:00"
         },
         {
           "source": "Polygon",
-          "title": "Nintendo Is Officially Cracking Down on Switch eShop Slop in 2027",
-          "url": "https://www.polygon.com/nintendo-switch-eshop-content-guidelines-copycat-slop/",
-          "published": "2026-12-14T20:31:08+00:00"
+          "title": "What Are Doctor Doom’s Powers in Avengers: Doomsday?",
+          "url": "https://www.polygon.com/doctor-doom-powers-marvel/",
+          "published": "2026-12-15T21:00:17+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
+          "url": "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493",
+          "published": "2026-12-15T23:25:56+00:00"
         }
       ]
     },
     {
-      "story_id": "across-arrives-breaks-concurrent-count-exile",
+      "story_id": "achievement-banned-crudest-gta-players-xbox",
       "score": 37.2,
       "already_proposed": false,
-      "headline": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+      "headline": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
       "topics": [
-        "playstation"
+        "xbox",
+        "aaa",
+        "industria"
       ],
-      "age_hours": 12.1,
+      "age_hours": 9.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 328,
+        "top_views": 999,
+        "top_title": "GTA 6 Xbox Ban: Did Players Really Get Suspended?"
+      },
+      "youtube_query": "achievement crudest banned players xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+          "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
+          "published": "2026-12-15T15:50:54+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "comedy-darri-god-halo-making-movie",
+      "score": 36.7,
+      "already_proposed": false,
+      "headline": "A New Halo Movie Is On The Way, But It’s Not What You Think",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 7.6,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.03,
+        "yt_demand": 0.01,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer",
-        "Push Square"
+        "GameSpot",
+        "IGN"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 92,
-        "top_views": 954,
-        "top_title": "Path of Exile 2 Goes Free and Hits 958,000 Players"
+        "video_count": 1,
+        "median_views": 8,
+        "top_views": 8,
+        "top_title": "Ólafur Darri Ólafsson to Star in Halo'd, Bungie Halo Comedy"
       },
-      "youtube_query": "across platforms player exile path",
-      "related": [
-        {
-          "headline": "This Official Fallout Game Is Out Now On Steam, No Sign Of An Xbox Release Yet",
-          "shared_terms": [
-            "release"
-          ]
-        }
-      ],
+      "youtube_query": "movie halo darri comedy ólafsson",
+      "related": [],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-          "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-          "published": "2026-12-14T10:13:20+00:00"
+          "source": "GameSpot",
+          "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
+          "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
+          "published": "2026-12-15T17:24:12+00:00"
         },
         {
-          "source": "Push Square",
-          "title": "Path of Exile 2's 1.0 Release Reaches Ridiculous Player Count Across PS5 and Other Platforms",
-          "url": "https://www.pushsquare.com/news/2026/12/path-of-exile-2s-1-0-release-reaches-ridiculous-player-count-across-ps5-and-other-platforms",
-          "published": "2026-12-14T14:00:00+00:00"
+          "source": "IGN",
+          "title": "The Making of Halo Gets 'Satirical Comedy' Movie Starring God of War's Ólafur Darri Ólafsson",
+          "url": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
+          "published": "2026-12-15T18:42:55+00:00"
         }
       ]
     },
     {
-      "story_id": "app-car-connected-gta-industry-lessons",
+      "story_id": "2026-deserved-love-pass-state-talking",
       "score": 36.4,
       "already_proposed": false,
-      "headline": "What lessons should the games industry take from GTA 6? | Year in Review",
+      "headline": "Talking Point: Which Xbox Games Deserved More Love In 2026?",
       "topics": [
-        "aaa"
+        "xbox"
       ],
-      "age_hours": 6.8,
+      "age_hours": 6.0,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
@@ -869,8 +481,8 @@
         "weak_format": false
       },
       "coverage_en": [
-        "GamesIndustry",
-        "Kotaku"
+        "Kotaku",
+        "Pure Xbox"
       ],
       "coverage_it": [],
       "youtube": {
@@ -879,20 +491,355 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "year gta lessons industry car",
+      "youtube_query": "2026 xbox deserved talking state",
       "related": [],
       "articles": [
         {
-          "source": "GamesIndustry",
-          "title": "What lessons should the games industry take from GTA 6? | Year in Review",
-          "url": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
-          "published": "2026-12-14T15:27:00+00:00"
+          "source": "Pure Xbox",
+          "title": "Talking Point: Which Xbox Games Deserved More Love In 2026?",
+          "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-deserved-more-love-in-2026",
+          "published": "2026-12-15T19:00:00+00:00"
         },
         {
           "source": "Kotaku",
-          "title": "GTA 6‘s Car Management App Is Connected To An 18-Year-Old GTA 4 Meme",
-          "url": "https://kotaku.com/gta-6s-car-management-app-is-connected-to-an-18-year-old-gta-4-meme-2000757517",
-          "published": "2026-12-14T16:15:39+00:00"
+          "title": "The State Of Xbox And Game Pass In 2026",
+          "url": "https://kotaku.com/the-state-of-xbox-and-game-pass-in-2026-2001009391",
+          "published": "2026-12-15T22:17:46+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blizzard-cadence-change-cycles-delays-disastrous",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 12.2,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.99,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "major warcraft world patch kill",
+      "related": [
+        {
+          "headline": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+          "shared_terms": [
+            "slowing"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+          "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+          "published": "2026-12-15T12:51:30+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update",
+          "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
+          "published": "2026-12-15T17:36:15+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "app-claims-company-division-experimental-faster",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "Xbox’s Experimental AI Division Unveils Its First Big Project…A Faster Xbox PC App",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 13.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.94,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "faster project app xbox experimental",
+      "related": [
+        {
+          "headline": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
+          "shared_terms": [
+            "division"
+          ]
+        },
+        {
+          "headline": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
+          "shared_terms": [
+            "company"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Xbox’s Experimental AI Division Unveils Its First Big Project…A Faster Xbox PC App",
+          "url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
+          "published": "2026-12-15T12:00:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+          "published": "2026-12-15T17:38:10+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "developer-directors-faithful-humans-knights-making",
+      "score": 35.7,
+      "already_proposed": false,
+      "headline": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.91,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "knights republic remake not people",
+      "related": [
+        {
+          "headline": "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
+          "shared_terms": [
+            "original"
+          ]
+        },
+        {
+          "headline": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+          "shared_terms": [
+            "humans"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+          "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+          "published": "2026-12-15T11:20:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "\"We're making a game that people remember\": Saber directors say Knights of the Old Republic Remake will be faithful, but not just a retread of the original RPG",
+          "url": "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg",
+          "published": "2026-12-15T12:36:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "campaign-exile-find-goddess-justice-path",
+      "score": 34.2,
+      "already_proposed": false,
+      "headline": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
+      "topics": [],
+      "age_hours": 5.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "path exile realizing campaign justice",
+      "related": [
+        {
+          "headline": "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
+          "shared_terms": [
+            "goddess"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
+          "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
+          "published": "2026-12-15T19:10:46+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Where to find the Goddess of Justice in Path of Exile 2",
+          "url": "https://www.polygon.com/path-of-exile-2-poe-2-goddess-of-justice-location-chapel-key-how-to-use/",
+          "published": "2026-12-15T20:01:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "added-amplia-bandai-digital-disc-finally",
+      "score": 34.0,
+      "already_proposed": false,
+      "headline": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 12.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.22,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.97,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 6,
+        "top_views": 2964,
+        "top_title": "Microsoft ATTACKS Sony With Massive Xbox Announcement! PS5 Owners Are Switching To Xbox Now!"
+      },
+      "youtube_query": "digital bandai disc namco xbox",
+      "related": [
+        {
+          "headline": "Nintendo Expands Switch Online's SNES Library With Three More Titles",
+          "shared_terms": [
+            "titles"
+          ]
+        },
+        {
+          "headline": "Has Amazon Luna Quietly Become an Awesome Game Streaming Service?",
+          "shared_terms": [
+            "service"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+          "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
+          "published": "2026-12-15T12:27:59+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Bandai Namco Has Finally Joined Xbox Disc To Digital",
+          "url": "https://www.purexbox.com/news/2026/12/bandai-namco-has-finally-joined-xbox-disc-to-digital",
+          "published": "2026-12-15T13:00:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Xbox amplia il servizio Disc-to-Digital con nuovi giochi di Bandai Namco e FromSoftware",
+          "url": "https://multiplayer.it/notizie/xbox-amplia-il-servizio-disc-to-digital-con-nuovi-giochi-di-bandai-namco-e-fromsoftware.html",
+          "published": "2026-12-15T13:58:03+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "easter-egg-gta-leviathan-monster-roar",
+      "score": 33.8,
+      "already_proposed": false,
+      "headline": "GTA 6: Full Leviathan Sea Monster roar easter egg walkthrough",
+      "topics": [
+        "aaa",
+        "easter_egg"
+      ],
+      "age_hours": 10.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 21,
+        "top_views": 542,
+        "top_title": "GTA 6: Full Leviathan Sea Monster roar easter egg walkthrough #shorts"
+      },
+      "youtube_query": "easter roar egg sea leviathan",
+      "related": [],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "GTA 6: Full Leviathan Sea Monster roar easter egg walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-leviathan-sea-monster-roar-easter-egg-walkthrough/",
+          "published": "2026-12-15T14:29:30+00:00"
         }
       ]
     }
