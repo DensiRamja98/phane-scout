@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:54:18.612877+00:00",
+  "generated_at": "2026-12-17T11:34:35.581033+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,134 +10,226 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "allegedly-almost-awards-content-cut-developer",
-      "score": 46.5,
+      "story_id": "2027-actors-april-data-date-dual",
+      "score": 59.3,
       "already_proposed": false,
-      "headline": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "headline": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
       "topics": [
-        "aaa",
-        "storie"
+        "nintendo",
+        "playstation",
+        "xbox"
       ],
-      "age_hours": 28.6,
+      "age_hours": 13.3,
       "signals": {
-        "coverage": 0.67,
-        "velocity": 0.5,
-        "it_gap": 0.67,
-        "yt_demand": 0.5,
+        "coverage": 0.5,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.68,
         "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.08,
+        "topic": 1.0,
+        "freshness": 0.93,
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer",
         "IGN",
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 45928,
+        "top_views": 453139,
+        "top_title": "Mega Man: Dual Override - Official Release Date Trailer"
+      },
+      "youtube_query": "override mega dual man date",
+      "related": [
+        {
+          "headline": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+          "shared_terms": [
+            "revealed"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
+          "url": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+          "published": "2026-12-16T22:15:49+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+          "published": "2026-12-16T22:30:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+          "published": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
+          "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+          "published": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+          "published": "2026-12-17T00:55:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Mega Man: Dual Override ha una data di uscita su PlayStation, Xbox, PC, Nintendo Switch 1 e 2",
+          "url": "https://multiplayer.it/notizie/mega-man-dual-override-data-di-uscita-playstation-xbox-pc-nintendo-switch-1-2.html",
+          "published": "2026-12-17T09:35:45+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "almost-asked-awards-broadcast-cash-claims",
+      "score": 44.4,
+      "already_proposed": false,
+      "headline": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
+      "topics": [
+        "playstation",
+        "xbox",
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 20.4,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.0,
+        "it_gap": 1.0,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.53,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Game Developer",
+        "GameSpot",
+        "Kotaku",
+        "Nintendo Life",
         "Push Square",
         "Rock Paper Shotgun"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 10,
-        "median_views": 25423,
-        "top_views": 132977,
-        "top_title": "PROOF They Changed the KOTOR Remake Combat..."
+        "median_views": 476,
+        "top_views": 1251,
+        "top_title": "KOTOR Remake Trailer Was Nearly Pulled From The Game Awards #shorts"
       },
-      "youtube_query": "knights republic remake wars star",
+      "youtube_query": "awards remake report kotor wars",
       "related": [
         {
-          "headline": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+          "headline": "Thief: The Dark Project Remastered Is Close To Perfect",
           "shared_terms": [
-            "humans"
-          ]
-        },
-        {
-          "headline": "007 First Light Is Now Free For Amazon Prime Users, If You Can Remember Luna Exists",
-          "shared_terms": [
-            "remember"
-          ]
-        },
-        {
-          "headline": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
-          "shared_terms": [
-            "almost",
-            "saber"
+            "close"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-          "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-          "published": "2026-12-15T11:20:00+00:00"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "\"We're making a game that people remember\": Saber directors say Knights of the Old Republic Remake will be faithful, but not just a retread of the original RPG",
-          "url": "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg",
-          "published": "2026-12-15T12:36:20+00:00"
+          "source": "Kotaku",
+          "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
+          "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+          "published": "2026-12-16T15:10:39+00:00"
         },
         {
           "source": "Push Square",
-          "title": "Star Wars: Knights of the Old Republic Remake Expands Story, Romance, and Doesn't Cut Content",
-          "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-expands-story-romance-and-doesnt-cut-content",
-          "published": "2026-12-16T15:00:00+00:00"
+          "title": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
+          "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
+          "published": "2026-12-16T15:30:00+00:00"
         },
         {
-          "source": "IGN",
-          "title": "The Star Wars: Knights of the Old Republic Remake Trailer Allegedly Almost Skipped The Game Awards Due to Leak",
-          "url": "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak",
-          "published": "2026-12-16T15:15:43+00:00"
+          "source": "Nintendo Life",
+          "title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
+          "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards",
+          "published": "2026-12-16T16:00:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Star Wars: KOTOR Remake Trailer Almost Got Pulled From The Game Awards, Report Says",
+          "url": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
+          "published": "2026-12-16T16:07:22+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+          "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+          "published": "2026-12-16T18:00:00+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+          "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
+          "published": "2026-12-16T19:01:00+00:00"
         }
       ]
     },
     {
-      "story_id": "arabia-arts-backed-confirms-create-dell",
-      "score": 46.3,
+      "story_id": "andrew-arabia-arts-backed-ceo-confirms",
+      "score": 40.6,
       "already_proposed": false,
-      "headline": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
+      "headline": "EA to Merge with Saudi Arabia's Savvy Games Group",
       "topics": [
+        "pokemon",
         "aaa"
       ],
-      "age_hours": 1.4,
+      "age_hours": 21.6,
       "signals": {
-        "coverage": 0.83,
-        "velocity": 1.0,
-        "it_gap": 0.56,
-        "yt_demand": 0.0,
+        "coverage": 1.0,
+        "velocity": 0.0,
+        "it_gap": 1.0,
+        "yt_demand": 0.03,
         "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
+        "topic": 0.67,
+        "freshness": 0.47,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
+        "Game Developer",
+        "IGN",
         "Kotaku",
         "Nintendo Life",
         "PC Gamer",
-        "Pure Xbox"
+        "Pure Xbox",
+        "Push Square",
+        "Rock Paper Shotgun"
       ],
-      "coverage_it": [
-        "Multiplayer"
-      ],
+      "coverage_it": [],
       "youtube": {
-        "video_count": 5,
-        "median_views": 0,
-        "top_views": 4,
-        "top_title": "EA and Savvy Games Group Plan Merger to Form Savvy Entertainment"
+        "video_count": 10,
+        "median_views": 98,
+        "top_views": 397144,
+        "top_title": "Saudi Arabia Is Merging EA Into Its Gaming Empire"
       },
-      "youtube_query": "group arabia savvy saudi merge",
-      "related": [
-        {
-          "headline": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
-          "shared_terms": [
-            "form",
-            "fund",
-            "investment"
-          ]
-        }
-      ],
+      "youtube_query": "group savvy saudi arabia merge",
+      "related": [],
       "articles": [
+        {
+          "source": "Push Square",
+          "title": "EA to Merge with Saudi Arabia's Savvy Games Group",
+          "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group",
+          "published": "2026-12-16T14:00:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "EA Merges With Pokémon Go Owner Savvy Games Group to Form Saudi Arabia Public Investment Fund Megacorp, Savvy Entertainment",
+          "url": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
+          "published": "2026-12-16T14:04:50+00:00"
+        },
         {
           "source": "Nintendo Life",
           "title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
@@ -149,12 +241,6 @@
           "title": "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
           "url": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907",
           "published": "2026-12-16T14:34:50+00:00"
-        },
-        {
-          "source": "Multiplayer",
-          "title": "Electronic Arts si fonde con il Savvy Games Group dell'Arabia Saudita",
-          "url": "https://multiplayer.it/notizie/electronic-arts-si-fonde-con-il-savvy-games-group-dellarabia-saudita.html",
-          "published": "2026-12-16T14:40:58+00:00"
         },
         {
           "source": "Eurogamer",
@@ -173,218 +259,110 @@
           "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
           "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
           "published": "2026-12-16T15:30:34+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+          "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+          "published": "2026-12-16T16:45:20+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+          "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+          "published": "2026-12-16T17:09:02+00:00"
         }
       ]
     },
     {
-      "story_id": "arabia-becomes-changes-entertainment-forever-form",
-      "score": 41.7,
+      "story_id": "avengers-based-change-credits-doomsday-fan",
+      "score": 39.7,
       "already_proposed": false,
-      "headline": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+      "headline": "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
       "topics": [
-        "pokemon"
+        "easter_egg",
+        "feel_good"
       ],
-      "age_hours": 2.6,
-      "signals": {
-        "coverage": 0.5,
-        "velocity": 1.0,
-        "it_gap": 0.5,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GameSpot",
-        "IGN",
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 6,
-        "median_views": 0,
-        "top_views": 8,
-        "top_title": "Electronic Arts to Combine With Saudi Arabia’s Savvy Games Group to Form Savvy Entertain #Shorts"
-      },
-      "youtube_query": "saudi savvy entertainment group arabia",
-      "related": [
-        {
-          "headline": "Palworld’s Side By Side Update Officially Arrives With Big Changes",
-          "shared_terms": [
-            "changes"
-          ]
-        },
-        {
-          "headline": "Boomerang FU Becomes The Latest In A Growing Number Of Games Pulled From Xbox",
-          "shared_terms": [
-            "becomes"
-          ]
-        },
-        {
-          "headline": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
-          "shared_terms": [
-            "form",
-            "fund",
-            "investment"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "GameSpot",
-          "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
-          "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
-          "published": "2026-12-16T13:16:53+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "EA to Merge with Saudi Arabia's Savvy Games Group",
-          "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group",
-          "published": "2026-12-16T14:00:00+00:00"
-        },
-        {
-          "source": "IGN",
-          "title": "EA Merges With Pokémon Go Owner Savvy Games Group to Form Saudi Arabia Public Investment Fund Megacorp, Savvy Entertainment",
-          "url": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
-          "published": "2026-12-16T14:04:50+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "almost-asked-awards-close-geoff-keighley",
-      "score": 41.4,
-      "already_proposed": false,
-      "headline": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
-      "topics": [
-        "playstation",
-        "xbox",
-        "aaa",
-        "storie"
-      ],
-      "age_hours": 0.7,
+      "age_hours": 13.1,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.02,
+        "yt_demand": 0.06,
         "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 1.0,
+        "topic": 0.67,
+        "freshness": 0.94,
         "weak_format": false
       },
       "coverage_en": [
         "Kotaku",
-        "Push Square"
+        "Polygon"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 28,
-        "top_views": 28,
-        "top_title": "KOTOR Remake: Geoff Keighley Reportedly Asked Saber to Pay After Leak"
+        "video_count": 10,
+        "median_views": 351,
+        "top_views": 3241772,
+        "top_title": "Avengers Doomsday Movie Review (Spoiler Free)"
       },
-      "youtube_query": "leak kotor awards remake geoff",
+      "youtube_query": "secret avengers doomsday wars response",
       "related": [
         {
-          "headline": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+          "headline": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
           "shared_terms": [
-            "almost",
-            "saber"
+            "post"
           ]
         },
         {
-          "headline": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+          "headline": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
           "shared_terms": [
-            "report"
+            "sets"
+          ]
+        },
+        {
+          "headline": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+          "shared_terms": [
+            "change"
           ]
         }
       ],
       "articles": [
         {
           "source": "Kotaku",
-          "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
-          "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
-          "published": "2026-12-16T15:10:39+00:00"
+          "title": "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
+          "url": "https://kotaku.com/avengers-doomsday-secret-wars-russo-changes-rewrites-reshoots-2001010033",
+          "published": "2026-12-16T22:30:27+00:00"
         },
         {
-          "source": "Push Square",
-          "title": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
-          "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
-          "published": "2026-12-16T15:30:00+00:00"
+          "source": "Polygon",
+          "title": "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+          "url": "https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/",
+          "published": "2026-12-17T07:00:17+00:00"
         }
       ]
     },
     {
-      "story_id": "adds-arcade-archives-classic-console-ever",
-      "score": 41.0,
+      "story_id": "activision-brings-bungie-halo-help-joins",
+      "score": 35.9,
       "already_proposed": false,
-      "headline": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
+      "headline": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
       "topics": [
-        "storie"
+        "xbox"
       ],
-      "age_hours": 6.2,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.18,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life",
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 3,
-        "median_views": 3189,
-        "top_views": 18369,
-        "top_title": "アーケードアーカイブス リッジレーサー2"
-      },
-      "youtube_query": "classic ridge racer arcade namco",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
-          "url": "https://www.nintendolife.com/news/2026/12/arcade-archives-adds-a-namco-classic-with-ridge-racer-2",
-          "published": "2026-12-16T09:45:00+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "Namco’s arcade classic Ridge Racer 2 gets its first ever home console release this week",
-          "url": "https://www.videogameschronicle.com/news/namcos-arcade-classic-ridge-racer-2-gets-its-first-ever-home-console-release-this-week/",
-          "published": "2026-12-16T10:51:28+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "fan-favourite-hit-milestone-pragmata-ps5",
-      "score": 38.4,
-      "already_proposed": false,
-      "headline": "Pragmata Has Just Hit Another Sales Milestone",
-      "topics": [
-        "playstation",
-        "feel_good"
-      ],
-      "age_hours": 12.7,
+      "age_hours": 13.2,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.96,
+        "topic": 0.33,
+        "freshness": 0.94,
         "weak_format": false
       },
       "coverage_en": [
-        "Nintendo Life",
-        "Push Square"
+        "PC Gamer",
+        "Polygon"
       ],
       "coverage_it": [],
       "youtube": {
@@ -393,43 +371,196 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "milestone sales pragmata favourite reaches",
+      "youtube_query": "veteran studio halo shape brings",
       "related": [
         {
-          "headline": "007 First Light reaches over 5 million copies sold",
+          "headline": "Severance star officially joins Star Wars: Starfighter",
           "shared_terms": [
-            "reaches"
+            "joins"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+          "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+          "published": "2026-12-16T22:24:36+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Bungie Veteran Officially Joins New Halo Studio",
+          "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+          "published": "2026-12-16T23:06:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "according-fortnite-leaks-lord-rings",
+      "score": 33.1,
+      "already_proposed": false,
+      "headline": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 0.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 548,
+        "top_views": 548,
+        "top_title": "MAJOR FORTNITE LEAK X LORD OF THE RINGS #fortnite"
+      },
+      "youtube_query": "rings lord leaks fortnite according",
+      "related": [
+        {
+          "headline": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
+          "shared_terms": [
+            "fortnite"
+          ]
+        },
+        {
+          "headline": "The Best RPGs Of 2026 According To Metacritic",
+          "shared_terms": [
+            "according"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
+          "url": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
+          "published": "2026-12-17T11:08:45+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-additions-december-final-pass-plus",
+      "score": 32.0,
+      "already_proposed": false,
+      "headline": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 0.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 87,
+        "top_views": 87,
+        "top_title": "Malayalam OTT Releases Upcoming | ENE Repeat, Ramayana, Melcow Ranked"
+      },
+      "youtube_query": "releasing additions december today plus",
+      "related": [
+        {
+          "headline": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
+          "shared_terms": [
+            "december"
+          ]
+        },
+        {
+          "headline": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+          "shared_terms": [
+            "today"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "11 Xbox Games Are Releasing Today, Plus The Final Additions To Xbox Game Pass in 2026 (December 17)",
+          "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17",
+          "published": "2026-12-17T11:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announced-remakes-trails",
+      "score": 31.7,
+      "already_proposed": false,
+      "headline": "The Next Two 'Trails' Remakes Have Been Announced",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 9,
+        "median_views": 36,
+        "top_views": 2124,
+        "top_title": "Nihon Falcom Just Dropped A MASSIVE Trails Announcement!"
+      },
+      "youtube_query": "trails remakes announced",
+      "related": [
+        {
+          "headline": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
+          "shared_terms": [
+            "remakes"
           ]
         }
       ],
       "articles": [
         {
           "source": "Nintendo Life",
-          "title": "Pragmata Has Just Hit Another Sales Milestone",
-          "url": "https://www.nintendolife.com/news/2026/12/pragmata-has-just-hit-another-sales-milestone",
-          "published": "2026-12-16T03:15:00+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "PS5 Fan Favourite Pragmata Reaches Another Sales Milestone",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone",
-          "published": "2026-12-16T12:45:00+00:00"
+          "title": "The Next Two 'Trails' Remakes Have Been Announced",
+          "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
+          "published": "2026-12-17T10:15:00+00:00"
         }
       ]
     },
     {
-      "story_id": "carefree-chapter-gta-list-missing-mission",
-      "score": 36.8,
+      "story_id": "belmont-castlevania-curse-switch-update-version",
+      "score": 31.5,
       "already_proposed": false,
-      "headline": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
+      "headline": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
       "topics": [
-        "aaa"
+        "nintendo"
       ],
-      "age_hours": 5.7,
+      "age_hours": 9.5,
       "signals": {
-        "coverage": 0.33,
+        "coverage": 0.17,
         "velocity": 1.0,
-        "it_gap": 0.33,
+        "it_gap": 0.17,
         "yt_demand": 0.01,
         "yt_room": 0.0,
         "topic": 0.33,
@@ -437,73 +568,147 @@
         "weak_format": false
       },
       "coverage_en": [
-        "IGN",
-        "VGC"
+        "Nintendo Life"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 15,
-        "top_views": 61799,
-        "top_title": "GTA 6: Don’t Finish Chapter 4 Without Watching THIS Video"
+        "video_count": 9,
+        "median_views": 10,
+        "top_views": 368,
+        "top_title": "unboxing ( deja déballé car teste ;) castlevania belmont cruse ps5 #ps5 #castlevania"
       },
-      "youtube_query": "chapter gta mission list order",
+      "youtube_query": "belmont curse castlevania version update",
       "related": [],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-          "url": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
-          "published": "2026-12-16T10:13:06+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "GTA 6 Chapter 4 Mission List: Every Mission in Order & Point of No Return",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list-every-mission-in-order-point-of-no-return/",
-          "published": "2026-12-16T11:00:37+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
-          "published": "2026-12-16T11:00:39+00:00"
+          "source": "Nintendo Life",
+          "title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
+          "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+          "published": "2026-12-17T02:05:00+00:00"
         }
       ]
     },
     {
-      "story_id": "canon-dimez-easter-egg-fun-gta",
-      "score": 33.9,
+      "story_id": "angela-appointed-conn-damon-departs-director",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+      "headline": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
       "topics": [
-        "aaa",
-        "easter_egg"
+        "xbox"
       ],
-      "age_hours": 4.4,
+      "age_hours": 1.9,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.02,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "GamesIndustry"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 33,
-        "top_views": 33,
-        "top_title": "GTA 6's Real Dimez Song Proves This Jason Theory Canon"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "song nsfw releases dimez canon",
+      "youtube_query": "hession exec operations producer appointed",
       "related": [
         {
-          "headline": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+          "headline": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
+          "shared_terms": [
+            "hintze",
+            "pierre"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
+          "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
+          "published": "2026-12-17T09:41:30+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "card-creator-exclusive-fist-north-pok-mon",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 1.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "fist north exclusive creator tcg",
+      "related": [],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
+          "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
+          "published": "2026-12-17T10:00:51+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "add-advise-avoid-crimsim-deal-foundations",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "twists nexus mods crimsim ports",
+      "related": [
+        {
+          "headline": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
           "shared_terms": [
             "rockstar"
           ]
@@ -511,250 +716,22 @@
       ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-          "url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
-          "published": "2026-12-16T11:29:36+00:00"
+          "source": "Rock Paper Shotgun",
+          "title": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+          "url": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
+          "published": "2026-12-17T10:26:00+00:00"
         }
       ]
     },
     {
-      "story_id": "alien-ape-choices-city-easter-effigy",
-      "score": 33.5,
+      "story_id": "combines-driven-fps-grit-indie-physics",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "GTA 6: Full Alien UFO questline walkthrough",
+      "headline": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk",
       "topics": [
-        "aaa",
-        "easter_egg"
-      ],
-      "age_hours": 5.5,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "walkthrough gta questline ufo choices",
-      "related": [
-        {
-          "headline": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
-          "shared_terms": [
-            "locations"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "GTA 6: Full Alien UFO questline walkthrough",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/",
-          "published": "2026-12-16T10:25:15+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "GTA 6 Skunk Ape questline walkthrough: All effigy locations and choices",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-          "published": "2026-12-16T11:00:10+00:00"
-        },
-        {
-          "source": "VGC",
-          "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
-          "published": "2026-12-16T11:30:02+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "balsero-code-drug-find-gta-kitty",
-      "score": 32.7,
-      "already_proposed": false,
-      "headline": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 5.9,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.06,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 330,
-        "top_views": 330,
-        "top_title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero..."
-      },
-      "youtube_query": "north litter kitty drug balsero",
-      "related": [
-        {
-          "headline": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-          "shared_terms": [
-            "labs"
-          ]
-        },
-        {
-          "headline": "GTA 6: Full Alien UFO questline walkthrough",
-          "shared_terms": [
-            "locations"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
-          "published": "2026-12-16T10:00:53+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "bds-boicottaggio-boomerang-boycott-cranky-fellow",
-      "score": 32.3,
-      "already_proposed": false,
-      "headline": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
-      "topics": [
-        "xbox",
         "indie"
       ],
-      "age_hours": 1.9,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "store bds xbox studios solidarity",
-      "related": [
-        {
-          "headline": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
-          "shared_terms": [
-            "house"
-          ]
-        },
-        {
-          "headline": "Boomerang FU Becomes The Latest In A Growing Number Of Games Pulled From Xbox",
-          "shared_terms": [
-            "boomerang"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
-          "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-          "published": "2026-12-16T14:00:00+00:00"
-        },
-        {
-          "source": "SpazioGames",
-          "title": "Gioco ritirato da Xbox Store per il boicottaggio BDS",
-          "url": "https://www.spaziogames.it/notizie/boomerang-fu-lascia-lxbox-store-per-il-boicottaggio-bds",
-          "published": "2026-12-16T14:48:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "1047-avoids-closure-developer-funding-investors",
-      "score": 31.4,
-      "already_proposed": false,
-      "headline": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
-      "topics": [
-        "industria"
-      ],
-      "age_hours": 4.4,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GamesIndustry"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 3,
-        "top_views": 3,
-        "top_title": "Webinar – What angel investors look for and mistakes to avoid – GACS – August 2026"
-      },
-      "youtube_query": "mistakes securing avoids investors funding",
-      "related": [
-        {
-          "headline": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
-          "shared_terms": [
-            "closure"
-          ]
-        },
-        {
-          "headline": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
-          "shared_terms": [
-            "1047"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "GamesIndustry",
-          "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
-          "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
-          "published": "2026-12-16T11:30:40+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "decisions-devs-hubristic-keeping-live-service",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
-      "topics": [
-        "industria"
-      ],
-      "age_hours": 5.4,
+      "age_hours": 0.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -775,33 +752,33 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "small keeping service hubristic decisions",
+      "youtube_query": "standard physics grit silliness rainbow",
       "related": [
         {
-          "headline": "Review: Queen's Domain (PS5) - A Good Reign Marred by Puzzling Decisions",
+          "headline": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
           "shared_terms": [
-            "decisions"
+            "walk"
           ]
         }
       ],
       "articles": [
         {
           "source": "Rock Paper Shotgun",
-          "title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
-          "url": "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
-          "published": "2026-12-16T10:29:30+00:00"
+          "title": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk",
+          "url": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
+          "published": "2026-12-17T11:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "2026-box-disclosures-far-loot-mere",
+      "story_id": "announces-business-change-company-gamemaker-layoffs",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review",
+      "headline": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
       "topics": [
         "industria"
       ],
-      "age_hours": 4.9,
+      "age_hours": 0.5,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -813,7 +790,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "GamesIndustry"
+        "PC Gamer"
       ],
       "coverage_it": [],
       "youtube": {
@@ -822,33 +799,40 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "disclosures loot stricter mere far",
+      "youtube_query": "model restructure business company needs",
       "related": [
         {
-          "headline": "Talking Point: Which Xbox Games Deserved More Love In 2026?",
+          "headline": "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
           "shared_terms": [
-            "state"
+            "change"
+          ]
+        },
+        {
+          "headline": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+          "shared_terms": [
+            "gamemaker",
+            "layoffs"
           ]
         }
       ],
       "articles": [
         {
-          "source": "GamesIndustry",
-          "title": "Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review",
-          "url": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
-          "published": "2026-12-16T10:57:50+00:00"
+          "source": "PC Gamer",
+          "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+          "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+          "published": "2026-12-17T11:04:09+00:00"
         }
       ]
     },
     {
-      "story_id": "audacity-coin-dacity-gta-maximum-profit",
+      "story_id": "confirmed-dracula-lets-physical-release-revamp",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
+      "headline": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
       "topics": [
-        "aaa"
+        "nintendo"
       ],
-      "age_hours": 4.9,
+      "age_hours": 0.3,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -860,7 +844,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "VGC"
+        "Nintendo Life"
       ],
       "coverage_it": [],
       "youtube": {
@@ -869,14 +853,27 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "sell dacity profit coin maximum",
-      "related": [],
+      "youtube_query": "dracula confirmed revamp physical rule",
+      "related": [
+        {
+          "headline": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+          "shared_terms": [
+            "lets"
+          ]
+        },
+        {
+          "headline": "Crimson Desert Dev's DokeV Looks Like the Next PS5 Game to Rule Your Life",
+          "shared_terms": [
+            "rule"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "VGC",
-          "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
-          "published": "2026-12-16T11:00:22+00:00"
+          "source": "Nintendo Life",
+          "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+          "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+          "published": "2026-12-17T11:15:00+00:00"
         }
       ]
     }
