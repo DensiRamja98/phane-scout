@@ -1,0 +1,737 @@
+{
+  "generated_at": "2026-12-18T11:08:43.209622+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "avatar-december-end-giftsplosion-items-returns",
+      "score": 58.4,
+      "already_proposed": false,
+      "headline": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 12.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.59,
+        "yt_room": 1.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 34420,
+        "top_views": 34420,
+        "top_title": "Giftsplosion - HOW TO GET ALL 29 FREE ITEMS / BADGES | Roblox [EVENT]"
+      },
+      "youtube_query": "items giftsplosion roblox end returns",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+          "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+          "published": "2026-12-17T22:16:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-credits-don-doomsday-explained-post",
+      "score": 54.4,
+      "already_proposed": false,
+      "headline": "Avengers: Doomsday Post-Credits Scenes, Explained",
+      "topics": [],
+      "age_hours": 9.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 2196605,
+        "top_views": 3427379,
+        "top_title": "AVENGERS DOOMSDAY ENDING EXPLAINED | Post-Credit Scene | Secret Wars (SPOILERS)"
+      },
+      "youtube_query": "doomsday avengers scenes credits spoilers",
+      "related": [
+        {
+          "headline": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work – IGN First",
+          "shared_terms": [
+            "post"
+          ]
+        },
+        {
+          "headline": "'Dune 3' Glossary: Gholas, Face Dancers, and Stone Burners Explained",
+          "shared_terms": [
+            "explained"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday Post-Credits Scenes, Explained",
+          "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
+          "published": "2026-12-18T01:14:25+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
+          "url": "https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457",
+          "published": "2026-12-18T02:14:44+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "buy-features-great-holiday-sale-steam",
+      "score": 37.6,
+      "already_proposed": false,
+      "headline": "Steam’s Big Holiday Winter Sale Features A Ton Of Great Games Under $20",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 7,
+        "median_views": 192,
+        "top_views": 8962,
+        "top_title": "Steam Winter Sale : 25 Most-Wishlisted PC Games on Sale Right Now!"
+      },
+      "youtube_query": "winter sale steam great holiday",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Steam’s Big Holiday Winter Sale Features A Ton Of Great Games Under $20",
+          "url": "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420",
+          "published": "2026-12-18T00:00:16+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "6 underappreciated games to buy in the Steam Winter Sale",
+          "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+          "published": "2026-12-18T00:27:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "emblem-fire-fortune-hours-start-weave",
+      "score": 36.9,
+      "already_proposed": false,
+      "headline": "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 12.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.24,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 5839,
+        "top_views": 31913,
+        "top_title": "Aurora, Smyrnos, Jurah and Anna Critical Hit Quotes #fireemblem #fireemblemfortunesweave #gaming"
+      },
+      "youtube_query": "fortune start weave emblem fire",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
+          "url": "https://kotaku.com/i-think-i-have-to-start-fire-emblem-fortunes-weave-over-2001010411",
+          "published": "2026-12-17T22:15:46+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "choice-consequences-controversy-crusader-dlc-employees",
+      "score": 35.5,
+      "already_proposed": false,
+      "headline": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
+      "topics": [],
+      "age_hours": 13.9,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.09,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 783,
+        "top_views": 783,
+        "top_title": "Crusader Kings Publisher Paradox Reportedly Mandates AI Use"
+      },
+      "youtube_query": "crusader kings tells employees personal",
+      "related": [
+        {
+          "headline": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
+          "shared_terms": [
+            "report"
+          ]
+        },
+        {
+          "headline": "Stage Fright, From the Overcooked Team, Is My New Favorite 2-Player-Mandatory Co-op Game | IGN Preview",
+          "shared_terms": [
+            "mandatory"
+          ]
+        },
+        {
+          "headline": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+          "shared_terms": [
+            "controversy"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
+          "url": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382",
+          "published": "2026-12-17T21:15:39+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+          "url": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+          "published": "2026-12-17T22:46:03+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "choice-exploit-gta-lets-permanently-register",
+      "score": 34.0,
+      "already_proposed": false,
+      "headline": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.11,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 1168,
+        "top_views": 1168,
+        "top_title": "GTA 6's TANK Glitch Went VIRAL (2.6M Views)"
+      },
+      "youtube_query": "vehicle register exploit tank permanently",
+      "related": [
+        {
+          "headline": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
+          "shared_terms": [
+            "choice"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+          "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+          "published": "2026-12-18T09:17:05+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "adds-albums-included-mario-music-nintendo",
+      "score": 33.8,
+      "already_proposed": false,
+      "headline": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 6.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 1024,
+        "top_views": 1024,
+        "top_title": "Girl Group Stan reacts for the FIRST TIME to AMPERS&ONE 'King's Way' MV & Performance + Album"
+      },
+      "youtube_query": "mario music albums song included",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+          "published": "2026-12-18T04:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-ace-combat-demo-disponibile-gratuita",
+      "score": 33.0,
+      "already_proposed": false,
+      "headline": "Ace Combat 8: Wings of Theve ha ora una demo gratuita disponibile su PC, PS5 e Xbox Series X|S",
+      "topics": [
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 78,
+        "top_views": 79663,
+        "top_title": "ACE COMBAT 8: WINGS OF THEVE | Demo Trailer"
+      },
+      "youtube_query": "ace combat demo ps5 wings",
+      "related": [],
+      "articles": [
+        {
+          "source": "Multiplayer",
+          "title": "Ace Combat 8: Wings of Theve ha ora una demo gratuita disponibile su PC, PS5 e Xbox Series X|S",
+          "url": "https://multiplayer.it/notizie/ace-combat-8-wings-of-theve-ha-ora-una-demo-disponibile-su-pc-ps5-e-xbox-series-xs.html",
+          "published": "2026-12-18T08:04:54+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free",
+          "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
+          "published": "2026-12-18T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "collectibles-gta-list-open-rockstar-rsvp",
+      "score": 32.0,
+      "already_proposed": false,
+      "headline": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 12.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 233,
+        "top_views": 484,
+        "top_title": "GTA 6 Collectibles Get an RSVP List"
+      },
+      "youtube_query": "teams rsvp collectibles list rockstar",
+      "related": [
+        {
+          "headline": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+          "shared_terms": [
+            "rockstar"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+          "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+          "published": "2026-12-17T22:14:34+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "dispatch-fully-switch-uncensored-upcoming-update",
+      "score": 31.7,
+      "already_proposed": false,
+      "headline": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 43,
+        "top_views": 43,
+        "top_title": "Dispatch Is Going Uncensored on Switch. Why? #dispatch #nintendoswitch"
+      },
+      "youtube_query": "uncensored fully dispatch upcoming update",
+      "related": [
+        {
+          "headline": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+          "shared_terms": [
+            "upcoming"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update",
+          "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
+          "published": "2026-12-18T10:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-hyped-massive-minute-montage-ps5",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 10.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "PS5 2027 : Sony met en avant God of War Laufey et Until Dawn 2"
+      },
+      "youtube_query": "hyped trailer montage massive minute",
+      "related": [
+        {
+          "headline": "The Next Two 'Trails' Remakes Have Been Announced",
+          "shared_terms": [
+            "massive"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
+          "published": "2026-12-18T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "backlash-boss-comments-don-fans-female",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 11.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "female rgg pander yakuza backlash",
+      "related": [
+        {
+          "headline": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
+          "shared_terms": [
+            "fans"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+          "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+          "published": "2026-12-17T23:22:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "brand-completely-enthusiasm-fan-producer-random",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 9.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "smash rayman understands random enthusiasm",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+          "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+          "published": "2026-12-18T01:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-chaser-dave-delisted-diver-dlcs",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month",
+      "topics": [
+        "industria"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "dave diver chaser shot godzilla",
+      "related": [
+        {
+          "headline": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
+          "shared_terms": [
+            "though"
+          ]
+        },
+        {
+          "headline": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+          "shared_terms": [
+            "official"
+          ]
+        },
+        {
+          "headline": "Six Bethesda DLCs Are Now Available On Xbox Game Pass",
+          "shared_terms": [
+            "dlcs"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month",
+          "url": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
+          "published": "2026-12-18T08:01:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "1980s-batman-cult-director-horror-officially",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 0.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "batman cult sci 1980s remake",
+      "related": [
+        {
+          "headline": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
+          "shared_terms": [
+            "star"
+          ]
+        },
+        {
+          "headline": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+          "shared_terms": [
+            "officially"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
+          "url": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
+          "published": "2026-12-18T10:36:25+00:00"
+        }
+      ]
+    }
+  ]
+}
