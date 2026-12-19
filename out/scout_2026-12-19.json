@@ -1,0 +1,862 @@
+{
+  "generated_at": "2026-12-19T10:38:01.572519+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "22nd-annunciato-broadcast-chance-courtesy-december",
+      "score": 39.0,
+      "already_proposed": false,
+      "headline": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 20.5,
+      "signals": {
+        "coverage": 0.83,
+        "velocity": 0.0,
+        "it_gap": 0.56,
+        "yt_demand": 0.47,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.53,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "Kotaku",
+        "Nintendo Life",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 22401,
+        "top_views": 80377,
+        "top_title": "What will we learn at the NEW Zelda Movie Direct?!"
+      },
+      "youtube_query": "direct zelda nintendo legend movie",
+      "related": [
+        {
+          "headline": "Injustice 3 \"First Broadcast\" Teased For January 2027",
+          "shared_terms": [
+            "broadcast"
+          ]
+        },
+        {
+          "headline": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
+          "shared_terms": [
+            "dedicated"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
+          "published": "2026-12-18T14:10:14+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "The Legend Of Zelda Movie Is Getting Its Own Nintendo Direct Next Week",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/",
+          "published": "2026-12-18T14:10:34+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
+          "published": "2026-12-18T14:14:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Nintendo’s Holding A Zelda Movie Direct Next Week So There’s A Good Chance We’re Finally Getting A Trailer",
+          "url": "https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726",
+          "published": "2026-12-18T14:26:58+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Nintendo ha annunciato un Direct dedicato al film di The Legend of Zelda",
+          "url": "https://multiplayer.it/notizie/nintendo-ha-annunciato-un-direct-dedicato-al-film-di-the-legend-of-zelda.html",
+          "published": "2026-12-18T14:36:59+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+          "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+          "published": "2026-12-18T15:56:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "buy-call-day-duty-final-live",
+      "score": 38.1,
+      "already_proposed": false,
+      "headline": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 19.5,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.42,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.58,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 17284,
+        "top_views": 34961,
+        "top_title": "ANUNCIAN un NUEVO COD MODERN WARFARE de FORMA OFICIAL"
+      },
+      "youtube_query": "duty warfare modern call buy",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Call of Duty: Modern Warfare 4 Is $30 Off for Final Day of Best Buy's Gaming Sale",
+          "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-is-30-off-for-final-day-of-best-buys-gaming-sale",
+          "published": "2026-12-18T15:07:52+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "published": "2026-12-19T02:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "layton-professor-steam-world",
+      "score": 37.6,
+      "already_proposed": false,
+      "headline": "Professor Layton and the New World of Steam Review",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 9.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.25,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 6278,
+        "top_views": 34054,
+        "top_title": "TEST Professeur Layton et le Nouveau Monde à vapeur : 220 énigmes plus tard, mon avis 🔵 TEST"
+      },
+      "youtube_query": "professor layton world steam",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Professor Layton and the New World of Steam Review",
+          "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+          "published": "2026-12-19T01:15:26+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "007-amazon-announced-approach-bond-build",
+      "score": 34.3,
+      "already_proposed": false,
+      "headline": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+      "topics": [
+        "aaa",
+        "indie"
+      ],
+      "age_hours": 20.6,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.52,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Game Developer",
+        "GameSpot",
+        "IGN",
+        "Nintendo Life",
+        "PC Gamer",
+        "Pure Xbox",
+        "Push Square",
+        "Rock Paper Shotgun",
+        "VGC"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 193,
+        "top_views": 8978,
+        "top_title": "007 First Light sequel announced with new features teased. #007 #JamesBond #FirstLight #BBCNews"
+      },
+      "youtube_query": "sequel light 007 announced development",
+      "related": [
+        {
+          "headline": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+          "shared_terms": [
+            "making"
+          ]
+        },
+        {
+          "headline": "Valve Won’t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest",
+          "shared_terms": [
+            "build"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+          "url": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+          "published": "2026-12-18T14:00:00+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "007 First Light Sequel Officially Announced — “The Best Is Yet To Come,” Amazon Says",
+          "url": "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/",
+          "published": "2026-12-18T14:14:23+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "007 First Light Sequel Announced, in Development Now",
+          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
+          "published": "2026-12-18T14:15:00+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "007 First Light is officially getting a sequel",
+          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+          "published": "2026-12-18T14:20:15+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "007 First Light Sequel Is Now In Development At IO Interactive",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
+          "published": "2026-12-18T14:45:00+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "James Bond tornerà: il sequel di 007 First Light è ufficiale",
+          "url": "https://www.everyeye.it/notizie/james-bond-tornera-sequel-007-first-light-ufficiale-917494.html",
+          "published": "2026-12-18T14:50:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+          "published": "2026-12-18T15:03:10+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+          "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+          "published": "2026-12-18T15:27:50+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "A First Light sequel is in the works, and IO Interactive is making it",
+          "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+          "published": "2026-12-18T15:34:33+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
+          "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
+          "published": "2026-12-18T16:18:46+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "007 First Light Sequel Announced And It's Already In Development",
+          "url": "https://www.purexbox.com/news/2026/12/007-first-light-sequel-announced-and-its-already-in-development",
+          "published": "2026-12-18T16:31:00+00:00"
+        },
+        {
+          "source": "Game Developer",
+          "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+          "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+          "published": "2026-12-18T19:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "banding-gta-problem-racing-rubber-ruined",
+      "score": 33.8,
+      "already_proposed": false,
+      "headline": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 11.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 1007,
+        "top_views": 1007,
+        "top_title": "Are GTA 6 Races Rigged? Why Slowing Down Can Win"
+      },
+      "youtube_query": "banding ruined problem rubber racing",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
+          "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
+          "published": "2026-12-18T23:00:46+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "40th-anniversary-announced-fantasy-final-officially",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 9.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "40th fantasy anniversary uniqlo range",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+          "published": "2026-12-19T01:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "brawler-christmas-couch-dev-developer-dicembre",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+      "topics": [
+        "steam",
+        "feel_good"
+      ],
+      "age_hours": 16.6,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.5,
+        "it_gap": 0.22,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.75,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "IGN",
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "Everyeye",
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 336,
+        "top_views": 2800,
+        "top_title": "뱀서 개발사 신작, 지금 받으면 평생 공짜ㄷㄷ"
+      },
+      "youtube_query": "vampire party survivors steam poncle",
+      "related": [],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+          "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
+          "published": "2026-12-18T18:03:44+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Vampire Party è il nuovo gioco di poncle ed è gratis su Steam fino al 20 dicembre",
+          "url": "https://multiplayer.it/notizie/vampire-party-e-il-nuovo-gioco-di-poncle-ed-e-gratis-su-steam-fino-al-20-dicembre.html",
+          "published": "2026-12-18T18:10:43+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Vampire Party: il brawler di Vampire Survivors è gratis su Steam, ma sbrigati a scaricarlo!",
+          "url": "https://www.everyeye.it/notizie/vampire-party-brawler-vampire-survivors-gratis-steam-sbrigati-scaricarlo-917550.html",
+          "published": "2026-12-18T18:29:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+          "published": "2026-12-18T18:36:00+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+          "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+          "published": "2026-12-18T21:17:48+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+          "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+          "published": "2026-12-19T05:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-claim-cozy-officially-players-sim",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 9.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sim claim cozy players officially",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+          "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
+          "published": "2026-12-19T01:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-blu-characters-disney-doomsday-dvd",
+      "score": 30.4,
+      "already_proposed": false,
+      "headline": "Avengers: Doomsday Is The MCU’s Rise Of Skywalker",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 17.0,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.6,
+        "it_gap": 0.33,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.72,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 910,
+        "top_views": 261208,
+        "top_title": "Somehow Doomsday is WORSE than Rise of Skywalker lmao - Spoiler Review"
+      },
+      "youtube_query": "doomsday avengers skywalker mcu rise",
+      "related": [
+        {
+          "headline": "Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store's January Sale",
+          "shared_terms": [
+            "plus"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday Is The MCU’s Rise Of Skywalker",
+          "url": "https://kotaku.com/avengers-doomsday-post-credits-tony-stark-iron-man-variant-reaction-2001010795",
+          "published": "2026-12-18T17:38:21+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes",
+          "url": "https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817",
+          "published": "2026-12-18T19:30:33+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday: The Kotaku Review",
+          "url": "https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859",
+          "published": "2026-12-18T21:32:41+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
+          "url": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+          "published": "2026-12-19T05:00:18+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
+          "url": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
+          "published": "2026-12-19T08:00:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "allow-approve-backlog-because-build-cancellation",
+      "score": 29.6,
+      "already_proposed": false,
+      "headline": "Valve Won’t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest",
+      "topics": [
+        "steam",
+        "storie"
+      ],
+      "age_hours": 15.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.83,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "events fill third won fest",
+      "related": [
+        {
+          "headline": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+          "shared_terms": [
+            "build"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Valve Won’t Approve Third-Party Steam Events Trying To Fill The Gap Left By The Cancellation Of Next Fest",
+          "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833",
+          "published": "2026-12-18T19:29:59+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+          "published": "2026-12-18T22:18:01+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "dean-hall-launch-management-store-submarine",
+      "score": 29.1,
+      "already_proposed": false,
+      "headline": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
+      "topics": [],
+      "age_hours": 10.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 2,
+        "top_views": 2,
+        "top_title": "Dean Hall drops submarine game + new platform"
+      },
+      "youtube_query": "dean submarine management hall launch",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
+          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+          "published": "2026-12-19T00:11:02+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "everyone-memory-perfect-slipped-vita",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+      "topics": [],
+      "age_hours": 6.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "vita slipped perfect everyone memory",
+      "related": [
+        {
+          "headline": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
+          "shared_terms": [
+            "memory"
+          ]
+        },
+        {
+          "headline": "A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port",
+          "shared_terms": [
+            "everyone"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+          "url": "https://www.polygon.com/forgotten-ps-vita-games/",
+          "published": "2026-12-19T04:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "armageddon-deep-impact-streaming-tubi",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
+      "topics": [],
+      "age_hours": 1.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "impact deep armageddon tubi streaming",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
+          "url": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
+          "published": "2026-12-19T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "auto-complete-grand-hub-order-theft",
+      "score": 23.7,
+      "already_proposed": false,
+      "headline": "Grand Theft Auto 6 complete walkthrough hub",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 22.9,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.39,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "grand auto theft hub complete",
+      "related": [
+        {
+          "headline": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+          "shared_terms": [
+            "walkthrough"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Grand Theft Auto 6 complete walkthrough hub",
+          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+          "published": "2026-12-18T11:42:06+00:00"
+        },
+        {
+          "source": "IGN",
+          "title": "How to Play the Grand Theft Auto Games in Order",
+          "url": "https://www.ign.com/articles/gta-games-in-order",
+          "published": "2026-12-18T21:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "weekend",
+      "score": 46.8,
+      "already_proposed": true,
+      "headline": "What are we all playing this weekend?",
+      "topics": [],
+      "age_hours": 2.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "skipped": "query troppo generica per misurare la storia"
+      },
+      "youtube_query": "weekend",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "What are we all playing this weekend?",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+          "published": "2026-12-19T08:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
