@@ -1,0 +1,687 @@
+{
+  "generated_at": "2026-12-20T10:43:18.116672+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "haven-heard-homage-konami-latest-party",
+      "score": 39.3,
+      "already_proposed": false,
+      "headline": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "topics": [
+        "steam",
+        "feel_good"
+      ],
+      "age_hours": 11.8,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 48,
+        "top_views": 563,
+        "top_title": "Vampire Survivors' Makers Made a PS1-Style Party Game"
+      },
+      "youtube_query": "vampire survivors party spin konami",
+      "related": [
+        {
+          "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+          "shared_terms": [
+            "surprise"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+          "published": "2026-12-19T22:55:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+          "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+          "published": "2026-12-19T23:51:53+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-blade-officially-phantom-physical-pok-mon",
+      "score": 36.8,
+      "already_proposed": false,
+      "headline": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+      "topics": [
+        "pokemon",
+        "playstation",
+        "industria"
+      ],
+      "age_hours": 11.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 172,
+        "top_views": 172,
+        "top_title": "Phantom Blade Zero is officially getting a physical release on PlayStation 5 in 2027"
+      },
+      "youtube_query": "officially 2027 blade zero phantom",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+          "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+          "published": "2026-12-19T23:10:16+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+          "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+          "published": "2026-12-20T02:15:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-cancelled-enhanced-experience-orders-pre",
+      "score": 34.6,
+      "already_proposed": false,
+      "headline": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+      "topics": [
+        "playstation",
+        "storie"
+      ],
+      "age_hours": 9.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 196,
+        "top_views": 196,
+        "top_title": "PS Direct: Pre-orders for the PS5's perpetually delayed FlexStrike arcade stick were among"
+      },
+      "youtube_query": "preparing enhanced experience shopping cancelled",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+          "published": "2026-12-20T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-confusing-describe-doomsday-expensive-fights",
+      "score": 34.0,
+      "already_proposed": false,
+      "headline": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
+      "topics": [],
+      "age_hours": 12.3,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.98,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "avengers doomsday mess production describe",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
+          "url": "https://kotaku.com/avengers-doomsday-stars-describe-films-production-as-expensive-confusing-mess-in-new-report-2001011128",
+          "published": "2026-12-19T22:23:44+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+          "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
+          "published": "2026-12-19T23:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ign-interview-live-lost-matsuno-order",
+      "score": 32.7,
+      "already_proposed": false,
+      "headline": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+      "topics": [
+        "storie",
+        "industria"
+      ],
+      "age_hours": 13.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "lost order season interview matsuno",
+      "related": [
+        {
+          "headline": "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
+          "shared_terms": [
+            "live"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+          "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+          "published": "2026-12-19T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announces-halo-instead-movie-nowhere-show",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 11.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 7,
+        "top_views": 831,
+        "top_title": "Xbox just swapped Halo and Warcraft. Why? #Shorts"
+      },
+      "youtube_query": "instead warcraft halo nowhere announces",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+          "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+          "published": "2026-12-19T22:50:57+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "duskbloods-edition-gallery-limited-switch",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Switch2限定版Duskbloods、519ドルに #Shorts"
+      },
+      "youtube_query": "gallery duskbloods limited edition switch",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+          "published": "2026-12-20T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "controversy-fans-female-head-left-mind",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 11.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "mind controversy head stirring responds",
+      "related": [
+        {
+          "headline": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+          "shared_terms": [
+            "female",
+            "studio"
+          ]
+        },
+        {
+          "headline": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+          "shared_terms": [
+            "left"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+          "url": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+          "published": "2026-12-19T23:29:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "episode-fantasy-hook-miniseries-near-perfect",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 7.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "miniseries episode near hook perfect",
+      "related": [
+        {
+          "headline": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+          "shared_terms": [
+            "perfect"
+          ]
+        },
+        {
+          "headline": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+          "shared_terms": [
+            "fantasy"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+          "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+          "published": "2026-12-20T03:15:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "acotar-brandon-ditches-epic-fantasy-lotr",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 1.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "lotr acotar ditches sanderson brandon",
+      "related": [
+        {
+          "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+          "shared_terms": [
+            "fantasy"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+          "url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
+          "published": "2026-12-20T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "champions-future-outlines-plans-pok-mon-producer",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 1.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "producer updates outlines future plans",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+          "published": "2026-12-20T09:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "betting-coinflict-competitive-contents-influenced-life",
+      "score": 30.7,
+      "already_proposed": false,
+      "headline": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 13.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.93,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "literally money contents competitive coinflict",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+          "published": "2026-12-19T21:33:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2077-chappell-cyberpunk-dear-projekt-red",
+      "score": 30.4,
+      "already_proposed": false,
+      "headline": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "dear roan cyberpunk 2077 chappell",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+          "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
+          "published": "2026-12-19T21:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bioware-death-director-grieving-industry-loss",
+      "score": 28.9,
+      "already_proposed": false,
+      "headline": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "topics": [],
+      "age_hours": 12.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "bioware grieving loss industry death",
+      "related": [
+        {
+          "headline": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+          "shared_terms": [
+            "director"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+          "published": "2026-12-19T22:41:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "beefy-graphics-hardware-persona-recommended-revival",
+      "score": 28.9,
+      "already_proposed": false,
+      "headline": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "topics": [],
+      "age_hours": 12.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "beefy graphics hardware recommended revival",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+          "published": "2026-12-19T22:41:42+00:00"
+        }
+      ]
+    }
+  ]
+}
