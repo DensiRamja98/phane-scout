@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:43:18.116672+00:00",
+  "generated_at": "2026-12-21T12:51:01.592668+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,212 +10,22 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "haven-heard-homage-konami-latest-party",
-      "score": 39.3,
+      "story_id": "pokemon-silver",
+      "score": 48.9,
       "already_proposed": false,
-      "headline": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "headline": "Pokemon Silver",
       "topics": [
-        "steam",
-        "feel_good"
+        "pokemon"
       ],
-      "age_hours": 11.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.02,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku",
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 3,
-        "median_views": 48,
-        "top_views": 563,
-        "top_title": "Vampire Survivors' Makers Made a PS1-Style Party Game"
-      },
-      "youtube_query": "vampire survivors party spin konami",
-      "related": [
-        {
-          "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-          "shared_terms": [
-            "surprise"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-          "published": "2026-12-19T22:55:00+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
-          "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
-          "published": "2026-12-19T23:51:53+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2027-blade-officially-phantom-physical-pok-mon",
-      "score": 36.8,
-      "already_proposed": false,
-      "headline": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-      "topics": [
-        "pokemon",
-        "playstation",
-        "industria"
-      ],
-      "age_hours": 11.6,
+      "age_hours": 2.7,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.04,
+        "yt_demand": 0.7,
         "yt_room": 0.0,
-        "topic": 1.0,
+        "topic": 0.33,
         "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 172,
-        "top_views": 172,
-        "top_title": "Phantom Blade Zero is officially getting a physical release on PlayStation 5 in 2027"
-      },
-      "youtube_query": "officially 2027 blade zero phantom",
-      "related": [],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-          "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
-          "published": "2026-12-19T23:10:16+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
-          "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
-          "published": "2026-12-20T02:15:16+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2027-cancelled-enhanced-experience-orders-pre",
-      "score": 34.6,
-      "already_proposed": false,
-      "headline": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
-      "topics": [
-        "playstation",
-        "storie"
-      ],
-      "age_hours": 9.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.04,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 196,
-        "top_views": 196,
-        "top_title": "PS Direct: Pre-orders for the PS5's perpetually delayed FlexStrike arcade stick were among"
-      },
-      "youtube_query": "preparing enhanced experience shopping cancelled",
-      "related": [],
-      "articles": [
-        {
-          "source": "Push Square",
-          "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-          "published": "2026-12-20T01:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "avengers-confusing-describe-doomsday-expensive-fights",
-      "score": 34.0,
-      "already_proposed": false,
-      "headline": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
-      "topics": [],
-      "age_hours": 12.3,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 0.98,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku",
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "avengers doomsday mess production describe",
-      "related": [],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
-          "url": "https://kotaku.com/avengers-doomsday-stars-describe-films-production-as-expensive-confusing-mess-in-new-report-2001011128",
-          "published": "2026-12-19T22:23:44+00:00"
-        },
-        {
-          "source": "Polygon",
-          "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-          "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-          "published": "2026-12-19T23:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "ign-interview-live-lost-matsuno-order",
-      "score": 32.7,
-      "already_proposed": false,
-      "headline": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
-      "topics": [
-        "storie",
-        "industria"
-      ],
-      "age_hours": 13.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.9,
         "weak_format": false
       },
       "coverage_en": [
@@ -223,43 +33,414 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 10,
+        "median_views": 48364,
+        "top_views": 495839,
+        "top_title": "Ash vs Red – The Battle of Mt. Silver ❄️"
       },
-      "youtube_query": "lost order season interview matsuno",
+      "youtube_query": "silver pokemon",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon Silver",
+          "url": "https://www.ign.com/articles/pokemon-silver",
+          "published": "2026-12-21T10:09:45+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "pokemon-white",
+      "score": 46.4,
+      "already_proposed": false,
+      "headline": "Pokemon White Review",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.6,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 35636,
+        "top_views": 85489,
+        "top_title": "The Best DS Pokémon Games Just Got the Ultimate Upgrade"
+      },
+      "youtube_query": "white pokemon",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon White Review",
+          "url": "https://www.ign.com/articles/pokemon-white-review",
+          "published": "2026-12-21T10:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-admiral-aged-alien-aliens-bishop",
+      "score": 45.6,
+      "already_proposed": false,
+      "headline": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+      "topics": [],
+      "age_hours": 2.8,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN",
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 139,
+        "top_views": 446,
+        "top_title": "LANCE HENRIKSEN DEAD AT 86?! #shorts"
+      },
+      "youtube_query": "lance henriksen mass aliens effect",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+          "url": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86",
+          "published": "2026-12-21T10:04:24+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Lance Henriksen, Alien’s Bishop, Has Died Aged 86",
+          "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627",
+          "published": "2026-12-21T10:17:02+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
+          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
+          "published": "2026-12-21T10:36:38+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+          "published": "2026-12-21T11:52:37+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blue-pokemon",
+      "score": 44.4,
+      "already_proposed": false,
+      "headline": "Pokemon Blue",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.52,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 26859,
+        "top_views": 52869,
+        "top_title": "And STAY OUT big blue whale! #pokemon #skit"
+      },
+      "youtube_query": "blue pokemon",
       "related": [
         {
-          "headline": "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
+          "headline": "Bomberman Max 2: Blue Advance",
           "shared_terms": [
-            "live"
+            "blue"
           ]
         }
       ],
       "articles": [
         {
           "source": "IGN",
-          "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
-          "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
-          "published": "2026-12-19T21:00:00+00:00"
+          "title": "Pokemon Blue",
+          "url": "https://www.ign.com/articles/pokemon-blue",
+          "published": "2026-12-21T10:08:40+00:00"
         }
       ]
     },
     {
-      "story_id": "announces-halo-instead-movie-nowhere-show",
-      "score": 31.4,
+      "story_id": "aren-consumers-customers-dismissing-doesn-favour",
+      "score": 39.0,
       "already_proposed": false,
-      "headline": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "headline": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
       "topics": [
-        "xbox"
+        "playstation",
+        "industria"
       ],
-      "age_hours": 11.9,
+      "age_hours": 3.4,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 13,
+        "top_views": 13,
+        "top_title": "Sony Raised the PS5 to $650 — Then a Judge Said You Get Nothing Back"
+      },
+      "youtube_query": "refunds tariff judge sony consumers",
+      "related": [
+        {
+          "headline": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+          "shared_terms": [
+            "aren"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+          "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+          "published": "2026-12-21T09:29:10+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "published": "2026-12-21T10:34:52+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "based-changes-expanded-including-knights-kotor",
+      "score": 34.4,
+      "already_proposed": false,
+      "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 2.3,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.01,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 1551,
+        "top_views": 2112,
+        "top_title": "What Saber must not change in KOTOR remake"
+      },
+      "youtube_query": "knights republic based kotor changes",
+      "related": [
+        {
+          "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+          "shared_terms": [
+            "including"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+          "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+          "published": "2026-12-21T10:30:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "pokemon-sapphire-version",
+      "score": 34.3,
+      "already_proposed": false,
+      "headline": "Pokemon: Sapphire Version",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1464,
+        "top_views": 6400,
+        "top_title": "Did you guess right??"
+      },
+      "youtube_query": "sapphire pokemon version",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon: Sapphire Version",
+          "url": "https://www.ign.com/articles/pokemon-sapphire-version",
+          "published": "2026-12-21T10:09:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "customisable-elite-faceplates-leaked-multiple-series",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
+      "topics": [
+        "xbox",
+        "storie"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "multiple elite faceplates leaked upcoming",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
+          "url": "https://www.purexbox.com/news/2026/12/multiple-customisable-faceplates-leaked-for-the-upcoming-xbox-elite-series-3",
+          "published": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-due-nella-ordered-playstation-pre",
+      "score": 32.3,
+      "already_proposed": false,
+      "headline": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
+      "topics": [
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "2027 xbox preordini due ordered",
+      "related": [],
+      "articles": [
+        {
+          "source": "SpazioGames",
+          "title": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
+          "url": "https://www.spaziogames.it/notizie/forza-horizon-6-e-fable-si-piazzano-nella-top-5-dei-preordini-ps5",
+          "published": "2026-12-21T09:47:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+          "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+          "published": "2026-12-21T11:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "accuse-classics-coded-creators-effort-low",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 11.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
@@ -270,71 +451,50 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 4,
-        "median_views": 7,
-        "top_views": 831,
-        "top_title": "Xbox just swapped Halo and Warcraft. Why? #Shorts"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "instead warcraft halo nowhere announces",
-      "related": [],
+      "youtube_query": "ps1 original classics mention effort",
+      "related": [
+        {
+          "headline": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+          "shared_terms": [
+            "creators"
+          ]
+        },
+        {
+          "headline": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+          "shared_terms": [
+            "without"
+          ]
+        },
+        {
+          "headline": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
+          "shared_terms": [
+            "show"
+          ]
+        }
+      ],
       "articles": [
         {
           "source": "PC Gamer",
-          "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-          "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-          "published": "2026-12-19T22:50:57+00:00"
+          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+          "published": "2026-12-21T01:05:14+00:00"
         }
       ]
     },
     {
-      "story_id": "duskbloods-edition-gallery-limited-switch",
-      "score": 31.4,
-      "already_proposed": false,
-      "headline": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 2.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 4,
-        "top_views": 4,
-        "top_title": "Switch2限定版Duskbloods、519ドルに #Shorts"
-      },
-      "youtube_query": "gallery duskbloods limited edition switch",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-          "published": "2026-12-20T08:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "controversy-fans-female-head-left-mind",
+      "story_id": "dev-indie-interactive-label-latest-launch",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "headline": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
       "topics": [
-        "feel_good"
+        "indie"
       ],
-      "age_hours": 11.2,
+      "age_hours": 2.7,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -346,7 +506,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "GamesIndustry"
       ],
       "coverage_it": [],
       "youtube": {
@@ -355,40 +515,158 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "mind controversy head stirring responds",
+      "youtube_query": "label ready publishing void not",
       "related": [
         {
-          "headline": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+          "headline": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
           "shared_terms": [
-            "female",
-            "studio"
+            "starting"
           ]
         },
         {
-          "headline": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+          "headline": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
           "shared_terms": [
-            "left"
+            "indie"
+          ]
+        },
+        {
+          "headline": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+          "shared_terms": [
+            "latest"
           ]
         }
       ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
-          "url": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
-          "published": "2026-12-19T23:29:22+00:00"
+          "source": "GamesIndustry",
+          "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+          "published": "2026-12-21T10:10:40+00:00"
         }
       ]
     },
     {
-      "story_id": "episode-fantasy-hook-miniseries-near-perfect",
+      "story_id": "30th-anniversary-calibur-die-erupt-fans",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "headline": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
       "topics": [
         "feel_good"
       ],
-      "age_hours": 7.5,
+      "age_hours": 2.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "erupt message sends legend hopes",
+      "related": [
+        {
+          "headline": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+          "shared_terms": [
+            "fans"
+          ]
+        },
+        {
+          "headline": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+          "shared_terms": [
+            "30th",
+            "anniversary"
+          ]
+        },
+        {
+          "headline": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+          "shared_terms": [
+            "spin"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+          "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+          "published": "2026-12-21T10:18:30+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "december-hugely-including-positive-reviews-today",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "today positive hugely reviews december",
+      "related": [
+        {
+          "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+          "shared_terms": [
+            "including"
+          ]
+        },
+        {
+          "headline": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
+          "shared_terms": [
+            "december"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+          "url": "https://www.purexbox.com/news/2026/12/two-new-xbox-games-are-out-today-including-one-with-hugely-positive-reviews-december-21",
+          "published": "2026-12-21T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alien-gnarliest-hbo-max-officially-sequel",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.8,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -409,37 +687,24 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "miniseries episode near hook perfect",
-      "related": [
-        {
-          "headline": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-          "shared_terms": [
-            "perfect"
-          ]
-        },
-        {
-          "headline": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-          "shared_terms": [
-            "fantasy"
-          ]
-        }
-      ],
+      "youtube_query": "gnarliest hbo officially sequel max",
+      "related": [],
       "articles": [
         {
           "source": "Polygon",
-          "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-          "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
-          "published": "2026-12-20T03:15:16+00:00"
+          "title": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+          "url": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
+          "published": "2026-12-21T11:01:17+00:00"
         }
       ]
     },
     {
-      "story_id": "acotar-brandon-ditches-epic-fantasy-lotr",
+      "story_id": "360-bioshock-infinite-ps3-xbox",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+      "headline": "BioShock Infinite Xbox 360/PS3 Review",
       "topics": [
-        "feel_good"
+        "xbox"
       ],
       "age_hours": 1.7,
       "signals": {
@@ -453,7 +718,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon"
+        "IGN"
       ],
       "coverage_it": [],
       "youtube": {
@@ -462,224 +727,14 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "lotr acotar ditches sanderson brandon",
-      "related": [
-        {
-          "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
-          "shared_terms": [
-            "fantasy"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-          "url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
-          "published": "2026-12-20T09:04:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "champions-future-outlines-plans-pok-mon-producer",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 1.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "producer updates outlines future plans",
+      "youtube_query": "ps3 infinite 360 bioshock xbox",
       "related": [],
       "articles": [
         {
-          "source": "Nintendo Life",
-          "title": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
-          "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
-          "published": "2026-12-20T09:05:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "betting-coinflict-competitive-contents-influenced-life",
-      "score": 30.7,
-      "already_proposed": false,
-      "headline": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 13.2,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.93,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Rock Paper Shotgun"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "literally money contents competitive coinflict",
-      "related": [],
-      "articles": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-          "published": "2026-12-19T21:33:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2077-chappell-cyberpunk-dear-projekt-red",
-      "score": 30.4,
-      "already_proposed": false,
-      "headline": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 13.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.9,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "dear roan cyberpunk 2077 chappell",
-      "related": [],
-      "articles": [
-        {
-          "source": "Polygon",
-          "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-          "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
-          "published": "2026-12-19T21:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "bioware-death-director-grieving-industry-loss",
-      "score": 28.9,
-      "already_proposed": false,
-      "headline": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "topics": [],
-      "age_hours": 12.0,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "bioware grieving loss industry death",
-      "related": [
-        {
-          "headline": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-          "shared_terms": [
-            "director"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-          "published": "2026-12-19T22:41:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "beefy-graphics-hardware-persona-recommended-revival",
-      "score": 28.9,
-      "already_proposed": false,
-      "headline": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "topics": [],
-      "age_hours": 12.0,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "PC Gamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "beefy graphics hardware recommended revival",
-      "related": [],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-          "published": "2026-12-19T22:41:42+00:00"
+          "source": "IGN",
+          "title": "BioShock Infinite Xbox 360/PS3 Review",
+          "url": "https://www.ign.com/articles/bioshock-infinite-xbox-360ps3-review",
+          "published": "2026-12-21T11:09:59+00:00"
         }
       ]
     }

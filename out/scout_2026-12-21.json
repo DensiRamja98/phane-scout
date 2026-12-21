@@ -1,0 +1,742 @@
+{
+  "generated_at": "2026-12-21T12:51:01.592668+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "pokemon-silver",
+      "score": 48.9,
+      "already_proposed": false,
+      "headline": "Pokemon Silver",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.7,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 48364,
+        "top_views": 495839,
+        "top_title": "Ash vs Red – The Battle of Mt. Silver ❄️"
+      },
+      "youtube_query": "silver pokemon",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon Silver",
+          "url": "https://www.ign.com/articles/pokemon-silver",
+          "published": "2026-12-21T10:09:45+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "pokemon-white",
+      "score": 46.4,
+      "already_proposed": false,
+      "headline": "Pokemon White Review",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.6,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 35636,
+        "top_views": 85489,
+        "top_title": "The Best DS Pokémon Games Just Got the Ultimate Upgrade"
+      },
+      "youtube_query": "white pokemon",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon White Review",
+          "url": "https://www.ign.com/articles/pokemon-white-review",
+          "published": "2026-12-21T10:10:09+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-admiral-aged-alien-aliens-bishop",
+      "score": 45.6,
+      "already_proposed": false,
+      "headline": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+      "topics": [],
+      "age_hours": 2.8,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 1.0,
+        "it_gap": 0.67,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GameSpot",
+        "IGN",
+        "Kotaku",
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 139,
+        "top_views": 446,
+        "top_title": "LANCE HENRIKSEN DEAD AT 86?! #shorts"
+      },
+      "youtube_query": "lance henriksen mass aliens effect",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+          "url": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86",
+          "published": "2026-12-21T10:04:24+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Lance Henriksen, Alien’s Bishop, Has Died Aged 86",
+          "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627",
+          "published": "2026-12-21T10:17:02+00:00"
+        },
+        {
+          "source": "GameSpot",
+          "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
+          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
+          "published": "2026-12-21T10:36:38+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+          "published": "2026-12-21T11:52:37+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blue-pokemon",
+      "score": 44.4,
+      "already_proposed": false,
+      "headline": "Pokemon Blue",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.52,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 26859,
+        "top_views": 52869,
+        "top_title": "And STAY OUT big blue whale! #pokemon #skit"
+      },
+      "youtube_query": "blue pokemon",
+      "related": [
+        {
+          "headline": "Bomberman Max 2: Blue Advance",
+          "shared_terms": [
+            "blue"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon Blue",
+          "url": "https://www.ign.com/articles/pokemon-blue",
+          "published": "2026-12-21T10:08:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "aren-consumers-customers-dismissing-doesn-favour",
+      "score": 39.0,
+      "already_proposed": false,
+      "headline": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "topics": [
+        "playstation",
+        "industria"
+      ],
+      "age_hours": 3.4,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 1.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 13,
+        "top_views": 13,
+        "top_title": "Sony Raised the PS5 to $650 — Then a Judge Said You Get Nothing Back"
+      },
+      "youtube_query": "refunds tariff judge sony consumers",
+      "related": [
+        {
+          "headline": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+          "shared_terms": [
+            "aren"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+          "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+          "published": "2026-12-21T09:29:10+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "published": "2026-12-21T10:34:52+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "based-changes-expanded-including-knights-kotor",
+      "score": 34.4,
+      "already_proposed": false,
+      "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 2.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 1551,
+        "top_views": 2112,
+        "top_title": "What Saber must not change in KOTOR remake"
+      },
+      "youtube_query": "knights republic based kotor changes",
+      "related": [
+        {
+          "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+          "shared_terms": [
+            "including"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+          "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+          "published": "2026-12-21T10:30:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "pokemon-sapphire-version",
+      "score": 34.3,
+      "already_proposed": false,
+      "headline": "Pokemon: Sapphire Version",
+      "topics": [
+        "pokemon"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.12,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1464,
+        "top_views": 6400,
+        "top_title": "Did you guess right??"
+      },
+      "youtube_query": "sapphire pokemon version",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pokemon: Sapphire Version",
+          "url": "https://www.ign.com/articles/pokemon-sapphire-version",
+          "published": "2026-12-21T10:09:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "customisable-elite-faceplates-leaked-multiple-series",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
+      "topics": [
+        "xbox",
+        "storie"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "multiple elite faceplates leaked upcoming",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
+          "url": "https://www.purexbox.com/news/2026/12/multiple-customisable-faceplates-leaked-for-the-upcoming-xbox-elite-series-3",
+          "published": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-due-nella-ordered-playstation-pre",
+      "score": 32.3,
+      "already_proposed": false,
+      "headline": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
+      "topics": [
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "2027 xbox preordini due ordered",
+      "related": [],
+      "articles": [
+        {
+          "source": "SpazioGames",
+          "title": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
+          "url": "https://www.spaziogames.it/notizie/forza-horizon-6-e-fable-si-piazzano-nella-top-5-dei-preordini-ps5",
+          "published": "2026-12-21T09:47:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+          "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+          "published": "2026-12-21T11:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "accuse-classics-coded-creators-effort-low",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 11.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ps1 original classics mention effort",
+      "related": [
+        {
+          "headline": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+          "shared_terms": [
+            "creators"
+          ]
+        },
+        {
+          "headline": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+          "shared_terms": [
+            "without"
+          ]
+        },
+        {
+          "headline": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
+          "shared_terms": [
+            "show"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+          "published": "2026-12-21T01:05:14+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "dev-indie-interactive-label-latest-launch",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "topics": [
+        "indie"
+      ],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "GamesIndustry"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "label ready publishing void not",
+      "related": [
+        {
+          "headline": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+          "shared_terms": [
+            "starting"
+          ]
+        },
+        {
+          "headline": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+          "shared_terms": [
+            "indie"
+          ]
+        },
+        {
+          "headline": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+          "shared_terms": [
+            "latest"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GamesIndustry",
+          "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+          "published": "2026-12-21T10:10:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "30th-anniversary-calibur-die-erupt-fans",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 2.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "erupt message sends legend hopes",
+      "related": [
+        {
+          "headline": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+          "shared_terms": [
+            "fans"
+          ]
+        },
+        {
+          "headline": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+          "shared_terms": [
+            "30th",
+            "anniversary"
+          ]
+        },
+        {
+          "headline": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+          "shared_terms": [
+            "spin"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+          "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+          "published": "2026-12-21T10:18:30+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "december-hugely-including-positive-reviews-today",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "today positive hugely reviews december",
+      "related": [
+        {
+          "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+          "shared_terms": [
+            "including"
+          ]
+        },
+        {
+          "headline": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
+          "shared_terms": [
+            "december"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+          "url": "https://www.purexbox.com/news/2026/12/two-new-xbox-games-are-out-today-including-one-with-hugely-positive-reviews-december-21",
+          "published": "2026-12-21T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alien-gnarliest-hbo-max-officially-sequel",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "gnarliest hbo officially sequel max",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+          "url": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
+          "published": "2026-12-21T11:01:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "360-bioshock-infinite-ps3-xbox",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "BioShock Infinite Xbox 360/PS3 Review",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 1.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ps3 infinite 360 bioshock xbox",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "BioShock Infinite Xbox 360/PS3 Review",
+          "url": "https://www.ign.com/articles/bioshock-infinite-xbox-360ps3-review",
+          "published": "2026-12-21T11:09:59+00:00"
+        }
+      ]
+    }
+  ]
+}
