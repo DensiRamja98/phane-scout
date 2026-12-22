@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:51:01.592668+00:00",
+  "generated_at": "2026-12-22T12:33:47.597579+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,340 +10,309 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "pokemon-silver",
-      "score": 48.9,
+      "story_id": "balance-changes-devs-fire-forever-forward",
+      "score": 45.3,
       "already_proposed": false,
-      "headline": "Pokemon Silver",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 2.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.7,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 48364,
-        "top_views": 495839,
-        "top_title": "Ash vs Red – The Battle of Mt. Silver ❄️"
-      },
-      "youtube_query": "silver pokemon",
-      "related": [],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Pokemon Silver",
-          "url": "https://www.ign.com/articles/pokemon-silver",
-          "published": "2026-12-21T10:09:45+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "pokemon-white",
-      "score": 46.4,
-      "already_proposed": false,
-      "headline": "Pokemon White Review",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 2.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.6,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 35636,
-        "top_views": 85489,
-        "top_title": "The Best DS Pokémon Games Just Got the Ultimate Upgrade"
-      },
-      "youtube_query": "white pokemon",
-      "related": [],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Pokemon White Review",
-          "url": "https://www.ign.com/articles/pokemon-white-review",
-          "published": "2026-12-21T10:10:09+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "actor-admiral-aged-alien-aliens-bishop",
-      "score": 45.6,
-      "already_proposed": false,
-      "headline": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+      "headline": "No, the WoW Token Isn't Coming to World of Warcraft Forever – Not Yet, at Least",
       "topics": [],
-      "age_hours": 2.8,
+      "age_hours": 16.8,
       "signals": {
-        "coverage": 0.67,
-        "velocity": 1.0,
-        "it_gap": 0.67,
-        "yt_demand": 0.04,
+        "coverage": 0.5,
+        "velocity": 0.67,
+        "it_gap": 0.5,
+        "yt_demand": 0.52,
         "yt_room": 0.0,
         "topic": 0.0,
-        "freshness": 1.0,
+        "freshness": 0.73,
         "weak_format": false
       },
       "coverage_en": [
-        "GameSpot",
+        "Eurogamer",
         "IGN",
-        "Kotaku",
         "PC Gamer"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 4,
-        "median_views": 139,
-        "top_views": 446,
-        "top_title": "LANCE HENRIKSEN DEAD AT 86?! #shorts"
-      },
-      "youtube_query": "lance henriksen mass aliens effect",
-      "related": [],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
-          "url": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86",
-          "published": "2026-12-21T10:04:24+00:00"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Lance Henriksen, Alien’s Bishop, Has Died Aged 86",
-          "url": "https://kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627",
-          "published": "2026-12-21T10:17:02+00:00"
-        },
-        {
-          "source": "GameSpot",
-          "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
-          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
-          "published": "2026-12-21T10:36:38+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-          "published": "2026-12-21T11:52:37+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "blue-pokemon",
-      "score": 44.4,
-      "already_proposed": false,
-      "headline": "Pokemon Blue",
-      "topics": [
-        "pokemon"
-      ],
-      "age_hours": 2.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.52,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
         "video_count": 10,
-        "median_views": 26859,
-        "top_views": 52869,
-        "top_title": "And STAY OUT big blue whale! #pokemon #skit"
+        "median_views": 26988,
+        "top_views": 72429,
+        "top_title": "We Were NOT Ready for This Boss in WoW Forever..."
       },
-      "youtube_query": "blue pokemon",
+      "youtube_query": "warcraft forever world not isn",
       "related": [
         {
-          "headline": "Bomberman Max 2: Blue Advance",
+          "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
           "shared_terms": [
-            "blue"
+            "changes"
           ]
         }
       ],
       "articles": [
         {
           "source": "IGN",
-          "title": "Pokemon Blue",
-          "url": "https://www.ign.com/articles/pokemon-blue",
-          "published": "2026-12-21T10:08:40+00:00"
+          "title": "No, the WoW Token Isn't Coming to World of Warcraft Forever – Not Yet, at Least",
+          "url": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
+          "published": "2026-12-21T19:44:27+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
+          "published": "2026-12-22T11:43:27+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "World of Warcraft: Forever review",
+          "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
+          "published": "2026-12-22T12:00:20+00:00"
         }
       ]
     },
     {
-      "story_id": "aren-consumers-customers-dismissing-doesn-favour",
-      "score": 39.0,
+      "story_id": "avengers-brawl-bros-deaths-doomsday-fans",
+      "score": 38.1,
       "already_proposed": false,
-      "headline": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "headline": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
       "topics": [
-        "playstation",
-        "industria"
+        "nintendo",
+        "feel_good"
       ],
-      "age_hours": 3.4,
+      "age_hours": 13.4,
       "signals": {
         "coverage": 0.33,
         "velocity": 1.0,
         "it_gap": 0.33,
-        "yt_demand": 0.01,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
-        "freshness": 1.0,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "avengers doomsday smash mode plot",
+      "related": [
+        {
+          "headline": "8 Miniseries That Can Be Called Masterpieces, Ranked",
+          "shared_terms": [
+            "ranked"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
+          "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
+          "published": "2026-12-21T23:11:07+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
+          "url": "https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/",
+          "published": "2026-12-22T01:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "confirms-dark-developer-doom-exploration-explored",
+      "score": 37.4,
+      "already_proposed": false,
+      "headline": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 16.5,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 0.67,
+        "it_gap": 0.5,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.75,
         "weak_format": false
       },
       "coverage_en": [
         "Eurogamer",
-        "VGC"
+        "Kotaku",
+        "PC Gamer"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 13,
-        "top_views": 13,
-        "top_title": "Sony Raised the PS5 to $650 — Then a Judge Said You Get Nothing Back"
+        "video_count": 3,
+        "median_views": 63,
+        "top_views": 65,
+        "top_title": "Perfect Dark Reboot Was Explored by Doom Maker id Software"
       },
-      "youtube_query": "refunds tariff judge sony consumers",
+      "youtube_query": "perfect confirms doom dark software",
       "related": [
         {
-          "headline": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+          "headline": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
           "shared_terms": [
-            "aren"
+            "head"
           ]
         }
       ],
       "articles": [
         {
           "source": "Eurogamer",
-          "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-          "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-          "published": "2026-12-21T09:29:10+00:00"
+          "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+          "published": "2026-12-21T20:04:30+00:00"
         },
         {
-          "source": "VGC",
-          "title": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
-          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
-          "published": "2026-12-21T10:34:52+00:00"
+          "source": "Kotaku",
+          "title": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
+          "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
+          "published": "2026-12-21T23:45:02+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+          "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+          "published": "2026-12-22T11:37:00+00:00"
         }
       ]
     },
     {
-      "story_id": "based-changes-expanded-including-knights-kotor",
-      "score": 34.4,
+      "story_id": "2026-aaron-biz-gamesindustry-numbers-presents",
+      "score": 36.4,
       "already_proposed": false,
-      "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+      "headline": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
       "topics": [
-        "aaa"
+        "playstation"
       ],
-      "age_hours": 2.3,
+      "age_hours": 3.6,
       "signals": {
-        "coverage": 0.17,
+        "coverage": 0.33,
         "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.12,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "GamesIndustry",
+        "Push Square"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 4,
-        "median_views": 1551,
-        "top_views": 2112,
-        "top_title": "What Saber must not change in KOTOR remake"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "knights republic based kotor changes",
+      "youtube_query": "year 2026 biz presents gamesindustry",
       "related": [
         {
-          "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+          "headline": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
           "shared_terms": [
-            "including"
+            "numbers"
           ]
         }
       ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
-          "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
-          "published": "2026-12-21T10:30:22+00:00"
+          "source": "GamesIndustry",
+          "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
+          "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+          "published": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
+          "published": "2026-12-22T11:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "pokemon-sapphire-version",
-      "score": 34.3,
+      "story_id": "based-bungie-comedy-development-halo-movie",
+      "score": 36.4,
       "already_proposed": false,
-      "headline": "Pokemon: Sapphire Version",
+      "headline": "New satirical comedy based on Bungie's development of Halo in the works",
       "topics": [
-        "pokemon"
+        "xbox"
       ],
-      "age_hours": 2.7,
+      "age_hours": 3.6,
       "signals": {
-        "coverage": 0.17,
+        "coverage": 0.33,
         "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.12,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "GamesIndustry",
+        "Kotaku"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 1464,
-        "top_views": 6400,
-        "top_title": "Did you guess right??"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "sapphire pokemon version",
-      "related": [],
+      "youtube_query": "satirical comedy halo works origin",
+      "related": [
+        {
+          "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+          "shared_terms": [
+            "based"
+          ]
+        },
+        {
+          "headline": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
+          "shared_terms": [
+            "development"
+          ]
+        },
+        {
+          "headline": "Prepare To Learn Who Princess Donut Is Because Dungeon Crawler Carl Is Getting A Movie",
+          "shared_terms": [
+            "movie"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "IGN",
-          "title": "Pokemon: Sapphire Version",
-          "url": "https://www.ign.com/articles/pokemon-sapphire-version",
-          "published": "2026-12-21T10:09:22+00:00"
+          "source": "GamesIndustry",
+          "title": "New satirical comedy based on Bungie's development of Halo in the works",
+          "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+          "published": "2026-12-22T09:00:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "The Origin Story Of Halo Is Being Made Into A ‘Satirical Comedy’ Movie",
+          "url": "https://kotaku.com/halo-bungie-movie-satirical-comedy-halod-olafsson-microsoft-343-2001012135",
+          "published": "2026-12-22T12:30:11+00:00"
         }
       ]
     },
     {
-      "story_id": "customisable-elite-faceplates-leaked-multiple-series",
-      "score": 33.5,
+      "story_id": "accused-coding-demo-indie-rip-steam",
+      "score": 35.7,
       "already_proposed": false,
-      "headline": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
+      "headline": "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
       "topics": [
-        "xbox",
+        "steam",
+        "indie",
         "storie"
       ],
       "age_hours": 0.9,
@@ -353,12 +322,12 @@
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.67,
+        "topic": 1.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Pure Xbox"
+        "Kotaku"
       ],
       "coverage_it": [],
       "youtube": {
@@ -367,31 +336,87 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "multiple elite faceplates leaked upcoming",
-      "related": [],
+      "youtube_query": "coding rip streamer xqc unreleased",
+      "related": [
+        {
+          "headline": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
+          "shared_terms": [
+            "accused"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "Pure Xbox",
-          "title": "Multiple Customisable Faceplates Leaked For The Upcoming Xbox Elite Series 3",
-          "url": "https://www.purexbox.com/news/2026/12/multiple-customisable-faceplates-leaked-for-the-upcoming-xbox-elite-series-3",
-          "published": "2026-12-21T12:00:00+00:00"
+          "source": "Kotaku",
+          "title": "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
+          "url": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+          "published": "2026-12-22T11:38:48+00:00"
         }
       ]
     },
     {
-      "story_id": "2027-due-nella-ordered-playstation-pre",
-      "score": 32.3,
+      "story_id": "gta-hardware-later-neglected-ps5-redeems",
+      "score": 35.7,
       "already_proposed": false,
-      "headline": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
+      "headline": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
       "topics": [
         "playstation",
-        "xbox"
+        "aaa",
+        "easter_egg"
       ],
-      "age_hours": 3.1,
+      "age_hours": 0.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
-        "it_gap": 0.11,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "redeems neglected hardware later three",
+      "related": [
+        {
+          "headline": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+          "shared_terms": [
+            "later"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
+          "url": "https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/",
+          "published": "2026-12-22T12:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bananza-biggest-debuts-delivers-gta-history",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 9.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
@@ -399,50 +424,152 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
+      "coverage_it": [],
       "youtube": {
         "video_count": 0,
         "median_views": 0,
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "2027 xbox preordini due ordered",
-      "related": [],
+      "youtube_query": "debuts bananza delivers returns history",
+      "related": [
+        {
+          "headline": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
+          "shared_terms": [
+            "biggest"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "SpazioGames",
-          "title": "Due giochi XBOX nella top 5 dei preordini PS5 del 2027",
-          "url": "https://www.spaziogames.it/notizie/forza-horizon-6-e-fable-si-piazzano-nella-top-5-dei-preordini-ps5",
-          "published": "2026-12-21T09:47:00+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-          "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-          "published": "2026-12-21T11:45:00+00:00"
+          "source": "Nintendo Life",
+          "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+          "published": "2026-12-22T03:30:00+00:00"
         }
       ]
     },
     {
-      "story_id": "accuse-classics-coded-creators-effort-low",
-      "score": 31.2,
+      "story_id": "action-against-alundra-confirming-corporation-devs",
+      "score": 33.5,
       "already_proposed": false,
-      "headline": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "headline": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
       "topics": [
-        "steam"
+        "steam",
+        "aaa"
       ],
-      "age_hours": 11.8,
+      "age_hours": 2.0,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "remaster confirming warn matrix alundra",
+      "related": [
+        {
+          "headline": "Avengers: Doomsday’s Focus On Steve Rogers May Have Had The Unintended Side Effect Of Turning Fans Against Him",
+          "shared_terms": [
+            "against"
+          ]
+        },
+        {
+          "headline": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+          "shared_terms": [
+            "involved"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+          "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+          "published": "2026-12-22T10:35:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ending-explains-gta-influences-interview-rockstar",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+      "topics": [
+        "aaa",
+        "storie"
+      ],
+      "age_hours": 1.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "rockstar interview explains influences ending",
+      "related": [
+        {
+          "headline": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
+          "shared_terms": [
+            "ending"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+          "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+          "published": "2026-12-22T10:48:29+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actual-brother-card-christmas-escalated-fan",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+      "topics": [
+        "steam",
+        "feel_good"
+      ],
+      "age_hours": 0.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -456,217 +583,174 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "ps1 original classics mention effort",
-      "related": [
-        {
-          "headline": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-          "shared_terms": [
-            "creators"
-          ]
-        },
-        {
-          "headline": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-          "shared_terms": [
-            "without"
-          ]
-        },
-        {
-          "headline": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
-          "shared_terms": [
-            "show"
-          ]
-        }
-      ],
+      "youtube_query": "valve actual escalated present brother",
+      "related": [],
       "articles": [
         {
           "source": "PC Gamer",
-          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-          "published": "2026-12-21T01:05:14+00:00"
+          "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+          "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
+          "published": "2026-12-22T11:47:35+00:00"
         }
       ]
     },
     {
-      "story_id": "dev-indie-interactive-label-latest-launch",
-      "score": 31.2,
+      "story_id": "adds-aggiunge-cross-divinity-feature-gen",
+      "score": 32.7,
       "already_proposed": false,
-      "headline": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "headline": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
       "topics": [
-        "indie"
-      ],
-      "age_hours": 2.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GamesIndustry"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "label ready publishing void not",
-      "related": [
-        {
-          "headline": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-          "shared_terms": [
-            "starting"
-          ]
-        },
-        {
-          "headline": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-          "shared_terms": [
-            "indie"
-          ]
-        },
-        {
-          "headline": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
-          "shared_terms": [
-            "latest"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "GamesIndustry",
-          "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-          "published": "2026-12-21T10:10:40+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "30th-anniversary-calibur-die-erupt-fans",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-      "topics": [
+        "nintendo",
         "feel_good"
       ],
-      "age_hours": 2.5,
+      "age_hours": 11.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.02,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
-      "coverage_it": [],
+      "coverage_it": [
+        "SpazioGames"
+      ],
       "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
+        "video_count": 5,
+        "median_views": 26,
+        "top_views": 963,
+        "top_title": "Divinity: Original Sin 2 gets cross-gen multiplayer. #originalsin2 #gamingnews  #larianstudios"
       },
-      "youtube_query": "erupt message sends legend hopes",
+      "youtube_query": "divinity sin original multiplayer cross",
       "related": [
         {
-          "headline": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+          "headline": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
           "shared_terms": [
-            "fans"
+            "feature"
           ]
         },
         {
-          "headline": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+          "headline": "Wolverine PS5 Adds a Shirtless Logan for Thirsty Players",
           "shared_terms": [
-            "30th",
-            "anniversary"
+            "adds"
           ]
         },
         {
-          "headline": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+          "headline": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
           "shared_terms": [
-            "spin"
+            "surprise"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-          "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-          "published": "2026-12-21T10:18:30+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "december-hugely-including-positive-reviews-today",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 1.9,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "today positive hugely reviews december",
-      "related": [
-        {
-          "headline": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
-          "shared_terms": [
-            "including"
-          ]
+          "source": "Nintendo Life",
+          "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+          "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+          "published": "2026-12-22T00:55:00+00:00"
         },
         {
-          "headline": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
-          "shared_terms": [
-            "december"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Pure Xbox",
-          "title": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
-          "url": "https://www.purexbox.com/news/2026/12/two-new-xbox-games-are-out-today-including-one-with-hugely-positive-reviews-december-21",
-          "published": "2026-12-21T11:00:00+00:00"
+          "source": "SpazioGames",
+          "title": "Divinity: Original Sin 2 aggiunge una feature tra Switch e Switch 2",
+          "url": "https://www.spaziogames.it/notizie/divinity-original-sin-2-aggiunge-il-crossplay-tra-switch-e-switch-2",
+          "published": "2026-12-22T11:55:00+00:00"
         }
       ]
     },
     {
-      "story_id": "alien-gnarliest-hbo-max-officially-sequel",
-      "score": 31.2,
+      "story_id": "capcom-cup-diana-noodle-officially-outfit",
+      "score": 32.2,
       "already_proposed": false,
-      "headline": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+      "headline": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
       "topics": [
         "aaa"
       ],
-      "age_hours": 1.8,
+      "age_hours": 10.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 160,
+        "top_views": 164,
+        "top_title": "PRAGMATA x CUP NOODLES Collaboration Outfits Revealed! 🍜🚀"
+      },
+      "youtube_query": "outfit noodle pragmata cup diana",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+          "published": "2026-12-22T02:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avatar-character-crossplay-dlc-fighting-legends",
+      "score": 31.6,
+      "already_proposed": false,
+      "headline": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 22,
+        "top_views": 2069,
+        "top_title": "Avatar Legends On Switch 2 Finally Gets CROSSPLAY In HUGE Update"
+      },
+      "youtube_query": "character crossplay patch avatar legends",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+          "published": "2026-12-22T01:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "christmas-episode-later-masterpiece-mystery-sci",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 10.6,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -687,54 +771,34 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "gnarliest hbo officially sequel max",
-      "related": [],
+      "youtube_query": "mystery sci unexpected episode masterpiece",
+      "related": [
+        {
+          "headline": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+          "shared_terms": [
+            "unexpected"
+          ]
+        },
+        {
+          "headline": "James McAvoy’s 3-Episode Dune Sequel Is a Stealth Sci-Fi Masterpiece",
+          "shared_terms": [
+            "episode",
+            "masterpiece"
+          ]
+        },
+        {
+          "headline": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
+          "shared_terms": [
+            "later"
+          ]
+        }
+      ],
       "articles": [
         {
           "source": "Polygon",
-          "title": "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
-          "url": "https://www.polygon.com/alien-romulus-streaming-hbo-max-gnarly-sci-fi/",
-          "published": "2026-12-21T11:01:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "360-bioshock-infinite-ps3-xbox",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "BioShock Infinite Xbox 360/PS3 Review",
-      "topics": [
-        "xbox"
-      ],
-      "age_hours": 1.7,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "ps3 infinite 360 bioshock xbox",
-      "related": [],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "BioShock Infinite Xbox 360/PS3 Review",
-          "url": "https://www.ign.com/articles/bioshock-infinite-xbox-360ps3-review",
-          "published": "2026-12-21T11:09:59+00:00"
+          "title": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+          "url": "https://www.polygon.com/lost-the-constant-christmas-episode/",
+          "published": "2026-12-22T02:00:18+00:00"
         }
       ]
     }
