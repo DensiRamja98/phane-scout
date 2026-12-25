@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-24T12:18:10.668065+00:00",
+  "generated_at": "2026-12-25T12:03:20.676736+00:00",
   "lookback_hours": 30,
   "feed_failures": [
+    {
+      "source": "Everyeye",
+      "error": "<unknown>:2:1326: not well-formed (invalid token)"
+    },
     {
       "source": "Gamesurf",
       "error": "<unknown>:2:0: syntax error"
@@ -10,571 +14,76 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "delisted-disappears-eshop-incredibles-lego-middle",
-      "score": 46.0,
+      "story_id": "christmas-editorial-feature-friends-happy-holidays",
+      "score": 40.5,
       "already_proposed": false,
-      "headline": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "headline": "Merry Christmas from VGC!",
       "topics": [
         "nintendo",
-        "steam",
-        "industria"
+        "xbox"
       ],
-      "age_hours": 12.3,
+      "age_hours": 23.6,
       "signals": {
-        "coverage": 0.5,
-        "velocity": 1.0,
-        "it_gap": 0.5,
-        "yt_demand": 0.0,
+        "coverage": 0.67,
+        "velocity": 0.75,
+        "it_gap": 0.67,
+        "yt_demand": 0.03,
         "yt_room": 0.0,
-        "topic": 1.0,
-        "freshness": 0.98,
+        "topic": 0.67,
+        "freshness": 0.35,
         "weak_format": false
       },
       "coverage_en": [
         "Nintendo Life",
-        "PC Gamer",
-        "Push Square"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "incredibles lego delisted sale middle",
-      "related": [],
-      "articles": [
-        {
-          "source": "PC Gamer",
-          "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-          "published": "2026-12-23T23:59:30+00:00"
-        },
-        {
-          "source": "Push Square",
-          "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-          "published": "2026-12-24T00:00:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "LEGO The Incredibles Disappears From The Switch eShop",
-          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
-          "published": "2026-12-24T04:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "breaking-christmas-deadlock-destroy-items-moba",
-      "score": 39.7,
-      "already_proposed": false,
-      "headline": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
-      "topics": [
-        "steam",
-        "feel_good"
-      ],
-      "age_hours": 12.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.05,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.96,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku",
-        "PC Gamer"
+        "Pure Xbox",
+        "Push Square",
+        "VGC"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 1,
-        "median_views": 278,
-        "top_views": 278,
-        "top_title": "Deadlock Gets 67 Christmas Items That Destroyed Ranked Mode"
+        "median_views": 66,
+        "top_views": 66,
+        "top_title": "hi im naeole, and I wanna win a regional"
       },
-      "youtube_query": "items valve deadlock themed destroy",
-      "related": [
-        {
-          "headline": "HBO's Harry Potter Series Quietly Faces a New Kind of Pushback",
-          "shared_terms": [
-            "ranked"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
-          "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
-          "published": "2026-12-23T23:30:52+00:00"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Valve is terrorising its own MOBA with game-breaking items",
-          "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-          "published": "2026-12-24T10:39:11+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "ban-battle-buck-consequences-epic-faces",
-      "score": 36.7,
-      "already_proposed": false,
-      "headline": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-      "topics": [
-        "industria"
-      ],
-      "age_hours": 13.8,
-      "signals": {
-        "coverage": 0.33,
-        "velocity": 1.0,
-        "it_gap": 0.33,
-        "yt_demand": 0.04,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.9,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer",
-        "Kotaku"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 9,
-        "median_views": 197,
-        "top_views": 1420,
-        "top_title": "Épic Games Dando 2000 V-Bucks + De Refund FTC Clain FORTNITE no capítulo8 INFINITO"
-      },
-      "youtube_query": "fortnite epic players use ftc",
-      "related": [
-        {
-          "headline": "HBO's Harry Potter Series Quietly Faces a New Kind of Pushback",
-          "shared_terms": [
-            "faces"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-          "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-          "published": "2026-12-23T22:30:16+00:00"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-          "published": "2026-12-24T09:55:40+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "abyss-brand-conversione-crimson-desert-lavorando",
-      "score": 36.3,
-      "already_proposed": false,
-      "headline": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 2.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.25,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer"
-      ],
-      "coverage_it": [
-        "Multiplayer"
-      ],
-      "youtube": {
-        "video_count": 10,
-        "median_views": 6060,
-        "top_views": 90433,
-        "top_title": "Yes, this is all the same game #crimsondesert"
-      },
-      "youtube_query": "desert mmo abyss pearl crimson",
+      "youtube_query": "merry christmas happy holidays vgc",
       "related": [],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-          "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-          "published": "2026-12-24T10:00:50+00:00"
+          "source": "VGC",
+          "title": "Merry Christmas from VGC!",
+          "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
+          "published": "2026-12-24T12:24:52+00:00"
         },
-        {
-          "source": "Multiplayer",
-          "title": "Pearl Abyss sta lavorando alla conversione di Crimson Desert per Nintendo Switch 2 e a un nuovo MMO",
-          "url": "https://multiplayer.it/notizie/pearl-abyss-sta-lavorando-alla-conversione-di-crimson-desert-per-nintendo-switch-2-e-a-un-nuovo-mmo.html",
-          "published": "2026-12-24T11:00:53+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "activision-against-call-competition-duty-shares",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
-      "topics": [
-        "xbox",
-        "aaa"
-      ],
-      "age_hours": 1.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "against struggles tough competition statement",
-      "related": [
-        {
-          "headline": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-          "shared_terms": [
-            "activision"
-          ]
-        }
-      ],
-      "articles": [
         {
           "source": "Nintendo Life",
-          "title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
-          "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-          "published": "2026-12-24T10:45:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-delisted-final-month-xbox",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
-      "topics": [
-        "xbox",
-        "industria"
-      ],
-      "age_hours": 1.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Pure Xbox"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "month delisted final xbox 2026",
-      "related": [],
-      "articles": [
+          "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+          "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+          "published": "2026-12-25T09:00:00+00:00"
+        },
         {
           "source": "Pure Xbox",
-          "title": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
-          "url": "https://www.purexbox.com/news/2026/12/12-xbox-games-are-now-getting-delisted-in-the-final-month-of-2026",
-          "published": "2026-12-24T11:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "activision-call-delivered-duty-failing-franchise",
-      "score": 32.1,
-      "already_proposed": false,
-      "headline": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-      "topics": [
-        "xbox",
-        "aaa"
-      ],
-      "age_hours": 13.0,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.11,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 0.94,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [
-        "SpazioGames"
-      ],
-      "youtube": {
-        "video_count": 5,
-        "median_views": 10,
-        "top_views": 33,
-        "top_title": "Did I Just Get a Bouncing Betty by Drone?! 😭 | Hardcore S&D"
-      },
-      "youtube_query": "modern warfare call duty delivered",
-      "related": [
-        {
-          "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
-          "shared_terms": [
-            "activision"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-          "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-          "published": "2026-12-23T23:15:34+00:00"
+          "title": "Merry Christmas And Happy Holidays From Your Friends At Pure Xbox!",
+          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox",
+          "published": "2026-12-25T09:00:00+00:00"
         },
         {
-          "source": "SpazioGames",
-          "title": "Modern Warfare 4 ha rilanciato Call of Duty?",
-          "url": "https://www.spaziogames.it/notizie/modern-warfare-4-fa-crescere-call-of-duty-dice-activision",
-          "published": "2026-12-24T08:57:00+00:00"
+          "source": "Push Square",
+          "title": "Feature: We Wish You a Very Merry Christmas",
+          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "published": "2026-12-25T12:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "doesn-forza-gta-horizons-important-ways",
-      "score": 31.8,
-      "already_proposed": false,
-      "headline": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 13.5,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.05,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 0.92,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "IGN"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 2,
-        "median_views": 263,
-        "top_views": 263,
-        "top_title": "GTA 6 desafía a Forza"
-      },
-      "youtube_query": "ways important horizons doesn forza",
-      "related": [
-        {
-          "headline": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
-          "shared_terms": [
-            "doesn"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "IGN",
-          "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-          "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-          "published": "2026-12-23T22:49:53+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "nordic-releasing-spongebob-squarepants-switch-thq",
+      "story_id": "fantasy-harry-magical-masterpieces-potter-shame",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
+      "headline": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
       "topics": [
-        "nintendo"
+        "feel_good"
       ],
-      "age_hours": 11.4,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "thq nordic squarepants spongebob releasing",
-      "related": [
-        {
-          "headline": "Five Xbox Games Are Releasing Today, Including The XCOM-Inspired 'Warhounds' (December 23)",
-          "shared_terms": [
-            "releasing"
-          ]
-        },
-        {
-          "headline": "SpongeBob potrebbe tornare su Nintendo Switch 2 con due giochi nel 2027",
-          "shared_terms": [
-            "spongebob"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
-          "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
-          "published": "2026-12-24T00:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "definitely-demons-end-found-head-king",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
-      "topics": [
-        "easter_egg"
-      ],
-      "age_hours": 11.3,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Kotaku"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "definitely head times wind demons",
-      "related": [],
-      "articles": [
-        {
-          "source": "Kotaku",
-          "title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
-          "url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
-          "published": "2026-12-24T00:58:38+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-guide-icons-limited-nintendo-online",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 9.4,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "switch nintendo return icons limited",
-      "related": [
-        {
-          "headline": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
-          "shared_terms": [
-            "yourself"
-          ]
-        },
-        {
-          "headline": "Steam Officially Makes 10/10 RPG 90% Off For A Limited Time",
-          "shared_terms": [
-            "limited"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
-          "published": "2026-12-24T02:55:00+00:00"
-        },
-        {
-          "source": "Nintendo Life",
-          "title": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First",
-          "url": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
-          "published": "2026-12-24T04:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "limited-officially-rpg-steam",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "Steam Officially Makes 10/10 RPG 90% Off For A Limited Time",
-      "topics": [
-        "steam"
-      ],
-      "age_hours": 3.3,
+      "age_hours": 11.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -595,39 +104,26 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "officially rpg limited steam",
-      "related": [
-        {
-          "headline": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-          "shared_terms": [
-            "limited"
-          ]
-        },
-        {
-          "headline": "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
-          "shared_terms": [
-            "officially"
-          ]
-        }
-      ],
+      "youtube_query": "magical potter shame harry masterpieces",
+      "related": [],
       "articles": [
         {
           "source": "Polygon",
-          "title": "Steam Officially Makes 10/10 RPG 90% Off For A Limited Time",
-          "url": "https://www.polygon.com/disco-elysium-final-cut-steam-winter-sale/",
-          "published": "2026-12-24T09:00:17+00:00"
+          "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+          "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+          "published": "2026-12-25T01:00:17+00:00"
         }
       ]
     },
     {
-      "story_id": "acquire-development-nintendo-strengthen-subsidiary",
+      "story_id": "card-chaotix-christmas-clamour-edition-holiday",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+      "headline": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
       "topics": [
         "nintendo"
       ],
-      "age_hours": 2.8,
+      "age_hours": 1.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -648,40 +144,122 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "strengthen acquire subsidiary development nintendo",
+      "youtube_query": "card edition life knuckles oomph",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+          "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+          "published": "2026-12-25T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "corruption-exile-faction-foes-karui-mass",
+      "score": 29.9,
+      "already_proposed": false,
+      "headline": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "topics": [],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 477,
+        "top_views": 477,
+        "top_title": "Path of Exile 2 Karui Faction Set to Unleash Weapon of Mass Corruption"
+      },
+      "youtube_query": "set saturday faction foes corruption",
       "related": [
         {
-          "headline": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+          "headline": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
           "shared_terms": [
-            "development"
+            "exile",
+            "path"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Nintendo Life",
-          "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-          "published": "2026-12-24T09:30:00+00:00"
+          "source": "PC Gamer",
+          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "published": "2026-12-24T22:17:16+00:00"
         }
       ]
     },
     {
-      "story_id": "changed-dialogue-emblem-fire-fortune-line",
-      "score": 31.2,
+      "story_id": "alternative-bloodborne-happening-month-officially-releases",
+      "score": 29.0,
       "already_proposed": false,
-      "headline": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 2.3,
+      "headline": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+      "topics": [],
+      "age_hours": 10.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.33,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "bloodborne happening releases officially alternative",
+      "related": [
+        {
+          "headline": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
+          "shared_terms": [
+            "month"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+          "url": "https://www.polygon.com/prison-of-husks-fyi/",
+          "published": "2026-12-25T02:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "festive-ignore-interesting-period-simply-too",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "topics": [],
+      "age_hours": 4.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
         "freshness": 1.0,
         "weak_format": false
       },
@@ -695,59 +273,406 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "emblem changed single fortune weave",
-      "related": [
-        {
-          "headline": "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire",
-          "shared_terms": [
-            "fire"
-          ]
-        }
-      ],
+      "youtube_query": "ignore simply interesting period festive",
+      "related": [],
       "articles": [
         {
           "source": "Eurogamer",
-          "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-          "published": "2026-12-24T10:00:00+00:00"
+          "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+          "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+          "published": "2026-12-25T08:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "launch-lego-racers-since-tracks-years",
-      "score": 29.1,
+      "story_id": "capture-charles-christmas-classic-comics-peanuts",
+      "score": 29.0,
       "already_proposed": false,
-      "headline": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+      "headline": "7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition",
       "topics": [],
-      "age_hours": 10.7,
+      "age_hours": 3.0,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.01,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.0,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "IGN"
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "comics sweetest schulz classic peanuts",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition",
+          "url": "https://www.polygon.com/peanuts-first-christmas-comic-charles-schulz/",
+          "published": "2026-12-25T09:01:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "men-movies-twilight-underrated",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Twilight might be the most underrated X-Men movies",
+      "topics": [],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "men underrated movies twilight",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Twilight might be the most underrated X-Men movies",
+          "url": "https://www.polygon.com/defense-of-twilight-x-men-vampires/",
+          "published": "2026-12-25T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "episode-hook-miniseries-near-perfect-sci",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+      "topics": [],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "episode sci near hook miniseries",
+      "related": [
+        {
+          "headline": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+          "shared_terms": [
+            "perfect"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+          "url": "https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/",
+          "published": "2026-12-25T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-christmas-cracker-rps",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "The first RPS Christmas Cracker 2026",
+      "topics": [],
+      "age_hours": 2.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "cracker rps christmas 2026",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The first RPS Christmas Cracker 2026",
+          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+          "published": "2026-12-25T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-cards-characters-doomsday-magic-perfect",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+      "topics": [],
+      "age_hours": 1.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "characters magic avengers cards doomsday",
+      "related": [
+        {
+          "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+          "shared_terms": [
+            "perfect"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+          "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
+          "published": "2026-12-25T11:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-awards-blade-hardware-laptop-razer",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "topics": [],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "blade hardware laptop awards razer",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+          "published": "2026-12-25T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-everything-loved-remakes-remasters-video",
+      "score": 26.8,
+      "already_proposed": false,
+      "headline": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 17.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.72,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 26,
+        "top_views": 26,
+        "top_title": "CLAY - If Love Was Enough (Official Lyric Video)"
+      },
+      "youtube_query": "video 2026 loved wasn everything",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+          "url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+          "published": "2026-12-24T19:00:08+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "13 Best Video Game Remakes and Remasters of 2026",
+          "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
+          "published": "2026-12-25T12:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "activision-call-coy-declining-duty-issues",
+      "score": 19.5,
+      "already_proposed": false,
+      "headline": "Activision Issues Official Statement In Response To Modern Warfare 4 Sales Report",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 23.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.36,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 365,
+        "top_views": 1606,
+        "top_title": "🔴 LIVE: THE TRUTH ABOUT ACTIVISION'S MODERN WARFARE 4 SALES STATEMENT"
+      },
+      "youtube_query": "sales activision warfare modern official",
+      "related": [
+        {
+          "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+          "shared_terms": [
+            "statement"
+          ]
+        },
+        {
+          "headline": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+          "shared_terms": [
+            "response"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Activision Issues Official Statement In Response To Modern Warfare 4 Sales Report",
+          "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report",
+          "published": "2026-12-24T12:30:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+          "published": "2026-12-24T13:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-attacks-claim-close-draws-gen",
+      "score": 15.2,
+      "already_proposed": false,
+      "headline": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "topics": [
+        "steam",
+        "indie",
+        "industria"
+      ],
+      "age_hours": 23.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.37,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
       ],
       "coverage_it": [],
       "youtube": {
         "video_count": 1,
-        "median_views": 4,
-        "top_views": 4,
-        "top_title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks"
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "launch tracks racers since lego",
+      "youtube_query": "gen claim including victims draws",
       "related": [],
       "articles": [
         {
-          "source": "IGN",
-          "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
-          "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-          "published": "2026-12-24T01:35:01+00:00"
+          "source": "Eurogamer",
+          "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+          "published": "2026-12-24T12:40:10+00:00"
         }
       ]
     }

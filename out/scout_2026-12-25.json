@@ -1,0 +1,680 @@
+{
+  "generated_at": "2026-12-25T12:03:20.676736+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Everyeye",
+      "error": "<unknown>:2:1326: not well-formed (invalid token)"
+    },
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "christmas-editorial-feature-friends-happy-holidays",
+      "score": 40.5,
+      "already_proposed": false,
+      "headline": "Merry Christmas from VGC!",
+      "topics": [
+        "nintendo",
+        "xbox"
+      ],
+      "age_hours": 23.6,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.75,
+        "it_gap": 0.67,
+        "yt_demand": 0.03,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.35,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Pure Xbox",
+        "Push Square",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 66,
+        "top_views": 66,
+        "top_title": "hi im naeole, and I wanna win a regional"
+      },
+      "youtube_query": "merry christmas happy holidays vgc",
+      "related": [],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Merry Christmas from VGC!",
+          "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
+          "published": "2026-12-24T12:24:52+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+          "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+          "published": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Merry Christmas And Happy Holidays From Your Friends At Pure Xbox!",
+          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox",
+          "published": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Feature: We Wish You a Very Merry Christmas",
+          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "published": "2026-12-25T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "fantasy-harry-magical-masterpieces-potter-shame",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "magical potter shame harry masterpieces",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+          "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+          "published": "2026-12-25T01:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "card-chaotix-christmas-clamour-edition-holiday",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 1.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "card edition life knuckles oomph",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+          "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+          "published": "2026-12-25T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "corruption-exile-faction-foes-karui-mass",
+      "score": 29.9,
+      "already_proposed": false,
+      "headline": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "topics": [],
+      "age_hours": 13.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.07,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.9,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 477,
+        "top_views": 477,
+        "top_title": "Path of Exile 2 Karui Faction Set to Unleash Weapon of Mass Corruption"
+      },
+      "youtube_query": "set saturday faction foes corruption",
+      "related": [
+        {
+          "headline": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+          "shared_terms": [
+            "exile",
+            "path"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "published": "2026-12-24T22:17:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "alternative-bloodborne-happening-month-officially-releases",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+      "topics": [],
+      "age_hours": 10.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "bloodborne happening releases officially alternative",
+      "related": [
+        {
+          "headline": "12 Xbox Games Are Now Getting Delisted In The Final Month Of 2026",
+          "shared_terms": [
+            "month"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+          "url": "https://www.polygon.com/prison-of-husks-fyi/",
+          "published": "2026-12-25T02:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "festive-ignore-interesting-period-simply-too",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "topics": [],
+      "age_hours": 4.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ignore simply interesting period festive",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+          "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+          "published": "2026-12-25T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "capture-charles-christmas-classic-comics-peanuts",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition",
+      "topics": [],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "comics sweetest schulz classic peanuts",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "7 Classic ‘Peanuts’ Comics That Capture Charles Schulz’s Sweetest Christmas Tradition",
+          "url": "https://www.polygon.com/peanuts-first-christmas-comic-charles-schulz/",
+          "published": "2026-12-25T09:01:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "men-movies-twilight-underrated",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Twilight might be the most underrated X-Men movies",
+      "topics": [],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "men underrated movies twilight",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Twilight might be the most underrated X-Men movies",
+          "url": "https://www.polygon.com/defense-of-twilight-x-men-vampires/",
+          "published": "2026-12-25T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "episode-hook-miniseries-near-perfect-sci",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+      "topics": [],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "episode sci near hook miniseries",
+      "related": [
+        {
+          "headline": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+          "shared_terms": [
+            "perfect"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+          "url": "https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/",
+          "published": "2026-12-25T09:04:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-christmas-cracker-rps",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "The first RPS Christmas Cracker 2026",
+      "topics": [],
+      "age_hours": 2.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "cracker rps christmas 2026",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The first RPS Christmas Cracker 2026",
+          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+          "published": "2026-12-25T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-cards-characters-doomsday-magic-perfect",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+      "topics": [],
+      "age_hours": 1.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "characters magic avengers cards doomsday",
+      "related": [
+        {
+          "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+          "shared_terms": [
+            "perfect"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+          "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
+          "published": "2026-12-25T11:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-awards-blade-hardware-laptop-razer",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "topics": [],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "blade hardware laptop awards razer",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+          "published": "2026-12-25T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-everything-loved-remakes-remasters-video",
+      "score": 26.8,
+      "already_proposed": false,
+      "headline": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 17.1,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.5,
+        "it_gap": 0.33,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.72,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 26,
+        "top_views": 26,
+        "top_title": "CLAY - If Love Was Enough (Official Lyric Video)"
+      },
+      "youtube_query": "video 2026 loved wasn everything",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+          "url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+          "published": "2026-12-24T19:00:08+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "13 Best Video Game Remakes and Remasters of 2026",
+          "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
+          "published": "2026-12-25T12:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "activision-call-coy-declining-duty-issues",
+      "score": 19.5,
+      "already_proposed": false,
+      "headline": "Activision Issues Official Statement In Response To Modern Warfare 4 Sales Report",
+      "topics": [
+        "xbox",
+        "aaa"
+      ],
+      "age_hours": 23.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.0,
+        "it_gap": 0.33,
+        "yt_demand": 0.06,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.36,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 365,
+        "top_views": 1606,
+        "top_title": "🔴 LIVE: THE TRUTH ABOUT ACTIVISION'S MODERN WARFARE 4 SALES STATEMENT"
+      },
+      "youtube_query": "sales activision warfare modern official",
+      "related": [
+        {
+          "headline": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+          "shared_terms": [
+            "statement"
+          ]
+        },
+        {
+          "headline": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+          "shared_terms": [
+            "response"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Activision Issues Official Statement In Response To Modern Warfare 4 Sales Report",
+          "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report",
+          "published": "2026-12-24T12:30:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+          "published": "2026-12-24T13:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-attacks-claim-close-draws-gen",
+      "score": 15.2,
+      "already_proposed": false,
+      "headline": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "topics": [
+        "steam",
+        "indie",
+        "industria"
+      ],
+      "age_hours": 23.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.37,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "gen claim including victims draws",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+          "published": "2026-12-24T12:40:10+00:00"
+        }
+      ]
+    }
+  ]
+}
