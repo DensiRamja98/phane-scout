@@ -1,0 +1,691 @@
+{
+  "generated_at": "2026-12-26T11:35:05.033040+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "action-bruce-classic-cult-disappear-sci",
+      "score": 48.7,
+      "already_proposed": false,
+      "headline": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+      "topics": [],
+      "age_hours": 10.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.28,
+        "yt_room": 1.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 7619,
+        "top_views": 7619,
+        "top_title": "The Fifth Element: 4 Hollywood Legends in One Picture!#TheFifthElement  #HollywoodLegends"
+      },
+      "youtube_query": "action cult bruce willis sci",
+      "related": [
+        {
+          "headline": "10 Classic Books That Are Page-Turners From Start to Finish",
+          "shared_terms": [
+            "classic"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+          "url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+          "published": "2026-12-26T01:35:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "christmas-steam-upcoming-wishlist",
+      "score": 32.3,
+      "already_proposed": false,
+      "headline": "6 Upcoming Steam Games to Wishlist After Christmas",
+      "topics": [
+        "steam"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 188,
+        "top_views": 2178,
+        "top_title": "My dog's Christmas wish is a little weird...  #birdello #helpmemakethismakesense #indiedev"
+      },
+      "youtube_query": "wishlist steam upcoming christmas",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "6 Upcoming Steam Games to Wishlist After Christmas",
+          "url": "https://www.polygon.com/wishlister-dec-25/",
+          "published": "2026-12-26T00:30:16+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "forest-hearing-kokiri-legend-live-ocarina",
+      "score": 32.2,
+      "already_proposed": false,
+      "headline": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 1.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 154,
+        "top_views": 154,
+        "top_title": "IM SO SORRY SARIA #legendofzeldaocarinaoftime #live #shorts #switch2"
+      },
+      "youtube_query": "forest kokiri live saria zelda",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+          "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+          "published": "2026-12-26T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "avengers-doomsday-king-rune-secret-set",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 2.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "stage secret doomsday rune wars",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+          "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+          "published": "2026-12-26T09:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-age-dragon-fantasy-rpgs-waiting",
+      "score": 30.7,
+      "already_proposed": false,
+      "headline": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 13.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.94,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "waiting age rpgs fantasy dragon",
+      "related": [
+        {
+          "headline": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+          "shared_terms": [
+            "rpgs"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+          "url": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
+          "published": "2026-12-25T22:30:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "life-open-people-rpgs-schedules-world",
+      "score": 29.1,
+      "already_proposed": false,
+      "headline": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+      "topics": [],
+      "age_hours": 10.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "Open-World RPGs That Actually Fit Into a Busy Schedule"
+      },
+      "youtube_query": "schedules people rpgs open world",
+      "related": [
+        {
+          "headline": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+          "shared_terms": [
+            "rpgs"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
+          "url": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+          "published": "2026-12-26T01:01:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "books-classic-finish-page-start-turners",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "topics": [],
+      "age_hours": 0.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "page finish turners start books",
+      "related": [
+        {
+          "headline": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+          "shared_terms": [
+            "classic"
+          ]
+        },
+        {
+          "headline": "Brandon Sanderson’s 10 Best Books, Ranked",
+          "shared_terms": [
+            "books"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "10 Classic Books That Are Page-Turners From Start to Finish",
+          "url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+          "published": "2026-12-26T10:57:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "franchise-john-keanu-movie-official-reeves",
+      "score": 28.9,
+      "already_proposed": false,
+      "headline": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+      "topics": [],
+      "age_hours": 12.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sets reeves movie official return",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+          "url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+          "published": "2026-12-25T23:30:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-art-based-countdown-direction-discounted",
+      "score": 22.5,
+      "already_proposed": false,
+      "headline": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes",
+      "topics": [
+        "playstation",
+        "xbox"
+      ],
+      "age_hours": 22.6,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.25,
+        "it_gap": 0.33,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.41,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 6,
+        "top_views": 6,
+        "top_title": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes"
+      },
+      "youtube_query": "2026 year top feature xbox",
+      "related": [
+        {
+          "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+          "shared_terms": [
+            "pure"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes",
+          "url": "https://www.purexbox.com/features/pure-xbox-game-of-the-year-2026-the-top-10-based-on-your-votes",
+          "published": "2026-12-25T13:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Feature: 25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026",
+          "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
+          "published": "2026-12-25T15:30:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Game of the Year: Best PS5 Art Direction of 2026",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+          "published": "2026-12-25T20:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
+          "published": "2026-12-26T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-boxing-day-deals",
+      "score": 20.9,
+      "already_proposed": false,
+      "headline": "Boxing Day PC gaming deals 2026",
+      "topics": [
+        "pc_gaming"
+      ],
+      "age_hours": 15.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.26,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.8,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 6733,
+        "top_views": 143208,
+        "top_title": "คริสต์มาสนี้มาแกะกล่องดีลแรงจัดเต็ม 𝙏𝙃𝙀 𝙂𝙍𝙀𝘼𝙏 𝘽𝙊𝙓𝙄𝙉𝙂 𝘿𝘼𝙔  🎁4 วันเท่านั้น! ตั้งแต่ 24-27 ธ.ค. 69 นี้"
+      },
+      "youtube_query": "deals day boxing 2026",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Boxing Day PC gaming deals 2026",
+          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+          "published": "2026-12-25T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "anyone-care-dlss-genuine-question",
+      "score": 13.3,
+      "already_proposed": false,
+      "headline": "Genuine question: does anyone really care about DLSS 5 now?",
+      "topics": [
+        "pc_gaming"
+      ],
+      "age_hours": 17.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.69,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "anyone dlss care genuine question",
+      "related": [],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Genuine question: does anyone really care about DLSS 5 now?",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+          "published": "2026-12-25T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "between-contest-eggers-engaging-grotesqueries-robert",
+      "score": 12.6,
+      "already_proposed": false,
+      "headline": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+      "topics": [],
+      "age_hours": 14.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.87,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "uncompromising werwulf engaging between robert",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+          "url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+          "published": "2026-12-25T21:17:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-bonus-box-christmas-cracker-julian",
+      "score": 12.4,
+      "already_proposed": false,
+      "headline": "The first RPS Christmas Cracker 2026",
+      "topics": [],
+      "age_hours": 25.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 0.33,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.25,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "rps 2026 cracker christmas selection",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The first RPS Christmas Cracker 2026",
+          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+          "published": "2026-12-25T10:00:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+          "published": "2026-12-25T16:00:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The second RPS Christmas Cracker 2026",
+          "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+          "published": "2026-12-26T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "weekend",
+      "score": 46.8,
+      "already_proposed": true,
+      "headline": "What are we all playing this weekend?",
+      "topics": [],
+      "age_hours": 3.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "skipped": "query troppo generica per misurare la storia"
+      },
+      "youtube_query": "weekend",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "What are we all playing this weekend?",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+          "published": "2026-12-26T08:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "christmas-editorial-feature-friends-happy-holidays",
+      "score": 22.8,
+      "already_proposed": true,
+      "headline": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+      "topics": [
+        "nintendo",
+        "xbox"
+      ],
+      "age_hours": 26.6,
+      "signals": {
+        "coverage": 0.5,
+        "velocity": 0.0,
+        "it_gap": 0.5,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.19,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life",
+        "Pure Xbox",
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 140,
+        "top_views": 1245,
+        "top_title": "i am so sorry yo, anyway merry Christmas/happy holidays y'all! #alienstage#bluelock#bllk#bsd#edit"
+      },
+      "youtube_query": "merry christmas happy holidays editorial",
+      "related": [
+        {
+          "headline": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes",
+          "shared_terms": [
+            "pure"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers",
+          "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+          "published": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "Pure Xbox",
+          "title": "Merry Christmas And Happy Holidays From Your Friends At Pure Xbox!",
+          "url": "https://www.purexbox.com/news/2026/12/merry-christmas-and-happy-holidays-from-your-friends-at-pure-xbox",
+          "published": "2026-12-25T09:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Feature: We Wish You a Very Merry Christmas",
+          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "published": "2026-12-25T12:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
