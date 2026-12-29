@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:04:30.805921+00:00",
+  "generated_at": "2026-12-29T13:26:39.552720+00:00",
   "lookback_hours": 30,
   "feed_failures": [
     {
@@ -10,60 +10,347 @@
   "youtube_enabled": true,
   "candidates": [
     {
-      "story_id": "2026-arcade-archives-released-series-xbox",
-      "score": 34.5,
+      "story_id": "biggest-complaints-fans-fix-gta-patch",
+      "score": 33.5,
       "already_proposed": false,
-      "headline": "68 Arcade Archives Games Have Been Released For Xbox Series X|S In 2026",
+      "headline": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
       "topics": [
-        "xbox",
-        "storie"
+        "aaa",
+        "feel_good"
       ],
-      "age_hours": 1.6,
+      "age_hours": 0.2,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.04,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.67,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Pure Xbox"
+        "Push Square"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 4,
-        "median_views": 160,
-        "top_views": 184,
-        "top_title": "GAIAPOLIS voltou! O clássico da Konami de 1993 no Xbox Series"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "arcade archives released series xbox",
-      "related": [],
+      "youtube_query": "upcoming complaints fix patch fans",
+      "related": [
+        {
+          "headline": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
+          "shared_terms": [
+            "patch"
+          ]
+        }
+      ],
       "articles": [
         {
-          "source": "Pure Xbox",
-          "title": "68 Arcade Archives Games Have Been Released For Xbox Series X|S In 2026",
-          "url": "https://www.purexbox.com/news/2026/12/68-arcade-archives-games-have-been-released-for-xbox-series-xs-in-2026",
-          "published": "2026-12-28T12:30:00+00:00"
+          "source": "Push Square",
+          "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+          "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+          "published": "2026-12-29T13:15:00+00:00"
         }
       ]
     },
     {
-      "story_id": "christmas-development-freak-gameplay-leaks-pok-mon",
-      "score": 33.7,
+      "story_id": "actor-bobby-cal-delete-gta-mocap",
+      "score": 33.3,
       "already_proposed": false,
-      "headline": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "headline": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
       "topics": [
-        "pokemon",
-        "storie"
+        "aaa"
       ],
-      "age_hours": 1.7,
+      "age_hours": 3.1,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
+        "yt_demand": 0.08,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 649,
+        "top_views": 1011,
+        "top_title": "GTA 6 Actor Bobby Moynihan Told To Delete Mocap Selfie"
+      },
+      "youtube_query": "cal moynihan told mocap picture",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+          "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+          "published": "2026-12-29T10:18:43+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-alleges-boobie-character-dev-gta",
+      "score": 31.8,
+      "already_proposed": false,
+      "headline": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 234,
+        "top_views": 1236,
+        "top_title": "GTA 6: Actor Sues Rockstar Over Boobie Ike ⚖️"
+      },
+      "youtube_query": "likeness sues alleges character boobie",
+      "related": [
+        {
+          "headline": "Somehow, The Biggest Victim Of Character Assassination In Avengers: Doomsday Is Kate Bishop",
+          "shared_terms": [
+            "character"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+          "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+          "published": "2026-12-29T00:02:58+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-downloaded-japan-nintendo-reveals-switch",
+      "score": 31.7,
+      "already_proposed": false,
+      "headline": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 9.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 32,
+        "top_views": 44,
+        "top_title": "Pokemon Pokopia Tops Japan's 2026 Switch 2 Download Chart #Shorts"
+      },
+      "youtube_query": "downloaded japan reveals nintendo switch",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+          "published": "2026-12-29T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "art-card-download-eshop-includes-lenticular",
+      "score": 31.6,
+      "already_proposed": false,
+      "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 12.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.98,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 48,
+        "top_views": 48,
+        "top_title": "Metroid Ravenous Switch 2 eShop card has lenticular Samus art #shorts"
+      },
+      "youtube_query": "lenticular card eshop art ravenous",
+      "related": [
+        {
+          "headline": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+          "shared_terms": [
+            "includes"
+          ]
+        },
+        {
+          "headline": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+          "shared_terms": [
+            "metroid"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+          "published": "2026-12-29T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "early-exclusive-includes-launches-month-nintendo",
+      "score": 31.6,
+      "already_proposed": false,
+      "headline": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 13.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 180,
+        "top_views": 180,
+        "top_title": "Slime Rancher 2 Hits Switch 2 January 13 With an Exclusive Toy"
+      },
+      "youtube_query": "slime launches month rancher toy",
+      "related": [
+        {
+          "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+          "shared_terms": [
+            "early"
+          ]
+        },
+        {
+          "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+          "shared_terms": [
+            "includes"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+          "published": "2026-12-29T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "favourite-gta-moment-part-year",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "My favourite moment of the year was the worst part of GTA 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "part favourite moment year gta",
+      "related": [
+        {
+          "headline": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+          "shared_terms": [
+            "moment"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "My favourite moment of the year was the worst part of GTA 6",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+          "published": "2026-12-29T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-automata-chronicles-content-contenuti-fantasy",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 8.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.06,
         "yt_demand": 0.01,
         "yt_room": 0.0,
         "topic": 0.67,
@@ -71,148 +358,55 @@
         "weak_format": false
       },
       "coverage_en": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
-      "coverage_it": [],
+      "coverage_it": [
+        "Multiplayer",
+        "SpazioGames"
+      ],
       "youtube": {
         "video_count": 3,
         "median_views": 8,
-        "top_views": 19,
-        "top_title": "Pokémon Winds and Waves: Development \"Going Strong\" Amid Alleged Leaks"
+        "top_views": 27,
+        "top_title": "Final Fantasy Tactics Ivalice Chronicles gets new content in 2027 #shorts"
       },
-      "youtube_query": "freak winds strong leaks waves",
+      "youtube_query": "tactics final fantasy 2027 ivalice",
       "related": [],
       "articles": [
         {
-          "source": "Eurogamer",
-          "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-          "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-          "published": "2026-12-28T12:20:10+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "boxes-corrected-fans-playstation-policy-ps5",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "topics": [
-        "playstation",
-        "feel_good"
-      ],
-      "age_hours": 1.2,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "corrected returns throw tells boxes",
-      "related": [
-        {
-          "headline": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
-          "shared_terms": [
-            "fans"
-          ]
+          "source": "Nintendo Life",
+          "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+          "published": "2026-12-29T05:00:00+00:00"
         },
         {
-          "headline": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
-          "shared_terms": [
-            "policy"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-          "published": "2026-12-28T12:51:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "ago-announced-ends-everyone-fantasy-final",
-      "score": 33.5,
-      "already_proposed": false,
-      "headline": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
-      "topics": [
-        "aaa",
-        "feel_good"
-      ],
-      "age_hours": 0.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.67,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "VGC"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "everyone ago invited ends story",
-      "related": [
-        {
-          "headline": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
-          "shared_terms": [
-            "finally"
-          ]
+          "source": "SpazioGames",
+          "title": "Final Fantasy Tactics e NieR: Automata, novità nel 2027",
+          "url": "https://www.spaziogames.it/notizie/square-enix-novita-per-final-fantasy-tactics-e-nier-automata-nel-2027",
+          "published": "2026-12-29T08:41:00+00:00"
         },
         {
-          "headline": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
-          "shared_terms": [
-            "years"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "VGC",
-          "title": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
-          "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-          "published": "2026-12-28T14:00:30+00:00"
+          "source": "Multiplayer",
+          "title": "Final Fantasy Tactics - The Ivalice Chronicles riceverà nuovi contenuti nel 2027",
+          "url": "https://multiplayer.it/notizie/final-fantasy-tactics-the-ivalice-chronicles-ricevera-nuovi-contenuti-nel-2027.html",
+          "published": "2026-12-29T10:10:50+00:00"
         }
       ]
     },
     {
-      "story_id": "allows-data-personal-policy-privacy-ps5",
-      "score": 32.3,
+      "story_id": "america-buy-europe-feature-january-massive",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
+      "headline": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
       "topics": [
         "playstation"
       ],
-      "age_hours": 0.1,
+      "age_hours": 2.9,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.04,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
         "topic": 0.33,
         "freshness": 1.0,
@@ -223,173 +417,31 @@
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 10,
-        "median_views": 176,
-        "top_views": 279914,
-        "top_title": "PlayStation's new policy allows AI training on players' data and lists no opt out"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "data allows training personal updated",
-      "related": [
-        {
-          "headline": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-          "shared_terms": [
-            "used"
-          ]
-        },
-        {
-          "headline": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-          "shared_terms": [
-            "policy"
-          ]
-        }
-      ],
+      "youtube_query": "sale america january massive europe",
+      "related": [],
       "articles": [
         {
           "source": "Push Square",
-          "title": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
-          "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-          "published": "2026-12-28T14:00:00+00:00"
+          "title": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
+          "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
+          "published": "2026-12-29T10:30:00+00:00"
         }
       ]
     },
     {
-      "story_id": "dev-effect-interested-knights-mass-remake",
-      "score": 31.5,
-      "already_proposed": false,
-      "headline": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
-      "topics": [
-        "aaa"
-      ],
-      "age_hours": 11.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 14,
-        "top_views": 14,
-        "top_title": "Star Wars: Knights of the Old Republic Remake: Kotor Remake Dev Eyes Mass Effect Revival #Shorts"
-      },
-      "youtube_query": "interested knights republic dev reviving",
-      "related": [
-        {
-          "headline": "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR",
-          "shared_terms": [
-            "effect",
-            "mass",
-            "reviving"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
-          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
-          "published": "2026-12-28T03:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "avoid-cards-convinced-key-partners-publisher",
-      "score": 31.4,
-      "already_proposed": false,
-      "headline": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
-      "topics": [
-        "nintendo"
-      ],
-      "age_hours": 8.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Nintendo Life"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 3,
-        "median_views": 8,
-        "top_views": 48,
-        "top_title": "PM Studios convinces partners to drop Switch 2 key cards"
-      },
-      "youtube_query": "partners cards avoid convinced studios",
-      "related": [],
-      "articles": [
-        {
-          "source": "Nintendo Life",
-          "title": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards",
-          "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
-          "published": "2026-12-28T06:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-development-distributed-fuse-galactic-head",
+      "story_id": "december-ghost-including-master-release-resembles",
       "score": 31.2,
       "already_proposed": false,
-      "headline": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
-      "topics": [
-        "feel_good"
-      ],
-      "age_hours": 3.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.33,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "GamesIndustry"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "distributed fuse webster using galactic",
-      "related": [],
-      "articles": [
-        {
-          "source": "GamesIndustry",
-          "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
-          "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
-          "published": "2026-12-28T11:01:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-announced-bethesda-elder-everything-fallout",
-      "score": 31.2,
-      "already_proposed": false,
-      "headline": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+      "headline": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29)",
       "topics": [
         "xbox"
       ],
-      "age_hours": 0.1,
+      "age_hours": 2.4,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
@@ -401,7 +453,7 @@
         "weak_format": false
       },
       "coverage_en": [
-        "PC Gamer"
+        "Pure Xbox"
       ],
       "coverage_it": [],
       "youtube": {
@@ -410,127 +462,218 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "scrolls bethesda elder fallout future",
+      "youtube_query": "master resembles release today including",
       "related": [
         {
-          "headline": "Games are better when they don't worry whether you'll see everything",
+          "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
           "shared_terms": [
-            "everything"
+            "three"
+          ]
+        },
+        {
+          "headline": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+          "shared_terms": [
+            "title"
           ]
         }
       ],
       "articles": [
         {
-          "source": "PC Gamer",
-          "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
-          "published": "2026-12-28T14:00:00+00:00"
+          "source": "Pure Xbox",
+          "title": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29)",
+          "url": "https://www.purexbox.com/news/2026/12/three-xbox-games-release-today-including-one-that-resembles-og-xbox-title-ghost-master-december-29",
+          "published": "2026-12-29T11:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "effect-interactive-interest-kotor-mass-reviving",
-      "score": 29.3,
+      "story_id": "characters-evil-franchise-producer-requiem-resident",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR",
-      "topics": [],
+      "headline": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "tell stories franchise requiem characters",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+          "url": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+          "published": "2026-12-29T11:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "metroid-nintendo-opinion-prime",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+      "topics": [
+        "nintendo"
+      ],
       "age_hours": 1.4,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
-        "yt_demand": 0.01,
+        "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
-        "Polygon"
+        "Nintendo Life"
       ],
       "coverage_it": [],
       "youtube": {
-        "video_count": 1,
-        "median_views": 14,
-        "top_views": 14,
-        "top_title": "Star Wars: Knights of the Old Republic Remake: Kotor Remake Dev Eyes Mass Effect Revival #Shorts"
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
       },
-      "youtube_query": "kotor interest shows interactive saber",
+      "youtube_query": "prime opinion metroid nintendo",
       "related": [
         {
-          "headline": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
+          "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
           "shared_terms": [
-            "effect",
-            "mass",
-            "reviving"
+            "metroid"
           ]
         }
       ],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR",
-          "url": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/",
-          "published": "2026-12-28T12:41:17+00:00"
+          "source": "Nintendo Life",
+          "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+          "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
+          "published": "2026-12-29T12:00:00+00:00"
         }
       ]
     },
     {
-      "story_id": "2027-development-director-finish-hearts-kingdom",
-      "score": 29.1,
+      "story_id": "adds-gta-highly-removal-requested-rockstar",
+      "score": 31.2,
       "already_proposed": false,
-      "headline": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-      "topics": [],
-      "age_hours": 3.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.01,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer"
+      "headline": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+      "topics": [
+        "aaa"
       ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 1,
-        "median_views": 5,
-        "top_views": 5,
-        "top_title": "Kingdom Hearts 4 Confirmed to Launch in 2027 by Co-Director"
-      },
-      "youtube_query": "finish hearts kingdom launch director",
-      "related": [],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-          "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-          "published": "2026-12-28T10:59:30+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "genre-movie-officially-spielberg-steven-taking",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Steven Spielberg Officially Taking on New Genre for Next Movie",
-      "topics": [],
-      "age_hours": 11.3,
+      "age_hours": 1.4,
       "signals": {
         "coverage": 0.17,
         "velocity": 1.0,
         "it_gap": 0.17,
         "yt_demand": 0.0,
         "yt_room": 0.0,
-        "topic": 0.0,
+        "topic": 0.33,
         "freshness": 1.0,
         "weak_format": false
       },
       "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "vignette adds snag highly requested",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+          "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+          "published": "2026-12-29T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "charts-christmas-nintendo-ocarina-resort-sports",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "charts resort sports ocarina christmas",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+          "published": "2026-12-29T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-biggest-controversial-danger-disappointments-disney",
+      "score": 30.1,
+      "already_proposed": false,
+      "headline": "The 17 Biggest Video Game Disappointments Of 2026",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 14.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.67,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.85,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
         "Polygon"
       ],
       "coverage_it": [],
@@ -540,142 +683,26 @@
         "top_views": 0,
         "top_title": null
       },
-      "youtube_query": "movie taking spielberg steven genre",
+      "youtube_query": "biggest 2026 disappointments wins danger",
       "related": [],
       "articles": [
         {
-          "source": "Polygon",
-          "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
-          "url": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
-          "published": "2026-12-28T02:45:17+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-bullying-dead-home-man-moment",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-      "topics": [],
-      "age_hours": 4.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Eurogamer"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "moment via dead parades bullying",
-      "related": [
-        {
-          "headline": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
-          "shared_terms": [
-            "home"
-          ]
-        }
-      ],
-      "articles": [
-        {
-          "source": "Eurogamer",
-          "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-          "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
-          "published": "2026-12-28T10:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "2026-alive-digital-man-not-polygon",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
-      "topics": [],
-      "age_hours": 2.1,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "alive digital polygon sexiest man",
-      "related": [],
-      "articles": [
+          "source": "Kotaku",
+          "title": "The 17 Biggest Video Game Disappointments Of 2026",
+          "url": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055",
+          "published": "2026-12-28T22:45:47+00:00"
+        },
         {
           "source": "Polygon",
-          "title": "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
-          "url": "https://www.polygon.com/hottest-men-video-games-2026/",
-          "published": "2026-12-28T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "story_id": "block-disney-fire-home-plan-restrictions",
-      "score": 29.0,
-      "already_proposed": false,
-      "headline": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
-      "topics": [],
-      "age_hours": 0.6,
-      "signals": {
-        "coverage": 0.17,
-        "velocity": 1.0,
-        "it_gap": 0.17,
-        "yt_demand": 0.0,
-        "yt_room": 0.0,
-        "topic": 0.0,
-        "freshness": 1.0,
-        "weak_format": false
-      },
-      "coverage_en": [
-        "Polygon"
-      ],
-      "coverage_it": [],
-      "youtube": {
-        "video_count": 0,
-        "median_views": 0,
-        "top_views": 0,
-        "top_title": null
-      },
-      "youtube_query": "block fire restrictions plan home",
-      "related": [
-        {
-          "headline": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-          "shared_terms": [
-            "home"
-          ]
-        }
-      ],
-      "articles": [
+          "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+          "url": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+          "published": "2026-12-29T09:00:20+00:00"
+        },
         {
           "source": "Polygon",
-          "title": "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
-          "url": "https://www.polygon.com/disney-plus-im-away-request-single-household-controversy/",
-          "published": "2026-12-28T13:30:24+00:00"
+          "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+          "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+          "published": "2026-12-29T13:01:20+00:00"
         }
       ]
     }

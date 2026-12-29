@@ -1,0 +1,710 @@
+{
+  "generated_at": "2026-12-29T13:26:39.552720+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "biggest-complaints-fans-fix-gta-patch",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 0.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "upcoming complaints fix patch fans",
+      "related": [
+        {
+          "headline": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
+          "shared_terms": [
+            "patch"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+          "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+          "published": "2026-12-29T13:15:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-bobby-cal-delete-gta-mocap",
+      "score": 33.3,
+      "already_proposed": false,
+      "headline": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.08,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 649,
+        "top_views": 1011,
+        "top_title": "GTA 6 Actor Bobby Moynihan Told To Delete Mocap Selfie"
+      },
+      "youtube_query": "cal moynihan told mocap picture",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+          "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+          "published": "2026-12-29T10:18:43+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-alleges-boobie-character-dev-gta",
+      "score": 31.8,
+      "already_proposed": false,
+      "headline": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 13.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 234,
+        "top_views": 1236,
+        "top_title": "GTA 6: Actor Sues Rockstar Over Boobie Ike ⚖️"
+      },
+      "youtube_query": "likeness sues alleges character boobie",
+      "related": [
+        {
+          "headline": "Somehow, The Biggest Victim Of Character Assassination In Avengers: Doomsday Is Kate Bishop",
+          "shared_terms": [
+            "character"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+          "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+          "published": "2026-12-29T00:02:58+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-downloaded-japan-nintendo-reveals-switch",
+      "score": 31.7,
+      "already_proposed": false,
+      "headline": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 9.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 6,
+        "median_views": 32,
+        "top_views": 44,
+        "top_title": "Pokemon Pokopia Tops Japan's 2026 Switch 2 Download Chart #Shorts"
+      },
+      "youtube_query": "downloaded japan reveals nintendo switch",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+          "published": "2026-12-29T04:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "art-card-download-eshop-includes-lenticular",
+      "score": 31.6,
+      "already_proposed": false,
+      "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 12.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.98,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 48,
+        "top_views": 48,
+        "top_title": "Metroid Ravenous Switch 2 eShop card has lenticular Samus art #shorts"
+      },
+      "youtube_query": "lenticular card eshop art ravenous",
+      "related": [
+        {
+          "headline": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+          "shared_terms": [
+            "includes"
+          ]
+        },
+        {
+          "headline": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+          "shared_terms": [
+            "metroid"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+          "published": "2026-12-29T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "early-exclusive-includes-launches-month-nintendo",
+      "score": 31.6,
+      "already_proposed": false,
+      "headline": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 13.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.04,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.92,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 180,
+        "top_views": 180,
+        "top_title": "Slime Rancher 2 Hits Switch 2 January 13 With an Exclusive Toy"
+      },
+      "youtube_query": "slime launches month rancher toy",
+      "related": [
+        {
+          "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+          "shared_terms": [
+            "early"
+          ]
+        },
+        {
+          "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+          "shared_terms": [
+            "includes"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+          "published": "2026-12-29T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "favourite-gta-moment-part-year",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "My favourite moment of the year was the worst part of GTA 6",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "part favourite moment year gta",
+      "related": [
+        {
+          "headline": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+          "shared_terms": [
+            "moment"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "My favourite moment of the year was the worst part of GTA 6",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+          "published": "2026-12-29T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-automata-chronicles-content-contenuti-fantasy",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 8.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.06,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "Multiplayer",
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 8,
+        "top_views": 27,
+        "top_title": "Final Fantasy Tactics Ivalice Chronicles gets new content in 2027 #shorts"
+      },
+      "youtube_query": "tactics final fantasy 2027 ivalice",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+          "published": "2026-12-29T05:00:00+00:00"
+        },
+        {
+          "source": "SpazioGames",
+          "title": "Final Fantasy Tactics e NieR: Automata, novità nel 2027",
+          "url": "https://www.spaziogames.it/notizie/square-enix-novita-per-final-fantasy-tactics-e-nier-automata-nel-2027",
+          "published": "2026-12-29T08:41:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Final Fantasy Tactics - The Ivalice Chronicles riceverà nuovi contenuti nel 2027",
+          "url": "https://multiplayer.it/notizie/final-fantasy-tactics-the-ivalice-chronicles-ricevera-nuovi-contenuti-nel-2027.html",
+          "published": "2026-12-29T10:10:50+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "america-buy-europe-feature-january-massive",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 2.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "sale america january massive europe",
+      "related": [],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
+          "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
+          "published": "2026-12-29T10:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "december-ghost-including-master-release-resembles",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29)",
+      "topics": [
+        "xbox"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "master resembles release today including",
+      "related": [
+        {
+          "headline": "Three EA Games Are Leaving Xbox Game Pass Ultimate In Early 2027",
+          "shared_terms": [
+            "three"
+          ]
+        },
+        {
+          "headline": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+          "shared_terms": [
+            "title"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Three Xbox Games Release Today, Including One That Resembles OG Xbox Title 'Ghost Master' (December 29)",
+          "url": "https://www.purexbox.com/news/2026/12/three-xbox-games-release-today-including-one-that-resembles-og-xbox-title-ghost-master-december-29",
+          "published": "2026-12-29T11:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "characters-evil-franchise-producer-requiem-resident",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "tell stories franchise requiem characters",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+          "url": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+          "published": "2026-12-29T11:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "metroid-nintendo-opinion-prime",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 1.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "prime opinion metroid nintendo",
+      "related": [
+        {
+          "headline": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+          "shared_terms": [
+            "metroid"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
+          "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
+          "published": "2026-12-29T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "adds-gta-highly-removal-requested-rockstar",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "vignette adds snag highly requested",
+      "related": [],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
+          "url": "https://www.purexbox.com/news/2026/12/rockstar-adds-highly-requested-vignette-removal-to-gta-6-but-theres-a-snag",
+          "published": "2026-12-29T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "charts-christmas-nintendo-ocarina-resort-sports",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 0.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "charts resort sports ocarina christmas",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+          "published": "2026-12-29T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-biggest-controversial-danger-disappointments-disney",
+      "score": 30.1,
+      "already_proposed": false,
+      "headline": "The 17 Biggest Video Game Disappointments Of 2026",
+      "topics": [
+        "playstation"
+      ],
+      "age_hours": 14.7,
+      "signals": {
+        "coverage": 0.33,
+        "velocity": 0.67,
+        "it_gap": 0.33,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 0.85,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Kotaku",
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "biggest 2026 disappointments wins danger",
+      "related": [],
+      "articles": [
+        {
+          "source": "Kotaku",
+          "title": "The 17 Biggest Video Game Disappointments Of 2026",
+          "url": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055",
+          "published": "2026-12-28T22:45:47+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+          "url": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+          "published": "2026-12-29T09:00:20+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+          "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+          "published": "2026-12-29T13:01:20+00:00"
+        }
+      ]
+    }
+  ]
+}
