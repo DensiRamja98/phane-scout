@@ -1,0 +1,685 @@
+{
+  "generated_at": "2026-12-30T12:42:51.757099+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "announced-layton-notes-patch-professor-steam",
+      "score": 33.9,
+      "already_proposed": false,
+      "headline": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+      "topics": [
+        "nintendo",
+        "steam"
+      ],
+      "age_hours": 10.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 28,
+        "top_views": 141,
+        "top_title": "Professor Layton and The New World of Steam Update Hits Switch 1 & 2 Later"
+      },
+      "youtube_query": "layton announced notes professor world",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+          "published": "2026-12-30T02:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "movie-showing-sonic-stores-toys",
+      "score": 33.9,
+      "already_proposed": false,
+      "headline": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+      "topics": [],
+      "age_hours": 12.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.21,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.96,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 4298,
+        "top_views": 10291,
+        "top_title": "🛍️ Knuckles Finds The Rare Sonic Movie 4 Figure"
+      },
+      "youtube_query": "sonic stores toys showing movie",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+          "published": "2026-12-30T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "leaked-lego-pok-mon-rumour-set-smart",
+      "score": 33.6,
+      "already_proposed": false,
+      "headline": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "topics": [
+        "pokemon",
+        "storie"
+      ],
+      "age_hours": 11.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 3,
+        "top_views": 3,
+        "top_title": "Another LEGO Smart Play Pokémon Set Possibly Leaked"
+      },
+      "youtube_query": "leaked rumour smart pokémon set",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+          "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+          "published": "2026-12-30T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "difficult-gta-maintain-relationship-rockstar-secret",
+      "score": 33.5,
+      "already_proposed": false,
+      "headline": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+      "topics": [
+        "aaa",
+        "easter_egg"
+      ],
+      "age_hours": 0.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Push Square"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "maintain tweak difficult secret relationship",
+      "related": [
+        {
+          "headline": "Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene",
+          "shared_terms": [
+            "secret"
+          ]
+        },
+        {
+          "headline": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
+          "shared_terms": [
+            "relationship"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+          "published": "2026-12-30T12:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-boobie-documents-emails-gta-ike",
+      "score": 33.0,
+      "already_proposed": false,
+      "headline": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "topics": [
+        "aaa",
+        "industria"
+      ],
+      "age_hours": 13.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.93,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 6,
+        "top_views": 1209,
+        "top_title": "GTA 6 lawsuit: actor says Boobie Ike has his face"
+      },
+      "youtube_query": "emails suing reveal documents likeness",
+      "related": [
+        {
+          "headline": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+          "shared_terms": [
+            "likeness"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+          "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+          "published": "2026-12-29T23:22:11+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "content-cut-dlc-gta-making-maps",
+      "score": 31.3,
+      "already_proposed": false,
+      "headline": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "predict potential players studying making",
+      "related": [
+        {
+          "headline": "Final Fantasy Tactics - The Ivalice Chronicles riceverà nuovi contenuti nel 2027",
+          "shared_terms": [
+            "content"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+          "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+          "published": "2026-12-30T09:36:29+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "books-fantasy-lord-modern-rings-rival",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 8.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "books rings lord modern rival",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+          "url": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+          "published": "2026-12-30T04:03:42+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "easier-gta-quietly-relationship-ruin-update",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.2,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Pure Xbox"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ruin easier quietly relationship update",
+      "related": [
+        {
+          "headline": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+          "shared_terms": [
+            "relationship"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Pure Xbox",
+          "title": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
+          "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-easier-to-ruin-your-relationship",
+          "published": "2026-12-30T11:31:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "40th-anniversary-celebrations-fighter-start-street",
+      "score": 29.5,
+      "already_proposed": false,
+      "headline": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "topics": [],
+      "age_hours": 9.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 40,
+        "top_views": 2367,
+        "top_title": "¡Street Fighter inicia su 40.º aniversario el 1 de enero y lo celebrará... hasta 2028!?"
+      },
+      "youtube_query": "fighter anniversary celebrations 40th street",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+          "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+          "published": "2026-12-30T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "digimon-eternal-hero-legacy-released-story",
+      "score": 29.2,
+      "already_proposed": false,
+      "headline": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "topics": [],
+      "age_hours": 7.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 9,
+        "top_views": 9,
+        "top_title": "Digimon Story Time Stranger: Over 50 Creatures Arrive"
+      },
+      "youtube_query": "released story trailer hero digimon",
+      "related": [
+        {
+          "headline": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
+          "shared_terms": [
+            "legacy"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+          "published": "2026-12-30T05:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "comics-hilarious-ice-peanuts-skater-snoopy",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+      "topics": [],
+      "age_hours": 11.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "ice peanuts hilarious snoopy skater",
+      "related": [
+        {
+          "headline": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+          "shared_terms": [
+            "comics",
+            "starring"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+          "url": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+          "published": "2026-12-30T01:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bears-comics-dark-far-hilariously-polar",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+      "topics": [],
+      "age_hours": 3.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "polar far bears dark hilariously",
+      "related": [
+        {
+          "headline": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+          "shared_terms": [
+            "comics",
+            "starring"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+          "url": "https://www.polygon.com/best-far-side-polar-bear-comics/",
+          "published": "2026-12-30T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "brilliant-changed-domain-everything-hole-moment",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "topics": [],
+      "age_hours": 2.5,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "domain hole changed brilliant queen",
+      "related": [
+        {
+          "headline": "My favourite moment of the year was the worst part of GTA 6",
+          "shared_terms": [
+            "moment"
+          ]
+        },
+        {
+          "headline": "GTA 6 just made me love Crimson Desert even more",
+          "shared_terms": [
+            "everything"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+          "published": "2026-12-30T10:11:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "accurately-delayed-demoralisation-describes-feature-situatio",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
+      "topics": [],
+      "age_hours": 0.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "strong situation demoralisation describes accurately",
+      "related": [
+        {
+          "headline": "The New Jumanji Movie’s Final Shot Is So Bad Fans Think It’s AI",
+          "shared_terms": [
+            "word"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
+          "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+          "published": "2026-12-30T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "007-bond-closest-felt-gibson-james",
+      "score": 28.3,
+      "already_proposed": false,
+      "headline": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "topics": [],
+      "age_hours": 13.6,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.91,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "felt light patrick theater gibson",
+      "related": [
+        {
+          "headline": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
+          "shared_terms": [
+            "james"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+          "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+          "published": "2026-12-29T23:07:14+00:00"
+        }
+      ]
+    }
+  ]
+}
