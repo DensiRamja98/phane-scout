@@ -1,0 +1,725 @@
+{
+  "generated_at": "2026-12-31T12:58:26.159173+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "2027-resolutions-year",
+      "score": 54.4,
+      "already_proposed": false,
+      "headline": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
+      "topics": [],
+      "age_hours": 1.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 1.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 104161,
+        "top_views": 245812,
+        "top_title": "Saran Resolusi Tahun Baru 2027 #komedi #receh #resolusi2027 #tahunbaru #indonesiaemas2045"
+      },
+      "youtube_query": "resolutions year 2027",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
+          "url": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
+          "published": "2026-12-31T12:00:22+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "anni-aveva-fantasy-final-gi-nearly",
+      "score": 37.3,
+      "already_proposed": false,
+      "headline": "Final Fantasy VII Remake, Nomura aveva già tentato di rifarlo anni prima",
+      "topics": [
+        "aaa",
+        "feel_good"
+      ],
+      "age_hours": 5.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.2,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "SpazioGames"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 3875,
+        "top_views": 19846,
+        "top_title": "《FF7 Remake》賣情懷卻偷偷拍成續作，其實是老玩家的「集體騙局」？原版與重製版深度解析"
+      },
+      "youtube_query": "vii remake final fantasy nomura",
+      "related": [],
+      "articles": [
+        {
+          "source": "SpazioGames",
+          "title": "Final Fantasy VII Remake, Nomura aveva già tentato di rifarlo anni prima",
+          "url": "https://www.spaziogames.it/notizie/final-fantasy-vii-remake-nomura-aveva-gia-tentato-di-rifarlo-anni-prima",
+          "published": "2026-12-31T07:52:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+          "published": "2026-12-31T11:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "100-2026-according-across-alex-bonus",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "Game of the Year: Sammy's Top 5 PS5 Games of 2026",
+      "topics": [
+        "nintendo",
+        "playstation",
+        "steam",
+        "aaa"
+      ],
+      "age_hours": 26.0,
+      "signals": {
+        "coverage": 1.0,
+        "velocity": 0.2,
+        "it_gap": 0.67,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 1.0,
+        "freshness": 0.22,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "Kotaku",
+        "Nintendo Life",
+        "PC Gamer",
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [
+        "Everyeye"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "2026 year top ps5 sammy",
+      "related": [
+        {
+          "headline": "PlayStation Plus: oggi l'annuncio dei nuovi giochi gratis di gennaio 2027",
+          "shared_terms": [
+            "revealed"
+          ]
+        },
+        {
+          "headline": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+          "shared_terms": [
+            "valve"
+          ]
+        },
+        {
+          "headline": "Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time",
+          "shared_terms": [
+            "great"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Push Square",
+          "title": "Game of the Year: Sammy's Top 5 PS5 Games of 2026",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
+          "published": "2026-12-30T11:00:00+00:00"
+        },
+        {
+          "source": "Everyeye",
+          "title": "Quali sono i migliori giochi del 2026 su Steam? Valve svela la Top 100",
+          "url": "https://www.everyeye.it/notizie/migliori-giochi-2026-steam-valve-svela-top-100-919183.html",
+          "published": "2026-12-30T13:08:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+          "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+          "published": "2026-12-30T15:00:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+          "published": "2026-12-30T15:00:00+00:00"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+          "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
+          "published": "2026-12-30T16:00:00+00:00"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+          "published": "2026-12-30T16:00:00+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Rebekah Valentine’s Top 10 Games Of 2026",
+          "url": "https://kotaku.com/rebekah-valentines-top-10-games-of-2026-2001014512",
+          "published": "2026-12-30T17:00:17+00:00"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Games Of The Year 2026, According To Kotaku Readers",
+          "url": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
+          "published": "2026-12-30T18:00:07+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Game of the Year: Best PS5 Developer of 2026",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+          "published": "2026-12-30T20:00:00+00:00"
+        },
+        {
+          "source": "Push Square",
+          "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
+          "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+          "published": "2026-12-31T11:00:00+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+          "published": "2026-12-31T11:32:40+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-arcade-archives-corporation-final-hamster",
+      "score": 36.0,
+      "already_proposed": false,
+      "headline": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 11.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.19,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 3546,
+        "top_views": 3546,
+        "top_title": "Arcade Archives KUNG-FU TAIKUN"
+      },
+      "youtube_query": "arcade archives corporation releases hamster",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+          "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+          "published": "2026-12-31T02:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "actor-calling-clarifies-comments-definition-gta",
+      "score": 31.5,
+      "already_proposed": false,
+      "headline": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 1.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 5,
+        "median_views": 10,
+        "top_views": 1186,
+        "top_title": "GTA 6 Star Never Played It and Calls Gaming a \"Waste of Time\" #Shorts"
+      },
+      "youtube_query": "michael wasted comments white kordell",
+      "related": [
+        {
+          "headline": "The definition of a PC is changing, and I don't mind",
+          "shared_terms": [
+            "definition"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+          "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+          "published": "2026-12-31T11:02:48+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "allow-auto-cannot-grand-kind-theft",
+      "score": 31.4,
+      "already_proposed": false,
+      "headline": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "topics": [
+        "aaa"
+      ],
+      "age_hours": 3.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.01,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 4,
+        "top_views": 4,
+        "top_title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
+      },
+      "youtube_query": "kind theft allow cannot grand",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+          "published": "2026-12-31T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2x2-action-chunsoft-danganronpa-firm-leaks",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "topics": [
+        "storie"
+      ],
+      "age_hours": 12.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "firm 2x2 chunsoft leaks responds",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+          "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+          "published": "2026-12-31T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "calvin-comic-greatest-history-hobbes-later",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History",
+      "topics": [
+        "easter_egg"
+      ],
+      "age_hours": 3.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "history remains hobbes calvin comic",
+      "related": [
+        {
+          "headline": "Kingdom Hearts’ Ending Still Makes Me Cry Almost 25 Years Later",
+          "shared_terms": [
+            "later"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History",
+          "url": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/",
+          "published": "2026-12-31T09:04:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "books-fantasy-finish-page-start-turners",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "10 Fantasy Books That Are Page-Turners From Start to Finish",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 2.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "books page turners finish start",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "10 Fantasy Books That Are Page-Turners From Start to Finish",
+          "url": "https://www.polygon.com/fantasy-books-page-turners-start-to-finish/",
+          "published": "2026-12-31T10:37:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "announced-balance-crossworlds-january-racing-sonic",
+      "score": 29.6,
+      "already_proposed": false,
+      "headline": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+      "topics": [],
+      "age_hours": 10.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 2,
+        "median_views": 55,
+        "top_views": 55,
+        "top_title": "Sonic Racing: CrossWorlds - January Balance Update"
+      },
+      "youtube_query": "racing sonic crossworlds balance announced",
+      "related": [
+        {
+          "headline": "Feature: 10 New Xbox Indie Games That Should Be On Your Radar In January 2027",
+          "shared_terms": [
+            "announced"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+          "published": "2026-12-31T03:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "arms-call-copycat-creator-crops-database",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "topics": [],
+      "age_hours": 9.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "PC Gamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "call arms generated creator copycat",
+      "related": [
+        {
+          "headline": "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’",
+          "shared_terms": [
+            "website"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "PC Gamer",
+          "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+          "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+          "published": "2026-12-31T03:06:04+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "capture-comics-eve-peanuts-perfect-spirit",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve",
+      "topics": [],
+      "age_hours": 4.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "perfect eve capture comics peanuts",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve",
+          "url": "https://www.polygon.com/9-best-peanuts-new-years-eve-comics/",
+          "published": "2026-12-31T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "accept-decide-diana-director-person-player",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+      "topics": [],
+      "age_hours": 2.7,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "IGN"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "pragmata diana accept whether decide",
+      "related": [],
+      "articles": [
+        {
+          "source": "IGN",
+          "title": "Pragmata Director Says It's Up to the Player to Decide Whether to Accept Diana as a Real Person, Reveals His Stance",
+          "url": "https://www.ign.com/articles/pragmata-director-says-its-up-to-the-player-to-decide-whether-to-accept-diana-as-a-real-person-reveals-his-stance",
+          "published": "2026-12-31T10:14:53+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2027-backlog-binning-enough-opinion",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+      "topics": [],
+      "age_hours": 1.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "enough binning opinion backlog 2027",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+          "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
+          "published": "2026-12-31T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-japan-physical-selling",
+      "score": 28.9,
+      "already_proposed": false,
+      "headline": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "topics": [],
+      "age_hours": 13.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 0.95,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 4,
+        "median_views": 28,
+        "top_views": 1883,
+        "top_title": "Nobody Saw Japan’s New CD Players Coming — Now They’re Selling Like Crazy"
+      },
+      "youtube_query": "japan selling physical 2026",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Here Are Japan's Best-Selling Physical Games Of 2026",
+          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+          "published": "2026-12-31T00:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
