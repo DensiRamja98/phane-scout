@@ -1,0 +1,698 @@
+{
+  "generated_at": "2027-01-02T12:03:23.637574+00:00",
+  "lookback_hours": 30,
+  "feed_failures": [
+    {
+      "source": "Gamesurf",
+      "error": "<unknown>:2:0: syntax error"
+    }
+  ],
+  "youtube_enabled": true,
+  "candidates": [
+    {
+      "story_id": "2027-accessories-biggest-bridge-february-ghost",
+      "score": 36.4,
+      "already_proposed": false,
+      "headline": "The Biggest New Game Releases Of January 2027",
+      "topics": [
+        "nintendo",
+        "playstation"
+      ],
+      "age_hours": 27.1,
+      "signals": {
+        "coverage": 0.67,
+        "velocity": 0.5,
+        "it_gap": 0.67,
+        "yt_demand": 0.08,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 0.16,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer",
+        "GameSpot",
+        "Nintendo Life",
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 612,
+        "top_views": 822,
+        "top_title": "Ghost of Yōtei Legends Brings DEMONIC MULTIPLAYER CHAOS to PlayStation Plus January 2027!"
+      },
+      "youtube_query": "january 2027 include playstation plus",
+      "related": [
+        {
+          "headline": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
+          "shared_terms": [
+            "guide"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "GameSpot",
+          "title": "The Biggest New Game Releases Of January 2027",
+          "url": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+          "published": "2027-01-01T09:00:00+00:00"
+        },
+        {
+          "source": "Nintendo Life",
+          "title": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+          "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+          "published": "2027-01-01T12:00:00+00:00"
+        },
+        {
+          "source": "VGC",
+          "title": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+          "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
+          "published": "2027-01-02T11:06:14+00:00"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+          "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+          "published": "2027-01-02T12:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "classic-nintendo-remake",
+      "score": 36.1,
+      "already_proposed": false,
+      "headline": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "topics": [
+        "nintendo",
+        "aaa"
+      ],
+      "age_hours": 7.9,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.1,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1043,
+        "top_views": 3881,
+        "top_title": "Modernize The Controls Of 18 Classics On Your Switch 2"
+      },
+      "youtube_query": "classic remake nintendo",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+          "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+          "published": "2027-01-02T04:07:17+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "arrivare-dedicata-degli-lego-nintendo-physical",
+      "score": 33.3,
+      "already_proposed": false,
+      "headline": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 5.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.13,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 10,
+        "median_views": 1608,
+        "top_views": 9123,
+        "top_title": "lego star wars is HILARIOUS 💀"
+      },
+      "youtube_query": "saga skywalker star wars lego",
+      "related": [
+        {
+          "headline": "It's happening! Skyblivion finally has a release date",
+          "shared_terms": [
+            "release"
+          ]
+        },
+        {
+          "headline": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+          "shared_terms": [
+            "rumour"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+          "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+          "published": "2027-01-02T07:00:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "LEGO Star Wars: La Saga degli Skywalker potrebbe arrivare su Nintendo Switch 2 con una versione dedicata",
+          "url": "https://multiplayer.it/notizie/lego-star-wars-la-saga-degli-skywalker-potrebbe-arrivare-su-nintendo-switch-2-con-una-versione-dedicata.html",
+          "published": "2027-01-02T08:24:33+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "denpa-f2p-men-offline-switch-version",
+      "score": 32.5,
+      "already_proposed": false,
+      "headline": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 11.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.05,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 1,
+        "median_views": 260,
+        "top_views": 260,
+        "top_title": "The New Denpa Men Is Getting an Offline Version for Switch 1 & 2"
+      },
+      "youtube_query": "men version f2p offline denpa",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+          "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+          "published": "2027-01-02T01:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "blastoise-leaked-lego-nuovi-pok-mon-protagonisti",
+      "score": 32.3,
+      "already_proposed": false,
+      "headline": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "topics": [
+        "pokemon",
+        "storie"
+      ],
+      "age_hours": 12.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.11,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.67,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [
+        "Multiplayer"
+      ],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "set lego pokémon leaked quattro",
+      "related": [
+        {
+          "headline": "Feature: 50 Xbox Series X|S Games To Look Forward To In 2027",
+          "shared_terms": [
+            "nuovi"
+          ]
+        },
+        {
+          "headline": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+          "shared_terms": [
+            "rumour"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+          "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+          "published": "2027-01-02T00:00:00+00:00"
+        },
+        {
+          "source": "Multiplayer",
+          "title": "Quattro nuovi set LEGO Pokémon sarebbero trapelati: tra i protagonisti spunta Blastoise",
+          "url": "https://multiplayer.it/notizie/quattro-nuovi-set-lego-pokemon-sarebbero-trapelati-tra-i-protagonisti-spunta-blastoise.html",
+          "published": "2027-01-02T07:50:31+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "breath-franchise-nintendo-officially-saved-wild",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 8.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "breath wild franchise saved zelda",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+          "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+          "published": "2027-01-02T03:15:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "bug-combat-define-helped-mewgenics-related",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 8.8,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "related weather helped define ridiculous",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+          "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+          "published": "2027-01-02T03:17:23+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "116-137-action-cameron-fantasy-james",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "topics": [
+        "feel_good"
+      ],
+      "age_hours": 7.3,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "minute action lands rated officially",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+          "url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+          "published": "2027-01-02T04:47:56+00:00"
+        },
+        {
+          "source": "Polygon",
+          "title": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+          "url": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
+          "published": "2027-01-02T11:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "fall-galaxy-mario-nearly-opinion-orbit",
+      "score": 31.2,
+      "already_proposed": false,
+      "headline": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+      "topics": [
+        "nintendo"
+      ],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.33,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "nearly orbit took galaxy fall",
+      "related": [
+        {
+          "headline": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions",
+          "shared_terms": [
+            "years"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+          "url": "https://www.nintendolife.com/features/opinion-it-took-me-nearly-20-years-to-fall-into-mario-galaxys-orbit",
+          "published": "2027-01-02T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2039-brands-metro-organization-russia-studio",
+      "score": 29.6,
+      "already_proposed": false,
+      "headline": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+      "topics": [],
+      "age_hours": 0.4,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.02,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "VGC"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 3,
+        "median_views": 59,
+        "top_views": 851,
+        "top_title": "Russland erklärt Metro 2039 Entwickler zur unerwünschten Organisation! #gaming #news ##new #ytshorts"
+      },
+      "youtube_query": "undesirable organization brands russia metro",
+      "related": [
+        {
+          "headline": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots",
+          "shared_terms": [
+            "studio"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "VGC",
+          "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+          "url": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+          "published": "2027-01-02T11:36:35+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "animation-blood-lumina-melty-official-opening",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+      "topics": [],
+      "age_hours": 10.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Nintendo Life"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "unveiled blood opening melty lumina",
+      "related": [],
+      "articles": [
+        {
+          "source": "Nintendo Life",
+          "title": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+          "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+          "published": "2027-01-02T02:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "ago-delivered-peanuts-resolutions-ruthless-year",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions",
+      "topics": [],
+      "age_hours": 3.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "resolutions peanuts ago ruthless delivered",
+      "related": [
+        {
+          "headline": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+          "shared_terms": [
+            "years"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions",
+          "url": "https://www.polygon.com/peanuts-comics-lucy-new-years/",
+          "published": "2027-01-02T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "2026-developers-favourite-forces-slop-smashing",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
+      "topics": [],
+      "age_hours": 2.0,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Eurogamer"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "slop forces tell smashing favourite",
+      "related": [],
+      "articles": [
+        {
+          "source": "Eurogamer",
+          "title": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
+          "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
+          "published": "2027-01-02T10:05:20+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "favorite-keeble-lines-monoco-rich-voice",
+      "score": 29.0,
+      "already_proposed": false,
+      "headline": "These are Rich Keeble's favorite Monoco voice lines",
+      "topics": [],
+      "age_hours": 0.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Polygon"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "video_count": 0,
+        "median_views": 0,
+        "top_views": 0,
+        "top_title": null
+      },
+      "youtube_query": "keeble favorite rich monoco lines",
+      "related": [],
+      "articles": [
+        {
+          "source": "Polygon",
+          "title": "These are Rich Keeble's favorite Monoco voice lines",
+          "url": "https://www.polygon.com/video/monoco-expedition-33-rich-keeble-favorite-lines/",
+          "published": "2027-01-02T11:57:21+00:00"
+        }
+      ]
+    },
+    {
+      "story_id": "weekend",
+      "score": 46.8,
+      "already_proposed": true,
+      "headline": "What are we all playing this weekend?",
+      "topics": [],
+      "age_hours": 4.1,
+      "signals": {
+        "coverage": 0.17,
+        "velocity": 1.0,
+        "it_gap": 0.17,
+        "yt_demand": 0.0,
+        "yt_room": 0.0,
+        "topic": 0.0,
+        "freshness": 1.0,
+        "weak_format": false
+      },
+      "coverage_en": [
+        "Rock Paper Shotgun"
+      ],
+      "coverage_it": [],
+      "youtube": {
+        "skipped": "query troppo generica per misurare la storia"
+      },
+      "youtube_query": "weekend",
+      "related": [],
+      "articles": [
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "What are we all playing this weekend?",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+          "published": "2027-01-02T08:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}
